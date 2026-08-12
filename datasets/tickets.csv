@@ -1,0 +1,8 @@
+ticket_id,title,category,priority,status,assigned_team,created_offset_days
+TKT-101,Request for FortiClient VPN access,Access,Medium,Closed,Network Team,14
+TKT-102,Laptop battery replacement required,Hardware,Low,Open,IT Support,10
+TKT-103,Software license for IntelliJ Ultimate,Software,Low,Closed,IT Support,8
+TKT-104,Unable to access HR portal payslips,Access,Medium,Closed,IT Support,6
+TKT-105,New monitor request for workspace setup,Hardware,Low,Open,IT Support,4
+TKT-106,Reset temporary password for Active Directory,Access,High,Closed,IT Support,2
+TKT-107,Jira dashboard permissions missing,Access,Medium,Open,IT Support,1

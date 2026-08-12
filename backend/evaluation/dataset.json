@@ -1,0 +1,142 @@
+[
+    {
+        "id": 1,
+        "question": "What is the VPN setup process for remote access?",
+        "department": "IT",
+        "doc_type": "guide",
+        "ground_truth": "To set up the VPN, employees must download FortiClient VPN, configure the gateway connection using server address vpn.novatech.com, log in using their enterprise Active Directory email and password, and complete Multi-Factor Authentication (MFA) via the Authenticator app."
+    },
+    {
+        "id": 2,
+        "question": "How do employees reset a forgotten password?",
+        "department": "IT",
+        "doc_type": "guide",
+        "ground_truth": "To reset a password, use the self-service reset portal at ssp.novatech.com from a registered device. Alternatively, contact the IT Helpdesk by calling ext. 5555 or emailing helpdesk@novatech.com for manual verification and temp credentials."
+    },
+    {
+        "id": 3,
+        "question": "What are the rules and stipend for the Work-From-Home (WFH) policy?",
+        "department": "HR",
+        "doc_type": "policy",
+        "ground_truth": "The hybrid work policy allows regular full-time employees to work from home up to 3 days per week with manager approval. It includes a home-office stipend of $500 for eligible desk/chair setup and requires a minimum internet speed of 50 Mbps."
+    },
+    {
+        "id": 4,
+        "question": "What is the procedure for handling a Severity 1 critical IT incident?",
+        "department": "Operations",
+        "doc_type": "sop",
+        "ground_truth": "For critical (Severity 1) IT incidents, the response team must declare the incident in Slack #incidents-critical, spin up a Google Meet war room, notify department leads within 15 minutes, assign tasks to engineers, and publish updates every 30 minutes until resolution."
+    },
+    {
+        "id": 5,
+        "question": "What steps are required during the first week of employee onboarding?",
+        "department": "Support",
+        "doc_type": "onboarding",
+        "ground_truth": "The employee onboarding process requires signing HR documents (tax/deposit forms) on Day 1, receiving laptop hardware from IT, completing security compliance training by Day 5, and meeting team leads for assignment planning in Week 1."
+    },
+    {
+        "id": 6,
+        "question": "What are the data classification levels defined in the Information Security Policy?",
+        "department": "Compliance",
+        "doc_type": "policy",
+        "ground_truth": "The Information Security Policy defines four data classification levels: Public, Internal, Confidential, and Restricted, based on sensitivity and business impact."
+    },
+    {
+        "id": 7,
+        "question": "What is the RPO and RTO target for disaster recovery?",
+        "department": "Operations",
+        "doc_type": "sop",
+        "ground_truth": "The disaster recovery targets are a Recovery Point Objective (RPO) of 1 hour and a Recovery Time Objective (RTO) of 4 hours for critical operations."
+    },
+    {
+        "id": 8,
+        "question": "What are the password requirements specified in the Cybersecurity Best Practices Guide?",
+        "department": "IT",
+        "doc_type": "guide",
+        "ground_truth": "Passwords must be at least 12 characters long, include uppercase and lowercase letters, numbers, and special symbols, and must not be reused across accounts."
+    },
+    {
+        "id": 9,
+        "question": "How do I authenticate with the EMS REST API and what is the default rate limit?",
+        "department": "Engineering",
+        "doc_type": "documentation",
+        "ground_truth": "The EMS REST API authenticates requests using JSON Web Tokens (JWT) passed in the Authorization header. The standard rate limit is 100 requests per minute per token."
+    },
+    {
+        "id": 10,
+        "question": "What is the policy regarding sick leave rollover at the end of the year?",
+        "department": "HR",
+        "doc_type": "policy",
+        "ground_truth": "Full-time employees can roll over a maximum of 5 unused sick leave days into the next calendar year; any remaining unused sick leave above 5 days expires."
+    },
+    {
+        "id": 11,
+        "question": "What are the AWS cloud backup and encryption standards?",
+        "department": "Engineering",
+        "doc_type": "documentation",
+        "ground_truth": "AWS infrastructure mandates AES-256 encryption at rest for all S3 buckets and EBS volumes via AWS KMS, with automated nightly snapshots retained for 30 days."
+    },
+    {
+        "id": 12,
+        "question": "How can an employee report a suspected phishing email or security breach?",
+        "department": "IT",
+        "doc_type": "guide",
+        "ground_truth": "Employees must report suspected phishing emails using the 'Report Phishing' button in Outlook or by forwarding the email to security@novatech.com within 1 hour."
+    },
+    {
+        "id": 13,
+        "question": "What is the maximum allowed home internet speed requirement for remote work?",
+        "department": "HR",
+        "doc_type": "policy",
+        "ground_truth": "Employees working under the hybrid remote work policy must maintain a stable home internet connection with a minimum download speed of 50 Mbps."
+    },
+    {
+        "id": 14,
+        "question": "What steps should be taken if a laptop fails to boot?",
+        "department": "Support",
+        "doc_type": "guide",
+        "ground_truth": "If a corporate laptop fails to boot, perform a hard power reset by holding the power button for 15 seconds, check power cables, and if issues persist, contact IT Helpdesk."
+    },
+    {
+        "id": 15,
+        "question": "What is the company policy on corporate gift acceptance limits?",
+        "department": "Compliance",
+        "doc_type": "policy",
+        "ground_truth": "Employees may accept non-cash gifts from vendors or clients up to a value of $50 per item or $100 aggregate per year, provided it does not create a conflict of interest."
+    },
+    {
+        "id": 16,
+        "question": "How long must financial compliance records be retained according to policy?",
+        "department": "Compliance",
+        "doc_type": "policy",
+        "ground_truth": "Financial and tax-related compliance records must be securely retained for a minimum of 7 years in accordance with enterprise data retention policy."
+    },
+    {
+        "id": 17,
+        "question": "What is the process for requesting an ergonomic desk adjustment?",
+        "department": "Support",
+        "doc_type": "guide",
+        "ground_truth": "To request an ergonomic desk evaluation, submit a ticket through the Internal Support portal under Workplace Services with manager approval."
+    },
+    {
+        "id": 18,
+        "question": "What is the company's office pet policy?",
+        "department": "HR",
+        "doc_type": "policy",
+        "ground_truth": "I do not have sufficient information in the internal knowledge base to answer this question."
+    },
+    {
+        "id": 19,
+        "question": "What are the guidelines for submarine software deployment?",
+        "department": "Engineering",
+        "doc_type": "documentation",
+        "ground_truth": "I do not have sufficient information in the internal knowledge base to answer this question."
+    },
+    {
+        "id": 20,
+        "question": "How do employees apply for a company-sponsored space tourism trip?",
+        "department": "HR",
+        "doc_type": "policy",
+        "ground_truth": "I do not have sufficient information in the internal knowledge base to answer this question."
+    }
+]

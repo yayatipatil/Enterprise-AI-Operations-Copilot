@@ -1,0 +1,12 @@
+incident_id,title,description,severity,status,service,assigned_team,created_offset_days,resolution_hours
+INC-001,Database Outage in Prod,PostgreSQL database primary node experienced memory exhaustion and restarted.,S1,Resolved,Database,SRE Team,12,4
+INC-002,VPN Connection Failures,Users reporting inability to authenticate via FortiClient VPN gateway.,S2,Resolved,VPN,Network Team,10,8
+INC-003,Auth Service Latency Spike,OAuth2 auth endpoint response times exceeded 5 seconds globally.,S1,Resolved,Authentication,DevOps,8,2
+INC-004,Billing Webhook Failures,Stripe payment completion webhooks failing due to expired SSL cert.,S2,Resolved,Billing,Finance Apps,6,24
+INC-005,HR Dashboard Loading Error,Internal employee portal throwing 500 error when viewing payslips.,S3,Resolved,Portal,IT Support,5,12
+INC-006,Email Delivery Blocked,Outbound system emails getting flagged as spam due to missing DKIM record.,S3,Resolved,Mail,IT Support,4,36
+INC-007,AWS RDS Storage Limit Reached,Analytics RDS instance ran out of disk space. Disk resized to 500GB.,S1,Resolved,Database,SRE Team,3,3
+INC-008,LDAP Sync Failure,"Active Directory to LDAP sync failed, preventing new hires from logging in.",S2,Resolved,Authentication,Network Team,2,6
+INC-009,Customer API Gateway 502,"Rate limiter service crashed, throwing bad gateway error for public APIs.",S1,Resolved,Portal,DevOps,1,1
+INC-010,Staging Environment Offline,Kubernetes cluster namespace deleted by mistaken deployment script.,S2,Open,DevOps,DevOps,0,
+INC-011,Slack Alert Router Failure,Incident alert bot failed to route webhook notifications to critical channel.,S3,Open,Operations,SRE Team,0,

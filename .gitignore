@@ -1,0 +1,51 @@
+# ─── Secrets & Environment ─────────────────────────────────────────────────
+.env
+*.env
+!.env.example
+
+# ─── Tests (excluded per project policy) ──────────────────────────────────
+tests/
+.pytest_cache/
+
+# ─── Python ────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# ─── Virtual Environments ──────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ─── IDEs & Editors ────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── OS ────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Logs & Temp ───────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.temp
+logs/
+
+# ─── Data / Databases ──────────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+data/chroma/
+data/*.db

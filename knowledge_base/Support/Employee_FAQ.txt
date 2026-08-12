@@ -1,0 +1,1992 @@
+================================================================================
+         NOVATECH SOLUTIONS PVT. LTD.
+         COMPREHENSIVE EMPLOYEE FAQ
+         Version 4.0 | Effective January 2025
+         Applies to: All Employees | All Locations
+         Maintained by: People & Culture Team
+================================================================================
+
+This document is organised into 15 categories covering the most frequently asked
+employee questions. For queries not answered here, contact hr@novatech.in or raise
+a ticket on the HR Portal at hr.novatech.in.
+
+Last updated: January 2025 | Next review: July 2025
+
+--------------------------------------------------------------------------------
+TABLE OF CONTENTS
+--------------------------------------------------------------------------------
+
+  A.  HR Policies & General Procedures         (Q001 - Q010)
+  B.  Onboarding & Joining Formalities         (Q011 - Q018)
+  C.  Leave Policies                           (Q019 - Q034)
+  D.  Payroll & Compensation                   (Q035 - Q048)
+  E.  Attendance & Working Hours               (Q049 - Q058)
+  F.  Work From Home (WFH) & Hybrid Work       (Q059 - Q068)
+  G.  Travel & Reimbursement                   (Q069 - Q078)
+  H.  Employee Benefits & Insurance            (Q079 - Q086)
+  I.  IT Support & Hardware                    (Q087 - Q093)
+  J.  Password Reset & Account Access          (Q094 - Q099)
+  K.  VPN & Remote Access                      (Q100 - Q105)
+  L.  Cybersecurity & Data Protection          (Q106 - Q112)
+  M.  Office Facilities & Amenities            (Q113 - Q118)
+  N.  Performance, Growth & Exit               (Q119 - Q127)
+  O.  Miscellaneous & Quick Reference          (Q128 - Q135)
+
+================================================================================
+A. HR POLICIES & GENERAL PROCEDURES
+================================================================================
+
+Q001. Where can I find the latest version of the Employee Handbook?
+
+A.    The most current Employee Handbook is always available on the HR Portal at
+      hr.novatech.in under My Documents > Company Policies > Employee Handbook.
+      The current version is 3.1, effective January 2025. Physical copies are
+      available at the HR desk at each office location. If the version on the
+      portal differs from any printed copy you have received, the portal version
+      takes precedence. You will receive an email notification whenever the
+      handbook is updated.
+
+--------------------------------------------------------------------------------
+
+Q002. What are the core values of NovaTech and why do they matter for my day-to-day work?
+
+A.    NovaTech's core values are captured in the acronym IMPACT:
+
+        Innovation     - Question the status quo; bring creative solutions.
+        Merit          - Growth is driven by talent and results, not tenure.
+        People-First   - Colleagues, clients, and partners are treated with
+                         respect and empathy at all times.
+        Agility        - Move fast, adapt quickly, and ship with quality.
+        Customer       - Client success is everyone's responsibility.
+        Obsession
+        Transparency   - Communicate openly, especially when things go wrong.
+
+      These values are not just slogans. They inform how performance is
+      evaluated, how decisions are made, and how conflicts are resolved. During
+      your Annual Performance Review, you will be assessed both on what you
+      achieved and how you achieved it in alignment with IMPACT.
+
+--------------------------------------------------------------------------------
+
+Q003. To whom do I report a conflict of interest?
+
+A.    Disclose any actual or perceived conflict of interest to your direct
+      manager and your HR Business Partner simultaneously, in writing. A
+      Conflict of Interest Disclosure Form is available on the HR Portal under
+      Compliance > Disclosures. Common scenarios include:
+        - A family member working for a client, vendor, or competitor.
+        - Personal financial interest in a company NovaTech is evaluating.
+        - Receiving gifts valued above Rs. 1,000 from vendors or clients.
+        - Moonlighting or consulting for a competing organisation.
+      Failure to disclose a conflict of interest is treated as gross misconduct
+      and may result in termination. When in doubt, disclose.
+
+--------------------------------------------------------------------------------
+
+Q004. Can I take up a part-time freelance project on weekends?
+
+A.    Occasional freelance work that is non-competing, non-conflicting, and
+      does not use NovaTech time, equipment, or confidential information is
+      permitted, provided you disclose it to HR via the Conflict of Interest
+      Disclosure Form first. However, you may NOT freelance for any company
+      that is a current client, vendor, or competitor of NovaTech. Any
+      freelance income earned using NovaTech intellectual property belongs to
+      NovaTech. If you are uncertain, email hr@novatech.in before starting.
+
+--------------------------------------------------------------------------------
+
+Q005. What is the dress code policy?
+
+A.    NovaTech follows a Smart Casual dress code on normal working days.
+      Examples of acceptable attire include jeans with collared shirts, casual
+      trousers, kurti, formal trousers, and clean sneakers or shoes. Formals
+      (business attire) are required when:
+        - Attending or hosting client visits or presentations.
+        - Participating in board meetings or executive briefings.
+        - Representing NovaTech at external industry events or conferences.
+      Clothing that is offensive, overly casual (torn clothing, beachwear), or
+      contains inappropriate slogans is not permitted regardless of the day.
+      On Fridays, a relaxed casual dress code applies at the manager's discretion.
+
+--------------------------------------------------------------------------------
+
+Q006. How do I raise a formal grievance against a colleague or manager?
+
+A.    NovaTech follows a structured grievance redressal process:
+
+      Step 1 - Informal Resolution: Discuss the issue directly with the person
+               involved. Many concerns are resolved at this stage.
+      Step 2 - Manager Escalation: If direct discussion is not possible or does
+               not resolve the issue, raise it with your manager. If your
+               manager is involved in the grievance, approach their manager or
+               your HR Business Partner directly.
+      Step 3 - Formal Complaint: Submit a written complaint to your HR Business
+               Partner. HR will acknowledge within 3 working days and initiate
+               an inquiry if warranted.
+      Step 4 - Appeal: If unsatisfied with the outcome, appeal to the Chief
+               People Officer (CPO) within 7 working days of the decision.
+
+      For harassment complaints specifically, refer to the POSH policy (see Q007).
+      All complaints are treated with strict confidentiality.
+
+--------------------------------------------------------------------------------
+
+Q007. What should I do if I experience or witness workplace harassment?
+
+A.    NovaTech has a zero-tolerance policy for harassment of any kind. If you
+      experience or witness harassment:
+
+        1. You are not required to confront the person directly.
+        2. Document the incidents with dates, times, witnesses, and details.
+        3. File a complaint with the Internal Complaints Committee (ICC) by
+           emailing posh-icc@novatech.in. This mailbox is confidential and
+           accessible only to ICC members.
+        4. Complaints must be filed within 90 days of the incident.
+        5. The ICC will acknowledge within 3 working days and complete the
+           inquiry within 60 days.
+
+      Retaliation against anyone who files a good-faith complaint is a serious
+      disciplinary offence and may result in immediate termination. You may also
+      report anonymously through the Whistleblower Portal at
+      novatech.ethicspoint.com. The ICC Chairperson is Ananya Krishnamurthy, CPO.
+
+--------------------------------------------------------------------------------
+
+Q008. Can I refer a friend or former colleague for a job opening?
+
+A.    Yes. NovaTech runs an active Employee Referral Programme. To refer someone:
+        1. Log in to hr.novatech.in > Referrals > Submit a Referral.
+        2. Provide the candidate's name, email, role applied for, and your
+           relationship to them.
+        3. If your referral is hired and completes 90 days of employment, you
+           receive a referral bonus ranging from Rs. 25,000 to Rs. 75,000
+           depending on the level of the role filled.
+      You cannot refer immediate family members residing in the same household.
+      Refer to the Referral Policy on the HR Portal for role-level bonus details.
+
+--------------------------------------------------------------------------------
+
+Q009. How do I update my personal details such as address, bank account, or emergency contact?
+
+A.    Personal details can be updated on the HR Portal at hr.novatech.in under
+      My Profile > Edit Personal Details. Documents may be required for certain
+      changes:
+        - Address change: Upload a recent utility bill or Aadhaar card.
+        - Bank account change: Upload a cancelled cheque or bank passbook.
+        - Name change: Upload a government ID reflecting the new name.
+      Bank account changes are effective from the following payroll cycle,
+      provided the update is made before the 18th of the current month. For
+      urgent changes, contact payroll@novatech.in directly.
+
+--------------------------------------------------------------------------------
+
+Q010. What is the Whistleblower Policy and how is anonymity protected?
+
+A.    The Whistleblower Policy enables employees to report unethical behaviour,
+      financial irregularities, policy violations, or misconduct without fear of
+      retaliation. Reports can be submitted via:
+        - Email: ethics@novatech.in (managed by Internal Audit & Ethics Committee)
+        - Anonymous portal: novatech.ethicspoint.com (third-party managed)
+      The anonymous portal does not capture IP addresses or login credentials,
+      ensuring genuine anonymity. Retaliating against a whistleblower is grounds
+      for immediate termination. All reports are investigated; outcome summaries
+      (without identifying details) are shared with the reporter where possible.
+
+================================================================================
+B. ONBOARDING & JOINING FORMALITIES
+================================================================================
+
+Q011. What documents do I need to submit on my first day?
+
+A.    Please bring originals and two sets of self-attested photocopies of:
+        - PAN Card
+        - Aadhaar Card
+        - Passport (if available)
+        - 10th, 12th, and degree/post-graduate mark sheets and certificates
+        - Previous employment offer letters and relieving/experience letters
+        - Last 3 months' salary slips from previous employer
+        - Cancelled cheque or bank passbook (for salary account setup)
+        - 2 recent passport-size photographs
+        - Address proof (Aadhaar/utility bill dated within 3 months)
+      Educational and employment verification is conducted by a background check
+      agency. Inaccuracies discovered during verification are treated as
+      misrepresentation and may result in offer withdrawal or termination.
+
+--------------------------------------------------------------------------------
+
+Q012. When will I receive my laptop and access credentials?
+
+A.    Your laptop will be pre-configured by the IT team and available for
+      collection from the IT Helpdesk on Day 1 before 10:00 AM at your joining
+      location. Your Active Directory (AD) credentials — email, password, and
+      Microsoft Authenticator setup link — will be shared via your personal
+      email address (the one provided in your offer letter) 24 hours before your
+      joining date. If you do not receive credentials, call the IT Helpline at
+      +91-80-4500-7890 before your first day.
+
+--------------------------------------------------------------------------------
+
+Q013. How long is the probation period and what happens at the end of it?
+
+A.    The standard probation period at NovaTech is 6 months from your date of
+      joining. At the end of month 5, your manager will initiate a Probation
+      Review on the HR Portal. Outcomes can be:
+        - Confirmation: You are confirmed as a permanent employee with full
+          benefits (including EL availing rights).
+        - Extension: Probation extended by up to 3 months with specific
+          improvement goals documented.
+        - Exit: Employment ended with 15 calendar days' notice during probation.
+      You will receive a written confirmation letter via email and on the HR
+      Portal once you are confirmed.
+
+--------------------------------------------------------------------------------
+
+Q014. When does my group medical insurance (GMC) cover begin?
+
+A.    GMC coverage for you, your spouse, and up to two dependent children begins
+      on Day 1 of your employment. Your dependents' details must be submitted on
+      the HR Portal within 30 days of your joining date. The insurer is Bajaj
+      Allianz; the policy cover is Rs. 5 lakh per year per family. Your e-health
+      card will be available on the HR Portal within 7 working days of your
+      dependents being enrolled.
+
+--------------------------------------------------------------------------------
+
+Q015. Who is my HR Business Partner (HRBP) and how do I contact them?
+
+A.    Your HRBP is assigned based on your business unit. To find your HRBP:
+        1. Log in to hr.novatech.in
+        2. Go to Directory > Search by Business Unit
+        3. Your HRBP's name, email, and extension number will appear.
+      Alternatively, send a general query to hr@novatech.in and it will be
+      routed to the correct HRBP automatically. Your HRBP is your primary
+      contact for leave disputes, performance concerns, policy clarifications,
+      and career conversations.
+
+--------------------------------------------------------------------------------
+
+Q016. What mandatory training do I need to complete in my first 30 days?
+
+A.    The following training modules are mandatory for all new joiners and must
+      be completed within 30 days of joining. Access them via NovaTech Academy
+      on the HR Portal:
+        1. Information Security Awareness (90 minutes) - MANDATORY for system access
+        2. POSH / Anti-Harassment Policy (45 minutes)
+        3. Code of Conduct & Ethics (60 minutes)
+        4. Data Privacy & GDPR Awareness (45 minutes)
+        5. Fire Safety & Emergency Procedures (30 minutes)
+      Completion is tracked automatically. Failure to complete these modules
+      within 30 days will be escalated to your manager.
+
+--------------------------------------------------------------------------------
+
+Q017. When will I receive my Employee ID card and access card?
+
+A.    Your photo ID card and biometric-enabled access card will be ready within
+      3 working days of joining. They will be handed to you by the Facilities
+      team at your office location. Until your access card is ready, you will
+      need to sign in at reception and be escorted by your buddy or manager.
+      If your access card is lost, report it immediately to IT Security at
+      security@novatech.in and to the Facilities team to disable the old card
+      and issue a replacement (Rs. 500 replacement fee applies).
+
+--------------------------------------------------------------------------------
+
+Q018. Who is a Joining Buddy and what is their role?
+
+A.    Each new joiner is assigned a Joining Buddy — a peer from the same team
+      or a nearby team who volunteers to help you navigate the first few weeks.
+      Your Joining Buddy will:
+        - Welcome you on Day 1 and give you an office tour.
+        - Help you understand team norms, tools, and processes.
+        - Introduce you to key stakeholders.
+        - Be your go-to person for informal questions (where is the printer,
+          how do I book a meeting room, etc.).
+      The formal buddy relationship lasts 45 days but you can always reach out
+      beyond that. Your buddy's name will be shared in your Pre-Joining Welcome
+      email.
+
+================================================================================
+C. LEAVE POLICIES
+================================================================================
+
+Q019. How many types of leave does NovaTech offer?
+
+A.    NovaTech offers 11 types of leave:
+        1.  Casual Leave (CL)          -  8 working days/year
+        2.  Sick Leave (SL)            - 10 working days/year
+        3.  Earned/Privilege Leave (EL)- 18 working days/year (1.5 days/month)
+        4.  Maternity Leave (ML)       - 26 weeks (first 2 surviving children)
+        5.  Paternity Leave (PatL)     - 10 working days per birth/adoption
+        6.  Bereavement Leave (BL)     -  5 days (immediate family)
+        7.  Adoption Leave (AdL)       - 12 weeks (primary caregiver)
+        8.  Marriage Leave (MrL)       -  3 working days (once in service)
+        9.  Compensatory Off (CO)      - As earned (per approved weekend worked)
+       10.  Study / Exam Leave (StL)   -  2 working days/year
+       11.  Loss of Pay (LOP)          - As needed, manager + HR approval
+      Full details for each leave type are in the Leave Policy (HR-POL-003)
+      available on the HR Portal.
+
+--------------------------------------------------------------------------------
+
+Q020. How do I apply for leave?
+
+A.    All leave must be applied for through the HR Portal at hr.novatech.in.
+      Go to Leave Management > Apply Leave, select the leave type and dates,
+      add a reason, and submit. Your manager will receive an email and in-app
+      notification to approve or reject within 2 working days. Verbal, email,
+      WhatsApp, or Slack requests are NOT officially recorded and will be
+      treated as unauthorised absence. Keep a note of your leave request
+      reference number for follow-up.
+
+--------------------------------------------------------------------------------
+
+Q021. What is the minimum notice required for Earned Leave?
+
+A.    Earned Leave (EL) requires a minimum of 3 working days advance notice for
+      planned leaves. In genuine emergencies (hospitalisation, family emergency),
+      you must inform your manager by end of day on Day 1 of absence and apply
+      on the HR Portal within 2 working days of returning to work. Note that
+      December 20-31 is typically a blackout period during which EL requests
+      require CPO approval due to the year-end product freeze.
+
+--------------------------------------------------------------------------------
+
+Q022. Can I carry forward unused Casual Leave or Sick Leave to next year?
+
+A.    No. Both Casual Leave and Sick Leave lapse entirely on December 31 of each
+      calendar year. They cannot be carried forward, encashed, or transferred
+      under any circumstance. NovaTech strongly encourages you to use your CL
+      and SL entitlement throughout the year for rest and personal wellbeing.
+      Only Earned Leave (EL) can be carried forward, up to a maximum of 30 days.
+
+--------------------------------------------------------------------------------
+
+Q023. What is the maximum Earned Leave I can carry forward?
+
+A.    You can carry forward up to 30 days of Earned Leave to the next calendar
+      year. Any EL balance exceeding 30 days at year-end is automatically
+      encashed in February at the rate of (Basic Salary + DA) divided by 26,
+      multiplied by the number of excess days. This encashment amount is taxable
+      as per your income slab. Example: If your EL balance is 38 days on
+      December 31, 30 days carry forward and 8 days are encashed in February.
+
+--------------------------------------------------------------------------------
+
+Q024. I joined in September. How much Earned Leave do I have?
+
+A.    EL accrues at 1.5 days per month from your confirmation date (i.e., after
+      probation). If you joined in March and were confirmed in September, you
+      begin accruing EL from September onwards. By December (4 months of accrual),
+      you would have 6 days of EL. You cannot avail EL during your probation
+      period; it accrues but is accessible only after confirmation. CL and SL
+      are credited in full from Day 1, pro-rated by month of joining.
+
+--------------------------------------------------------------------------------
+
+Q025. Can I take half-day leave?
+
+A.    Half-day leave is available for Casual Leave (CL) and Earned Leave (EL)
+      only. Half a day is deducted from your balance; you need to be absent for
+      a minimum of 2 hours for a half-day CL. Sick Leave does not allow half-day;
+      if you leave mid-day due to illness, a full day of SL is deducted.
+      To apply for a half-day, use the half-day toggle on the Leave Management
+      page of the HR Portal and select morning or afternoon session.
+
+--------------------------------------------------------------------------------
+
+Q026. My manager is on leave and not approving my request. What do I do?
+
+A.    The HR Portal has an automatic escalation built in. If your manager does
+      not respond to your leave request within 2 working days, the system
+      automatically escalates to your skip-level manager. If that escalation is
+      also unresolved within 2 more days, your HR Business Partner steps in and
+      can approve directly. You can also email hr@novatech.in to flag the
+      situation and request expedited processing. For urgent situations, call
+      the HR Helpdesk at +91-80-4500-7800.
+
+--------------------------------------------------------------------------------
+
+Q027. What documents are needed for Sick Leave exceeding 3 days?
+
+A.    If your Sick Leave runs for 4 or more consecutive days, you must submit a
+      medical certificate from a registered physician (MBBS or above). The
+      certificate must state the nature of the illness, the recommended rest
+      period, and the doctor's registration number. Upload the document on the
+      HR Portal under Leave Management > My Leaves > [Leave ID] > Upload
+      Certificate within 2 working days of returning to work. If hospitalised,
+      Sick Leave can extend up to 30 days with hospital discharge records.
+
+--------------------------------------------------------------------------------
+
+Q028. How does Maternity Leave work?
+
+A.    Eligible female employees (those who have worked 80+ days in the preceding
+      12 months) are entitled to 26 weeks (182 calendar days) of fully paid
+      Maternity Leave for the first two surviving children. Key details:
+        - Up to 8 weeks may be taken before the expected delivery date.
+        - For the third child onwards, the entitlement is 12 weeks.
+        - Salary (100% basic + DA) is credited as usual during ML.
+        - Group Medical Insurance, PF contributions, and all benefits continue.
+        - Miscarriage or medical termination: 6 weeks of paid leave.
+        - Notify HR at least 6 weeks before your expected leave start date.
+        - A Return to Work buddy and gradual reintegration plan are available.
+      You may also prefix or suffix Earned Leave to extend the total leave period.
+
+--------------------------------------------------------------------------------
+
+Q029. Who is eligible for Paternity Leave?
+
+A.    Paternity Leave of 10 fully paid working days is available to:
+        - All male employees (biological, adoptive, or surrogacy arrangements).
+        - LGBTQ+ non-birthing partners.
+      It can be availed within 90 calendar days of childbirth or adoption
+      finalisation, and can be split into up to 2 separate stretches within
+      that 90-day window. Submit a birth registration certificate, hospital
+      discharge summary, or adoption order on the HR Portal. Additional time
+      beyond 10 days can be availed as EL or LOP.
+
+--------------------------------------------------------------------------------
+
+Q030. What happens if I go on leave without approval?
+
+A.    Absence without prior approval from your manager on the HR Portal is
+      automatically treated as Loss of Pay (LOP) and may trigger a disciplinary
+      review. Three or more incidents of unauthorised absence can result in a
+      written warning. Extended unauthorised absence (more than 3 consecutive
+      working days) may be treated as abandonment of employment in accordance
+      with NovaTech's disciplinary policy. Always apply for leave in advance or
+      as soon as possible in the event of an emergency.
+
+--------------------------------------------------------------------------------
+
+Q031. Can I encash my Earned Leave?
+
+A.    EL encashment is permitted in specific scenarios only:
+        - Resignation: Up to 30 days encashed in Full & Final Settlement.
+        - Retirement at age 60: Up to 300 days (lifetime), largely tax-exempt.
+        - Death in service: All accumulated EL paid to nominee; tax-exempt.
+        - Auto-encashment: EL exceeding 30 days is encashed every February.
+        - Company-initiated termination: All accumulated EL encashed.
+      CL, SL, Comp-Off, and all other leave types are NOT encashable under
+      any circumstances. The encashment formula is: (Basic + DA) / 26 x Days.
+
+--------------------------------------------------------------------------------
+
+Q032. What is a Restricted Holiday (RH) and how do I select mine?
+
+A.    Each year, NovaTech publishes a list of approximately 12 optional
+      Restricted Holidays tied to regional or religious observances. You may
+      choose any 4 from the list. To select your RH:
+        1. Log in to hr.novatech.in by January 31 of the current year.
+        2. Go to Leave Management > Restricted Holidays > Select 4.
+        3. Submit your selection.
+      If you miss the January 31 deadline, you forfeit pre-selection and must
+      apply for RH on an ad-hoc basis subject to manager approval. HR sends two
+      reminder emails in January. Unused RH lapses on December 31 and is not
+      encashable.
+
+--------------------------------------------------------------------------------
+
+Q033. Can I take leave immediately after or before a public holiday?
+
+A.    CL and SL cannot be prefixed or suffixed to a public holiday without
+      explicit manager approval. This rule prevents the practice of creating
+      artificially extended weekends using short leaves. EL can be taken
+      adjacent to public holidays, but no more than 2 leave types may be
+      combined in a single continuous leave stretch (for example, EL + CL is
+      permitted, but EL + CL + SL in one stretch is not). When in doubt, check
+      with your HRBP before applying.
+
+--------------------------------------------------------------------------------
+
+Q034. Can I apply for leave retroactively?
+
+A.    Retroactive leave applications are permitted only for Sick Leave and
+      genuine emergencies. You must apply on the HR Portal within 2 working days
+      of returning to work and provide a valid reason. Retroactive CL or EL
+      applications without strong justification will be treated as LOP. If you
+      were completely incapacitated (hospitalisation, for example), ask a family
+      member or your manager to notify HR on your behalf as soon as possible.
+
+================================================================================
+D. PAYROLL & COMPENSATION
+================================================================================
+
+Q035. When is my salary credited each month?
+
+A.    Salaries are processed on the 28th of every month. If the 28th falls on a
+      weekend or public holiday, disbursement moves to the immediately preceding
+      working day. Your payslip is available on the HR Portal (hr.novatech.in >
+      My Pay > Payslips) within 2 working days of processing. NovaTech does not
+      issue physical payslips; the digital version on the portal is the official
+      payslip. Download and save your payslips regularly for personal records.
+
+--------------------------------------------------------------------------------
+
+Q036. How is my Cost to Company (CTC) structured?
+
+A.    A typical NovaTech CTC is divided as follows:
+        - Basic Salary:          40-50% of CTC (basis for PF, Gratuity)
+        - House Rent Allowance:  40-50% of Basic (partially tax-exempt)
+        - Special Allowance:     Balance of CTC (fully taxable)
+        - Variable Pay / Bonus:  0-20% of CTC (based on performance rating)
+        - Employer PF:           12% of Basic (part of CTC)
+        - Gratuity Provision:    4.81% of Basic (payable after 5 years)
+        - Other Allowances:      Mobile, internet, meal vouchers (role-based)
+      Your detailed CTC breakup is available in your Offer Letter and confirmed
+      in your appointment letter accessible on the HR Portal.
+
+--------------------------------------------------------------------------------
+
+Q037. How much income tax will be deducted from my salary (TDS)?
+
+A.    Income tax is deducted at source (TDS) each month based on your estimated
+      annual taxable income and your chosen tax regime (old or new). At the
+      start of each financial year (April), you must declare your tax regime
+      preference and submit investment declarations (for old regime). Proofs of
+      investment must be submitted by January 31 of the financial year. TDS is
+      recalculated monthly based on actual submitted proofs versus declarations.
+      For detailed tax calculation queries, contact payroll@novatech.in.
+
+--------------------------------------------------------------------------------
+
+Q038. What is the Variable Pay / bonus structure?
+
+A.    Variable Pay ranges from 0% to 20% of your CTC depending on your level
+      and role. It is paid in two tranches:
+        - 50% of annual variable: Paid in April (based on Annual Performance
+          Review rating and company performance in the prior year).
+        - 50% of annual variable: Paid in October (based on Mid-Year Review
+          rating and H1 company performance).
+      A performance rating of 3 (Meets Expectations) typically corresponds to
+      100% variable payout. Higher ratings unlock up to 150% of variable.
+      Ratings of 1 or 2 may result in reduced or zero variable payout.
+
+--------------------------------------------------------------------------------
+
+Q039. How do I submit investment declarations for tax purposes?
+
+A.    Investment declarations are submitted on the HR Portal:
+        1. Go to hr.novatech.in > My Pay > Tax Declarations.
+        2. Submit your projected investments at the start of the financial year
+           (April) to determine TDS deductions throughout the year.
+        3. Submit actual proof of investment documents by January 31.
+      Accepted investments under the old tax regime include: life insurance
+      premiums (80C), PPF, ELSS mutual funds, home loan principal repayment,
+      children's tuition fees, health insurance premiums (80D), and NPS (80CCD).
+      If you do not submit proofs by January 31, TDS will be adjusted in the
+      February and March payroll, which may result in higher deductions.
+
+--------------------------------------------------------------------------------
+
+Q040. I found a discrepancy in my payslip. How do I raise it?
+
+A.    Raise a Payroll Query on the HR Portal within 30 days of the payslip date:
+        1. Go to My Pay > Payroll Queries > New Query.
+        2. Select the payslip month, describe the discrepancy, and attach
+           supporting documents if any.
+        3. The Payroll team will respond within 5 working days.
+      You can also email payroll@novatech.in. Queries raised after 30 days of
+      the payslip date are reviewed at HR's discretion and may not be actioned
+      for the same payroll cycle. Rectified amounts are adjusted in the
+      subsequent month's salary.
+
+--------------------------------------------------------------------------------
+
+Q041. Does NovaTech contribute to my Provident Fund (PF)?
+
+A.    Yes. NovaTech contributes 12% of your Basic Salary to your Employee
+      Provident Fund (EPF) account, matching your own 12% contribution. Your
+      PF UAN (Universal Account Number) is linked to your Aadhaar and PAN.
+      Your monthly PF contribution is visible on your payslip. The combined 24%
+      contribution (yours + employer's) is deposited with the EPFO each month.
+      If you have a previous PF account from an earlier employer, you can
+      transfer it to your new UAN via the EPFO portal or request HR assistance.
+
+--------------------------------------------------------------------------------
+
+Q042. When am I eligible for Gratuity?
+
+A.    Gratuity becomes payable once you complete 5 years of continuous service
+      with NovaTech (as mandated by the Payment of Gratuity Act, 1972). The
+      formula is: Last Drawn Basic Salary x 15/26 x Number of Years Served.
+      For partial years beyond 5, any period exceeding 6 months is counted as
+      a full year. Gratuity is paid as part of Full & Final Settlement within
+      45 days of your Last Working Day. Note that taking LOP for more than 30
+      continuous calendar days may break continuity of service for gratuity
+      calculation purposes.
+
+--------------------------------------------------------------------------------
+
+Q043. How are overtime and Comp-Offs handled?
+
+A.    Overtime work must be pre-approved by your direct manager before the date
+      of work. Once approved, overtime is compensated as:
+        - Compensatory Off (Comp-Off): 1 day off for each approved weekend or
+          public holiday worked. Comp-Off must be availed within 60 calendar
+          days of being credited; it lapses after that.
+        - Cash compensation: At 1.5x the hourly rate for eligible roles under
+          applicable labour law (e.g., Factories Act). This is role and
+          location dependent.
+      Ad-hoc late sitting without prior manager approval does not attract
+      overtime compensation. Half-day Comp-Off is available if only 4 hours
+      are worked on a holiday.
+
+--------------------------------------------------------------------------------
+
+Q044. When will I receive my Form 16?
+
+A.    Form 16 (TDS certificate for salary income) is issued by June 15 for the
+      relevant financial year (April to March). It will be available for download
+      on the HR Portal under My Pay > Tax Documents. This is the document you
+      need to file your Income Tax Return (ITR). If you resign mid-year, Form 16
+      for the period of your employment is issued within 30 days of your last
+      working day or by June 15, whichever is later.
+
+--------------------------------------------------------------------------------
+
+Q045. Does NovaTech offer salary advances?
+
+A.    Yes, salary advances of up to one month's net salary are available to
+      confirmed employees (post-probation) in genuine financial emergencies.
+      To apply, submit a request via hr.novatech.in > My Pay > Salary Advance
+      Request with a brief justification. Advances are subject to Finance and
+      CPO approval and are recovered in equal installments over 3-6 months from
+      subsequent salaries. Advances are not available during the notice period
+      or within 6 months of a previously availed advance.
+
+--------------------------------------------------------------------------------
+
+Q046. How does the ESOP programme work?
+
+A.    Employee Stock Options (ESOPs) are offered to IC3-level and above
+      employees and all management levels (M1+). Key terms:
+        - Vesting schedule: 4 years, with a 1-year cliff (25% vests after year 1,
+          then 6.25% every quarter for the next 3 years).
+        - Exercise price: Specified in your ESOP Grant Letter.
+        - Vested ESOPs on exit: Must be exercised within 90 days of Last Working
+          Day; unvested options lapse (unless the ESOP Trust Committee decides
+          otherwise in exceptional cases).
+      For full terms, refer to your ESOP Grant Letter and the NovaTech ESOP
+      Scheme document available from finance@novatech.in.
+
+--------------------------------------------------------------------------------
+
+Q047. Is there a referral bonus and when is it paid?
+
+A.    Referral bonuses are paid in two tranches:
+        - 50% after your referral completes 30 days of employment.
+        - 50% after your referral completes 90 days of employment.
+      The bonus amount ranges from Rs. 25,000 to Rs. 75,000 depending on the
+      level of the position filled. It is added to your payslip for the month
+      in which the milestone is reached, and is subject to TDS.
+
+--------------------------------------------------------------------------------
+
+Q048. What is the Full & Final Settlement process and timeline?
+
+A.    Full & Final (F&F) Settlement covers all financial dues after your Last
+      Working Day (LWD), including:
+        - Unpaid salary for days worked in the final month.
+        - Encashment of eligible Earned Leave (up to 30 days).
+        - Gratuity (if you have completed 5 years of service).
+        - Variable pay (pro-rated, subject to performance and policy).
+      F&F is processed within 45 days of LWD, provided you complete all exit
+      formalities (asset return, knowledge transfer, exit clearance). If F&F is
+      not received within 45 days, contact payroll@novatech.in with your
+      employee ID and LWD. Tax Form 16 is issued by June 15 for the relevant
+      financial year.
+
+================================================================================
+E. ATTENDANCE & WORKING HOURS
+================================================================================
+
+Q049. What are NovaTech's standard working hours?
+
+A.    The standard work week is Monday to Friday (5 days). Core hours when
+      all employees must be available and reachable are 10:00 AM to 5:00 PM IST
+      across all locations. The flexible window allows you to arrive anytime
+      between 8:00 AM and 11:00 AM, with a corresponding departure time, such
+      that you complete 9 hours per day including a 1-hour lunch break (8 hours
+      net work per day, 40 net work hours per week). Weekly work hours total
+      45 hours including the lunch break, or 40 net hours.
+
+--------------------------------------------------------------------------------
+
+Q050. How do I mark my attendance?
+
+A.    Attendance is recorded in two ways:
+        1. Biometric: At the office, use the fingerprint biometric scanner at
+           the entrance. You must punch in within 15 minutes of your scheduled
+           start time. Failing to punch in does not generate attendance
+           automatically.
+        2. HRMS App: For hybrid or remote work, use the NovaTech HR mobile app
+           (iOS or Android) to clock in and clock out. The app uses GPS to
+           verify your location.
+      Both methods sync automatically to the HRMS. Check your attendance record
+      on the HR Portal under Attendance > My Record.
+
+--------------------------------------------------------------------------------
+
+Q051. What happens if I arrive late to the office?
+
+A.    Late arrivals are tracked in the HRMS. The policy is:
+        - First 2 late arrivals per month: Recorded but no penalty.
+        - 3rd late arrival onwards: 0.5-day LOP is deducted for each instance
+          beyond the 3rd in the same calendar month.
+      A late arrival is defined as clocking in more than 15 minutes after your
+      scheduled start time. Consistent late arrivals may also be flagged in
+      your performance review and can trigger a discussion with your manager.
+
+--------------------------------------------------------------------------------
+
+Q052. What should I do if I forget to punch in or there is a biometric failure?
+
+A.    If you forget to punch in or the biometric device fails:
+        1. Inform your manager via email or Slack on the same day.
+        2. Raise an Attendance Regularisation request on the HR Portal under
+           Attendance > Regularise Attendance within 2 working days.
+        3. Your manager approves the regularisation; HR reviews requests older
+           than 3 days.
+      Do not ignore a missed punch; it will be recorded as absent or half-day
+      if not regularised. Regularisation requests older than 7 days require
+      HRBP approval.
+
+--------------------------------------------------------------------------------
+
+Q053. Can I adjust my working hours on specific days?
+
+A.    Yes, within the flexible window. You can arrive between 8:00 AM and
+      11:00 AM and depart accordingly, as long as you cover core hours (10 AM
+      to 5 PM) and complete 9 hours per day. If you need to leave early on a
+      particular day and cannot complete your hours, apply for a half-day CL
+      or EL in advance. Consistent early departures without leave applications
+      will be treated as unauthorised absence.
+
+--------------------------------------------------------------------------------
+
+Q054. How many days can I work from home per week?
+
+A.    Confirmed employees in roles designated as WFH-eligible by the CTO/CPO
+      office can work from home up to 2 days per week, subject to manager
+      approval. WFH is not available during probation. Your role's WFH
+      eligibility is stated in your appointment letter. Manager approval for
+      each WFH day must be logged on the HR Portal or obtained in writing on
+      Slack/email. See Section F for more details on WFH policies.
+
+--------------------------------------------------------------------------------
+
+Q055. Are there any blackout dates when I cannot take leave or work from home?
+
+A.    Yes. The CTO office can declare blackout periods during critical delivery
+      windows (typically year-end, major product releases, or audit periods).
+      During blackout periods:
+        - EL requests require CPO approval.
+        - WFH may be restricted to 1 day or zero days as communicated.
+        - All-hands presence may be required at the primary office location.
+      Blackout dates are communicated via email and on the HR Portal at least
+      2 weeks in advance. December 20-31 is routinely a blackout period.
+
+--------------------------------------------------------------------------------
+
+Q056. Does NovaTech track location while I am working?
+
+A.    The HRMS mobile app uses GPS to verify your location at the time of clock-
+      in and clock-out only. It does not track your location continuously
+      throughout the day. Location data is used solely for attendance and geo-
+      fence compliance purposes and is not shared with third parties. For
+      biometric clock-in at the office, no location tracking is applied beyond
+      the in-building sensor.
+
+--------------------------------------------------------------------------------
+
+Q057. What is the policy on taking personal calls or breaks during work hours?
+
+A.    NovaTech operates on a trust-based work culture. Short personal breaks and
+      personal calls are part of normal work-life and are not restricted,
+      provided they do not consistently affect your output, availability during
+      core hours, or colleague experience. Excessive personal calls or prolonged
+      non-work activity during work hours that impacts performance will be
+      addressed by your manager as a performance matter.
+
+--------------------------------------------------------------------------------
+
+Q058. What is the process for requesting overtime pay?
+
+A.    To request overtime compensation:
+        1. Get prior written approval from your manager (via Slack or email is
+           acceptable) before working the overtime hours.
+        2. Log the extra hours on the HR Portal under Attendance > Overtime
+           Request within 3 working days of completing the overtime.
+        3. HR and Finance validate and process it either as Comp-Off or cash
+           compensation depending on your role and employment category.
+      Overtime worked without prior approval is not compensated. The HR Portal
+      will display your accumulated Comp-Off balance under Leave Balance.
+
+================================================================================
+F. WORK FROM HOME (WFH) & HYBRID WORK
+================================================================================
+
+Q059. Who is eligible for Work From Home?
+
+A.    WFH is available to confirmed employees (post-probation) in roles
+      designated as WFH-eligible by the CTO and CPO office. Typically this
+      includes roles in Engineering, Product, Marketing, HR, Finance, and
+      certain Client Success roles. Customer-facing roles, IT Infrastructure,
+      and Facilities roles that require physical presence are not WFH-eligible
+      by default. Check your appointment letter or ask your HRBP if your role
+      qualifies. WFH eligibility can also change if your role responsibilities
+      change significantly.
+
+--------------------------------------------------------------------------------
+
+Q060. How do I apply for a WFH day?
+
+A.    WFH approval must be logged before the WFH day, not after. To apply:
+        1. Inform your manager on Slack, email, or the HR Portal at least
+           1 working day in advance.
+        2. Log the WFH day on the HR Portal under Attendance > Work From Home
+           Request.
+        3. Once approved, clock in and clock out using the HRMS mobile app.
+      Ad-hoc WFH (on the same day) is allowed only with explicit manager
+      approval communicated in writing. More than 2 WFH days in a week requires
+      HRBP sign-off.
+
+--------------------------------------------------------------------------------
+
+Q061. Can I work from a different city while on WFH?
+
+A.    Working from a different city (not your registered work location) for up
+      to 10 working days per quarter is permitted, subject to manager approval,
+      and provided no client deliverable is adversely impacted. For periods
+      longer than 10 days, you must notify HR, as this may have implications
+      for your state PF registration, tax, and insurance. Working from outside
+      India for any duration requires prior approval from HR and Legal, given
+      cross-border employment, visa, and tax compliance considerations.
+
+--------------------------------------------------------------------------------
+
+Q062. What equipment does NovaTech provide for WFH?
+
+A.    NovaTech provides a laptop (with a carry bag) and access to the VPN for
+      all employees. Additionally, employees on hybrid or full-remote contracts
+      receive a monthly internet reimbursement of Rs. 1,500, processed via
+      payroll. A mobile phone allowance of Rs. 750 to Rs. 2,000 per month
+      (depending on role) is also provided. NovaTech does not provide peripheral
+      equipment (monitors, keyboards, chairs) for home use as a standard benefit,
+      though some business units may make exceptions with CPO approval.
+
+--------------------------------------------------------------------------------
+
+Q063. Am I expected to be available during all core hours on a WFH day?
+
+A.    Yes. Core hours (10:00 AM to 5:00 PM IST) apply on WFH days just as they
+      do on office days. You are expected to be reachable on Slack, respond to
+      emails promptly, and attend all scheduled meetings on video unless your
+      manager has expressly approved otherwise. A WFH day is a work day, not a
+      flexible day off. Persistent unavailability during core hours on WFH days
+      will be treated as a performance concern.
+
+--------------------------------------------------------------------------------
+
+Q064. Does NovaTech have a camera-on policy during video meetings?
+
+A.    NovaTech encourages cameras on during team meetings, client calls, and
+      leadership interactions to foster connection and engagement. There is no
+      absolute mandate, and managers should not penalise employees for camera-
+      off choices in situations such as poor connectivity, shared workspaces,
+      or personal comfort. For client-facing calls and All-Hands events, cameras
+      on is the default expectation. Check with your team lead for team-specific
+      norms.
+
+--------------------------------------------------------------------------------
+
+Q065. Can a full-remote work arrangement be negotiated?
+
+A.    Full-remote arrangements are available for roles explicitly designated as
+      remote-eligible and are stated as such in the offer letter. If your offer
+      letter specifies a location-based role, transitioning to full-remote
+      requires a formal request to your manager and HRBP, which is subject to
+      business justification and CPO approval. Full-remote employees are expected
+      to attend in-person at their nearest office for team events, quarterly
+      reviews, and onboarding at least once per quarter.
+
+--------------------------------------------------------------------------------
+
+Q066. What should I do if I have a power cut or internet outage during WFH?
+
+A.    Notify your manager and team immediately on Slack or via phone. If the
+      outage is prolonged (more than 2 hours) and you cannot recover
+      productivity, apply for a half-day or full-day CL/EL for the affected
+      period. Consistent internet-related disruptions on WFH days may result
+      in your WFH eligibility being reviewed. NovaTech does not provide a
+      generator or alternative internet backup for home setups; it is the
+      employee's responsibility to maintain a reliable WFH environment.
+
+--------------------------------------------------------------------------------
+
+Q067. Is there a co-working space allowance?
+
+A.    Currently, NovaTech does not provide a universal co-working space
+      allowance. However, employees on full-remote contracts can request access
+      to co-working arrangements in their city with HR approval on a case-by-
+      case basis. Some business units have tie-ups with co-working spaces; check
+      with your manager or HRBP.
+
+--------------------------------------------------------------------------------
+
+Q068. Can I take personal calls or do personal errands during WFH hours?
+
+A.    WFH is a work arrangement, not a flexible personal schedule. Personal
+      calls, errands, or domestic tasks that interrupt your availability and
+      focus during core hours are not acceptable. Brief, unavoidable
+      interruptions (delivery, school pickup once a week) are understood.
+      If you have significant personal commitments on a given day, take planned
+      leave rather than mixing it with WFH.
+
+================================================================================
+G. TRAVEL & REIMBURSEMENT
+================================================================================
+
+Q069. What is covered under business travel reimbursement?
+
+A.    Reimbursable business travel expenses include:
+        - Airfare (economy class; business class requires VP+ approval)
+        - Train tickets (AC 2-tier or above)
+        - Local conveyance (cab, auto, metro) for official purposes
+        - Accommodation (hotel stays at approved rates)
+        - Per diem / daily allowance for meals
+        - Visa fees and travel insurance for international travel
+        - Taxi to/from airport for official trips
+      Personal expenses (upgrades, alcohol, entertainment, laundry beyond
+      3 days of stay, minibar charges) are not reimbursable.
+
+--------------------------------------------------------------------------------
+
+Q070. How do I book travel for a business trip?
+
+A.    All domestic business travel must be booked through the NovaTech Travel
+      Portal (travel.novatech.in) or via the designated travel agency (MakeMyTrip
+      for Business). To book:
+        1. Obtain written approval from your manager and budget owner.
+        2. Log in to the Travel Portal with your employee credentials.
+        3. Select trip dates, destination, and accommodation preferences.
+        4. Submit for Finance approval if the estimated cost exceeds Rs. 15,000.
+      International travel requires VP-level approval and must be booked at
+      least 10 working days in advance. Spot bookings outside the Travel Portal
+      must be approved in advance and will be reimbursed at the approved fare
+      ceiling only.
+
+--------------------------------------------------------------------------------
+
+Q071. How do I claim travel reimbursements?
+
+A.    Submit your expense claim within 15 working days of returning from travel:
+        1. Log in to hr.novatech.in > Finance > Expense Claims > New Claim.
+        2. Select trip type, dates, and add each expense with amount and category.
+        3. Upload original receipts (photos or scans) for all expenses above
+           Rs. 200. No original receipt, no reimbursement.
+        4. Submit for manager and Finance approval.
+      Reimbursements are processed in the next payroll cycle (paid with salary).
+      Claims older than 30 days require Finance head approval and may be rejected.
+
+--------------------------------------------------------------------------------
+
+Q072. What are the per diem rates for domestic travel?
+
+A.    Daily allowance (per diem) for meals and incidentals is:
+        - Metro cities (Mumbai, Delhi, Bengaluru, Hyderabad, Chennai, Pune, Kolkata):
+            Junior level (IC1-IC2): Rs. 600/day
+            Mid-Senior level (IC3-IC4): Rs. 800/day
+            Senior-Principal (IC5, M1+): Rs. 1,200/day
+        - Tier-2 cities and others:
+            Junior level (IC1-IC2): Rs. 400/day
+            Mid-Senior level (IC3-IC4): Rs. 600/day
+            Senior-Principal (IC5, M1+): Rs. 900/day
+      Per diems do not require receipts and are paid as a flat rate. If you
+      prefer to claim actual meal expenses with receipts, you may do so up to
+      the per diem ceiling (not both).
+
+--------------------------------------------------------------------------------
+
+Q073. What is the hotel accommodation limit?
+
+A.    Hotel stay limits (per night, including taxes) for domestic travel:
+        - Metro cities: Rs. 5,000/night (IC1-IC2); Rs. 7,500/night (IC3-IC4);
+          Rs. 12,000/night (IC5, M1+)
+        - Tier-2 cities: Rs. 3,500/night (IC1-IC2); Rs. 5,000/night (IC3-IC4);
+          Rs. 8,000/night (IC5, M1+)
+      Costs exceeding these limits require VP-level written approval before
+      booking. Accommodation must be booked through the Travel Portal to qualify
+      for reimbursement under these limits. Personal loyalty programme benefits
+      (points, upgrades) from NovaTech-paid stays belong to the company.
+
+--------------------------------------------------------------------------------
+
+Q074. What is the process for international travel?
+
+A.    For international travel:
+        1. Obtain written approval from your VP/Director and CFO (for costs
+           exceeding USD 3,000).
+        2. Submit a Travel Request Form on the Travel Portal at least 10 working
+           days before travel.
+        3. HR assists with visa documentation; Legal reviews any travel to
+           sanctioned or high-risk countries.
+        4. Business class is permitted for flights exceeding 8 hours in duration
+           with VP+ approval.
+        5. Foreign currency advances are available through Finance; unused
+           amounts must be returned within 5 working days of return.
+        6. International per diem rates are published on the Finance Portal.
+
+--------------------------------------------------------------------------------
+
+Q075. Can I book personal add-ons during a business trip?
+
+A.    You may extend a business trip for personal reasons (weekend stay, for
+      example), but all costs for the personal portion (accommodation, return
+      flights for extended stay, etc.) are entirely at your own expense.
+      NovaTech does not cover any personal day expenses on a business trip,
+      and expense claims must clearly distinguish business days from personal
+      days. Mixing personal and business expenses in a single claim is a
+      policy violation.
+
+--------------------------------------------------------------------------------
+
+Q076. My manager asked me to travel on short notice. Are there exceptions?
+
+A.    Yes. Emergency or short-notice travel (less than 3 working days notice)
+      can be booked directly and outside the standard portal process, but you
+      must:
+        1. Obtain manager and Finance written approval (email is acceptable).
+        2. Book the most cost-effective available option.
+        3. Submit the expense claim with approval evidence within 15 working
+           days of return.
+      For such bookings, reimbursement is capped at 1.3x the standard approved
+      rate to account for short-notice premium. Document the urgency clearly
+      in the expense claim notes.
+
+--------------------------------------------------------------------------------
+
+Q077. Are conveyance expenses for office commute reimbursable?
+
+A.    No. Daily commute between your home and your primary office location is
+      a personal expense and is not reimbursed by NovaTech. Conveyance is only
+      reimbursable for travel between office locations within the same city
+      for official purposes (client visit, cross-office meeting, airport
+      transfers for official travel, etc.). Cab bookings for such purposes can
+      be made via the NovaTech corporate Ola/Uber account; ask IT for access.
+
+--------------------------------------------------------------------------------
+
+Q078. What is the mobile and internet reimbursement policy?
+
+A.    Mobile reimbursement: Rs. 750 to Rs. 2,000 per month based on your role
+      (details in your appointment letter). Submit a monthly mobile bill on the
+      HR Portal to claim this. Alternatively, some roles have a flat mobile
+      allowance in the CTC that does not require a bill submission.
+      Internet reimbursement: Rs. 1,500 per month for employees on hybrid or
+      full-remote contracts. Submit an ISP bill on the HR Portal under Finance
+      > Expense Claims > Internet Reimbursement by the 20th of each month
+      for it to be processed in the current payroll cycle.
+
+================================================================================
+H. EMPLOYEE BENEFITS & INSURANCE
+================================================================================
+
+Q079. What is covered under the Group Medical Insurance?
+
+A.    The Group Mediclaim (GMC) covers:
+        - Employee + spouse + up to 2 dependent children
+        - Sum insured: Rs. 5 lakh per year per family
+        - Cashless hospitalisation at 5,000+ network hospitals across India
+        - Pre- and post-hospitalisation expenses (30 days and 60 days)
+        - Day-care procedures (e.g., cataract, dialysis)
+        - Maternity benefit (subject to sub-limits)
+        - Domiciliary hospitalisation
+      Exclusions include cosmetic procedures, fertility treatments, dental
+      (unless accident-related), and pre-existing conditions for the first
+      year (for new joiners).
+
+--------------------------------------------------------------------------------
+
+Q080. Can I add my parents to the GMC policy?
+
+A.    Parents are not included in the base GMC policy. However, NovaTech offers
+      a Group Top-Up and Parents Add-On plan at subsidised group premiums, which
+      you can purchase at your own cost during the annual enrolment window (April)
+      or within 30 days of joining. The parents add-on covers up to Rs. 3 lakh
+      per year for both parents or parents-in-law. Contact hr@novatech.in for
+      the current premium rates and enrolment process.
+
+--------------------------------------------------------------------------------
+
+Q081. How do I avail cashless hospitalisation?
+
+A.    For planned hospitalisation:
+        1. Identify a network hospital (list on the HR Portal under Benefits >
+           GMC > Network Hospitals or the Bajaj Allianz app).
+        2. Call Bajaj Allianz TPA helpline (number on your e-health card) at
+           least 48 hours before admission.
+        3. Mention your GMC policy number (on your e-health card) at the hospital
+           insurance desk.
+      For emergency hospitalisation:
+        1. Get admitted. Notify Bajaj Allianz TPA within 24 hours of admission.
+        2. The hospital will coordinate with the TPA for cashless approval.
+      If cashless is not available, pay and submit a reimbursement claim within
+      30 days via the Bajaj Allianz portal or the HR Portal.
+
+--------------------------------------------------------------------------------
+
+Q082. What is the Group Term Life Insurance cover?
+
+A.    All employees receive Group Term Life Insurance (GTLI) equal to 10 times
+      their annual Basic Salary. This is provided at no cost to the employee.
+      In the event of death during service, the entire sum is paid to the
+      nominated beneficiary. Nominations must be updated on the HR Portal under
+      My Benefits > Insurance Nominations. NovaTech strongly recommends keeping
+      your nominee details up to date, especially after life events like marriage
+      or the birth of a child.
+
+--------------------------------------------------------------------------------
+
+Q083. What is the Group Personal Accident cover?
+
+A.    The Group Personal Accident (GPA) policy provides cover equal to 5 times
+      your annual CTC. It covers accidental death, permanent total disability,
+      permanent partial disability, and temporary total disability. This cover
+      is active 24x7, including outside work hours, globally. In the event of
+      an accident, notify HR immediately so a claim can be initiated. The
+      insurer is the same as GMC; claim documents include FIR, medical records,
+      and disability certificate (if applicable).
+
+--------------------------------------------------------------------------------
+
+Q084. What is the Employee Assistance Programme (EAP)?
+
+A.    The EAP offers confidential, professional counselling support to all
+      NovaTech employees and their immediate family members. Services include:
+        - Mental health counselling (stress, anxiety, burnout)
+        - Relationship and family counselling
+        - Financial counselling (budgeting, debt management)
+        - Legal query guidance
+      Access: Call the 24x7 EAP helpline (number on the HR Portal under
+      Benefits > EAP). First 6 sessions per issue per year are fully funded by
+      NovaTech. All sessions are completely confidential; your employer is not
+      informed of the content of any session.
+
+--------------------------------------------------------------------------------
+
+Q085. Is there a childcare benefit?
+
+A.    Yes. Employees with children aged 0 to 6 years receive a Creche/Childcare
+      Allowance of Rs. 3,000 per month. This is added to your monthly payroll
+      and is partially tax-exempt under Section 10(14) of the Income Tax Act.
+      Declare eligible children on the HR Portal under My Benefits >
+      Childcare Allowance. Supporting documents (birth certificate) may be
+      required.
+
+--------------------------------------------------------------------------------
+
+Q086. Does NovaTech offer meal vouchers or a canteen facility?
+
+A.    Employees receive meal vouchers worth Rs. 2,500 per month (via Sodexo or
+      equivalent) loaded to a digital meal card. These are taxable as per
+      applicable Income Tax rules above the exemption threshold. The Bengaluru
+      HQ and Hyderabad offices have subsidised cafeterias with daily hot meals.
+      Pune and Chennai offices have tie-ups with nearby restaurants offering
+      NovaTech employee discounts. Food delivery via Swiggy/Zomato using meal
+      vouchers is permitted.
+
+================================================================================
+I. IT SUPPORT & HARDWARE
+================================================================================
+
+Q087. How do I raise an IT support ticket?
+
+A.    Raise a ticket through:
+        - IT Service Desk portal: helpdesk.novatech.in (preferred)
+        - Email: helpdesk@novatech.in
+        - Phone: +91-80-4500-7890 (24x7 for critical issues)
+      When raising a ticket, include your employee ID, device serial number
+      (if hardware-related), a clear description of the issue, and screenshots
+      where possible. IT SLA: Critical (system down) - 2 hours; High - 4 hours;
+      Medium - 8 hours; Low - 48 hours. Track your ticket status on the IT
+      Service Desk portal.
+
+--------------------------------------------------------------------------------
+
+Q088. My laptop is damaged. What do I do?
+
+A.    Report damaged hardware immediately to the IT Helpdesk at
+      helpdesk@novatech.in or helpdesk.novatech.in. Do not attempt to repair
+      it yourself or take it to an external service centre. IT will assess
+      whether the damage is covered under warranty or our hardware insurance:
+        - Accidental damage covered by hardware insurance: IT arranges repair/
+          replacement at no cost to the employee.
+        - Damage due to negligence or mishandling: Employee bears repair cost
+          as assessed by IT. Costs exceeding Rs. 5,000 may be recovered from
+          salary with Finance approval.
+      A temporary loaner device will be provided during the repair period.
+
+--------------------------------------------------------------------------------
+
+Q089. What software is available for installation on my work laptop?
+
+A.    An approved software catalogue is available on the IT Portal at
+      it.novatech.in/catalogue. You can self-install approved software via the
+      Software Centre app on your laptop. For software not in the catalogue:
+        1. Raise an IT ticket requesting the specific software.
+        2. IT Security reviews and approves it within 5 working days.
+        3. Your manager and IT Head must co-approve software that involves
+           external data access or network permissions.
+      Installing unapproved software, cracks, or unlicensed software is a
+      violation of the Information Security Policy and may result in disciplinary
+      action.
+
+--------------------------------------------------------------------------------
+
+Q090. Can I use my personal phone or laptop for work?
+
+A.    Bring Your Own Device (BYOD) is permitted only for mobile phones to access
+      work email and collaboration tools (Slack, Teams, Google Workspace) with
+      the IT-approved MDM (Mobile Device Management) profile installed. Personal
+      laptops are not permitted to access internal NovaTech systems, code
+      repositories, or classified data. All work requiring access to such
+      systems must be done on NovaTech-issued, IT-managed devices. Contact the
+      IT Helpdesk to enroll your personal phone in the MDM programme.
+
+--------------------------------------------------------------------------------
+
+Q091. What is the policy on using personal USB drives or external storage?
+
+A.    Personal USB drives, external hard disks, and non-approved cloud storage
+      are not permitted on NovaTech systems. USB ports on NovaTech laptops are
+      managed by endpoint security software and will log any USB activity.
+      Attempting to connect an unapproved USB device may trigger an automatic
+      security alert. For data transfer requirements, use the NovaTech-approved
+      internal file sharing tools (Google Drive / SharePoint). Exceptions for
+      specific project needs must be approved by the VP - IT Ops.
+
+--------------------------------------------------------------------------------
+
+Q092. How do I set up my email on my mobile phone?
+
+A.    To set up NovaTech email on your mobile:
+        1. Download the Microsoft Outlook app (iOS or Android).
+        2. Open the app and enter your NovaTech email address
+           (firstname.lastname@novatech.in).
+        3. You will be redirected to the Microsoft 365 sign-in page.
+        4. Authenticate using your Active Directory password.
+        5. Complete the Microsoft Authenticator MFA setup if prompted.
+        6. IT will push an MDM profile to your phone; accept it to proceed.
+      If you face issues, raise a ticket on helpdesk.novatech.in or call the
+      IT Helpline. Do not use a third-party mail app (Gmail app, etc.) for
+      NovaTech email, as it bypasses security controls.
+
+--------------------------------------------------------------------------------
+
+Q093. What is the process when I return my laptop at exit?
+
+A.    On or before your Last Working Day:
+        1. Back up any personal files NOT related to work (NovaTech data stays).
+        2. Inform the IT Helpdesk (helpdesk@novatech.in) to schedule a device
+           collection appointment.
+        3. The IT team will wipe the device and confirm receipt.
+        4. Get an IT Asset Return Clearance certificate (required for F&F).
+      Failure to return IT assets on or before LWD will result in the market
+      value of the asset being deducted from your Full & Final Settlement.
+
+================================================================================
+J. PASSWORD RESET & ACCOUNT ACCESS
+================================================================================
+
+Q094. How do I reset my Active Directory (work) password?
+
+A.    Self-service password reset (SSPR) is available 24x7:
+        1. Go to password.novatech.in or click "Forgot Password" on any
+           Microsoft 365 login screen.
+        2. Enter your NovaTech email address.
+        3. Verify your identity via Microsoft Authenticator app or registered
+           mobile number OTP.
+        4. Set a new password meeting policy requirements (min 12 characters,
+           uppercase, lowercase, number, special character; cannot reuse last
+           12 passwords).
+      If SSPR fails (e.g., you've lost access to your authenticator), call the
+      IT Helpline at +91-80-4500-7890 for identity-verified manual reset.
+
+--------------------------------------------------------------------------------
+
+Q095. I am locked out of my account. What do I do?
+
+A.    Accounts are locked after 5 consecutive failed login attempts. To unlock:
+        1. Wait 30 minutes for automatic unlock (applies to standard lockouts).
+        2. Or call the IT Helpline: +91-80-4500-7890 (available 24x7).
+        3. Or email helpdesk@novatech.in from a personal email with your
+           employee ID and request for unlock (during business hours).
+      IT will verify your identity using an HR-verified code word set during
+      onboarding before unlocking. Do not share your employee ID or code word
+      with anyone claiming to be IT via email or Slack; IT will always initiate
+      verbal verification via phone.
+
+--------------------------------------------------------------------------------
+
+Q096. How do I set up or recover Microsoft Authenticator?
+
+A.    To set up Microsoft Authenticator on a new phone:
+        1. Download the Microsoft Authenticator app on your new device.
+        2. Go to mysignins.microsoft.com on a browser where you are already
+           signed in.
+        3. Under Security Info > Add Sign-in Method, choose Authenticator App.
+        4. Follow the QR code setup steps.
+      If you have lost access to your old phone and Authenticator simultaneously,
+      call the IT Helpline. IT will temporarily disable MFA, allow you to log in,
+      and then prompt you to re-enroll Authenticator immediately.
+
+--------------------------------------------------------------------------------
+
+Q097. I received a "Your password is about to expire" notification. What do I do?
+
+A.    NovaTech passwords expire every 90 days. When you receive the expiry
+      notification (sent 14 days, 7 days, and 1 day before expiry):
+        1. Press Ctrl+Alt+Delete on your laptop and select Change Password, OR
+        2. Go to account.microsoft.com > Security > Change Password.
+      Change your password before it expires to avoid being locked out. If you
+      miss the window and are locked out, use the SSPR process (see Q094). If
+      on VPN, disconnect before resetting and reconnect after.
+
+--------------------------------------------------------------------------------
+
+Q098. How do I request access to a new tool or internal system?
+
+A.    Access requests are managed on the IT Service Desk:
+        1. Log in to helpdesk.novatech.in.
+        2. Go to Access Requests > New Access Request.
+        3. Specify the tool/system, the access level needed, and business
+           justification.
+        4. Your manager must co-approve the request.
+        5. IT Security evaluates and provisions access within 3 working days.
+      Access to financial systems, HR systems, or client data requires additional
+      approval from the system owner (Finance Head, CPO, etc.). Sharing your
+      credentials with a colleague who needs temporary access is NOT permitted;
+      raise a separate access request for them.
+
+--------------------------------------------------------------------------------
+
+Q099. How do I report a suspected phishing email?
+
+A.    Do NOT click any links or download attachments in a suspected phishing
+      email. To report it:
+        1. In Gmail/Outlook, use the Report Phishing button (available in the
+           three-dot menu of the email).
+        2. Forward the email as an attachment to security@novatech.in.
+        3. Delete the email from your inbox.
+      If you have already clicked a link or entered credentials in a suspected
+      phishing site, report it immediately to security@novatech.in and the IT
+      Helpline. Time is critical in such cases; do not delay. IT Security will
+      guide you through credential reset and device scanning.
+
+================================================================================
+K. VPN & REMOTE ACCESS
+================================================================================
+
+Q100. What VPN client does NovaTech use and how do I install it?
+
+A.    NovaTech uses Cisco AnyConnect for VPN. To install:
+        1. Go to the IT Portal: it.novatech.in/downloads.
+        2. Download the Cisco AnyConnect installer for your operating system
+           (Windows or macOS).
+        3. Run the installer and follow the on-screen steps.
+        4. Once installed, enter the VPN server address: vpn.novatech.in.
+        5. Log in with your Active Directory credentials and approve the MFA
+           push notification on Microsoft Authenticator.
+      Detailed installation instructions with screenshots are in the IT Knowledge
+      Base at it.novatech.in/kb/vpn-setup.
+
+--------------------------------------------------------------------------------
+
+Q101. When am I required to use the VPN?
+
+A.    You must use the VPN whenever you access any NovaTech internal system
+      from outside the office network, including:
+        - Accessing internal applications (HRMS, Jira, Confluence, GitLab)
+        - Connecting to any internal database or file server
+        - Working on client data or confidential projects
+        - Accessing development or staging environments
+      VPN is not required for accessing external SaaS tools (Google Workspace,
+      Slack, Zoom) unless those tools require an internal network for specific
+      integrations. When in doubt, connect to VPN.
+
+--------------------------------------------------------------------------------
+
+Q102. The VPN is slow. What can I do to improve the connection?
+
+A.    Try these steps to improve VPN performance:
+        1. Connect to the VPN server closest to your location (check the server
+           list in AnyConnect for regional options).
+        2. Ensure you are on a wired Ethernet connection rather than WiFi where
+           possible.
+        3. Close unnecessary browser tabs and bandwidth-heavy applications
+           (streaming services, large downloads) while on VPN.
+        4. Restart AnyConnect and reconnect.
+        5. Check your internet speed without VPN; if the base speed is slow,
+           contact your ISP.
+      If issues persist, raise a ticket at helpdesk.novatech.in with details
+      of your internet provider, location, and speed test results.
+
+--------------------------------------------------------------------------------
+
+Q103. Can I use a personal VPN on my NovaTech device?
+
+A.    Personal VPN applications (NordVPN, ExpressVPN, etc.) are NOT permitted
+      on NovaTech-issued devices. They bypass NovaTech's network security
+      controls, may route traffic through unverified servers, and could expose
+      company data. Personal VPNs are flagged by the endpoint security software
+      and will trigger a security alert. On your personal devices, you may use
+      a personal VPN at your discretion, but not simultaneously with the
+      NovaTech corporate VPN.
+
+--------------------------------------------------------------------------------
+
+Q104. What should I do if the VPN disconnects during work?
+
+A.    If the VPN disconnects unexpectedly:
+        1. Reconnect AnyConnect immediately. It usually reconnects automatically.
+        2. If auto-reconnect fails, re-enter your credentials and MFA.
+        3. Check if your internet connection is stable; a VPN drop often indicates
+           an underlying network issue.
+        4. If you are in the middle of a sensitive operation (database write,
+           code push), verify that the operation completed correctly after
+           reconnecting, as VPN drops can cause incomplete transactions.
+      Raise an IT ticket if disconnections are frequent (more than 3 times per
+      day) to allow IT to diagnose and resolve the root cause.
+
+--------------------------------------------------------------------------------
+
+Q105. I am travelling internationally. Can I use the NovaTech VPN?
+
+A.    Yes, the NovaTech VPN (Cisco AnyConnect) works globally. Connect using
+      the same vpn.novatech.in server address. Note the following for
+      international travel:
+        - Ensure your Microsoft Authenticator is set up on your phone and you
+          have your phone with you for MFA approval.
+        - Some countries (China, certain Middle Eastern nations) may restrict
+          or block VPN usage. Check with IT and Legal before travelling to such
+          destinations.
+        - Using public WiFi (hotel, cafe) with VPN is acceptable; without VPN
+          it is not permitted for work access.
+
+================================================================================
+L. CYBERSECURITY & DATA PROTECTION
+================================================================================
+
+Q106. What are my basic cybersecurity responsibilities as an employee?
+
+A.    Every NovaTech employee is responsible for:
+        - Completing mandatory Information Security Awareness training annually.
+        - Using strong, unique passwords and MFA on all work accounts.
+        - Locking your screen (Windows+L or Ctrl+Cmd+Q on Mac) whenever you
+          leave your desk, even for a minute.
+        - Following the clean-desk policy: no confidential documents left
+          unattended; whiteboards cleared after meetings.
+        - Never sharing passwords, 2FA codes, or access credentials with anyone.
+        - Reporting any suspected security incident to security@novatech.in
+          immediately.
+      Cybersecurity is everyone's responsibility. Ignorance of the policy is
+      not a defence against disciplinary action following a breach.
+
+--------------------------------------------------------------------------------
+
+Q107. What is the clean-desk policy and why does it matter?
+
+A.    NovaTech follows a Clean Desk Policy under its ISO 27001 certification:
+        - All confidential documents must be locked away when you leave your
+          desk for more than 15 minutes.
+        - Printouts of confidential data must be collected immediately from
+          the printer and shredded when no longer needed.
+        - Laptop screens must be locked when unattended.
+        - Visitor-visible whiteboards must be cleared after any meeting involving
+          client names, project plans, or financial data.
+      Security spot checks are conducted periodically. Consistent violations
+      will be flagged to your manager.
+
+--------------------------------------------------------------------------------
+
+Q108. What data can I store on my laptop versus on the cloud?
+
+A.    Company data must be stored primarily on approved cloud platforms:
+        - Code: GitLab (internal) or GitHub Enterprise
+        - Documents: Google Drive (NovaTech Workspace) or SharePoint
+        - Designs: Figma, Confluence
+      Temporary local storage on your laptop is acceptable for active work but
+      should be synced to cloud regularly. Highly confidential data (client PII,
+      financial records, credential files) must NEVER be stored unencrypted on
+      a local hard drive. Do not store work data on personal cloud storage
+      accounts (personal Google Drive, Dropbox, iCloud).
+
+--------------------------------------------------------------------------------
+
+Q109. What should I do if I suspect a data breach or lose my laptop?
+
+A.    Act immediately:
+        1. Report to IT Security at security@novatech.in and call the IT
+           Helpline: +91-80-4500-7890 (24x7) within 1 hour of discovery.
+        2. If a device is lost/stolen, report it to local police and obtain
+           an FIR copy.
+        3. Do not attempt to investigate or contain the breach yourself; this
+           can destroy forensic evidence.
+        4. IT will remotely wipe the lost device using the MDM system.
+      NovaTech has a 72-hour breach notification obligation under applicable
+      data protection laws. Delays in reporting internally can result in
+      regulatory penalties for the company and disciplinary action for the
+      employee who delayed the report.
+
+--------------------------------------------------------------------------------
+
+Q110. Can I share client data or internal documents with external parties?
+
+A.    Sharing confidential client data or internal documents with external
+      parties (including freelancers, partners, or personal email) requires:
+        1. Written approval from your manager and the Data Privacy team.
+        2. Execution of an NDA or DPA with the receiving party (coordinate with
+           Legal: legal@novatech.in).
+        3. Data must be shared via secure channels only (encrypted email, secure
+           file transfer tool) — not via personal WhatsApp or Gmail.
+      Sharing NovaTech or client data without authorisation is gross misconduct
+      and may result in immediate termination, civil liability, and criminal
+      prosecution under applicable data protection laws.
+
+--------------------------------------------------------------------------------
+
+Q111. What is social engineering and how do I recognise it?
+
+A.    Social engineering is manipulation that tricks people into divulging
+      confidential information or taking harmful actions. Common forms:
+        - Phishing: Fake emails mimicking IT, HR, or management requesting
+          credentials or urgent action.
+        - Vishing: Unsolicited calls claiming to be IT support, asking for
+          your password or OTP.
+        - Pretexting: Someone impersonating a colleague, vendor, or auditor.
+        - Baiting: USB drives left in common areas, tempting employees to
+          plug them in.
+      NovaTech IT will NEVER ask for your password via email, Slack, or phone.
+      If in doubt, hang up and call back on a verified number. Report any
+      suspicious contact to security@novatech.in.
+
+--------------------------------------------------------------------------------
+
+Q112. What is the acceptable use policy for the internet and work devices?
+
+A.    NovaTech provides internet access and devices for business purposes.
+      Incidental personal use (checking personal email, brief news browsing) is
+      tolerated. The following are strictly prohibited on NovaTech devices and
+      networks:
+        - Accessing or downloading illegal, adult, or offensive content.
+        - Torrenting, downloading pirated software or media.
+        - Cryptocurrency mining using company hardware or bandwidth.
+        - Accessing competitor systems or conducting unauthorised penetration
+          testing.
+        - Streaming personal entertainment for extended periods during work hours.
+      Internet activity on the corporate network is monitored for security
+      purposes. Violations are treated as disciplinary matters.
+
+================================================================================
+M. OFFICE FACILITIES & AMENITIES
+================================================================================
+
+Q113. How do I book a meeting room?
+
+A.    Meeting rooms are booked through Google Calendar:
+        1. Create a new event in Google Calendar.
+        2. Add the room as a guest (e.g., BLR-Conf-Room-A@novatech.in; room
+           list available in the NovaTech People Directory or on the Facilities
+           notice board).
+        3. The calendar will show real-time availability; accept/decline is
+           automated.
+        4. Rooms auto-release after 10 minutes if the meeting does not start
+           (room occupancy sensor triggers this).
+      Booking a room and not using it (ghost booking) is a policy violation;
+      release the room on Google Calendar if your meeting is cancelled. AV
+      setup issues in rooms should be reported to Facilities.
+
+--------------------------------------------------------------------------------
+
+Q114. What facilities are available in the Bengaluru HQ office?
+
+A.    The Bengaluru HQ at NovaTech Tower, Outer Ring Road offers:
+        - Subsidised cafeteria with hot meals, snacks, and beverages
+        - Barista-style coffee bar (complimentary for employees)
+        - Lactation room (bookable via Facilities)
+        - Multi-faith prayer/meditation room
+        - Indoor gaming area (table tennis, foosball) - bookable via Facilities
+        - Medical room with first aid and a nurse available Mon-Fri 9 AM - 6 PM
+        - Creche tie-up facility within 1 km (subsidised for NovaTech employees)
+        - Shower rooms on floors 3, 7, and 12 (accessible via employee ID card)
+        - EV charging stations in the basement parking
+
+--------------------------------------------------------------------------------
+
+Q115. How do I report a facilities maintenance issue (broken chair, AC, etc.)?
+
+A.    Facilities issues can be reported via:
+        - Facilities Helpdesk portal: facilities.novatech.in
+        - Email: facilities@novatech.in
+        - In-person at the Facilities Desk on the Ground Floor (Bengaluru HQ)
+      Include your floor, desk number, and a brief description of the issue.
+      Minor issues (chair, bulb replacement) are resolved within 24 hours.
+      Major issues (AC, plumbing) within 48 hours on weekdays. For urgent safety
+      issues (electrical spark, water leakage), call the Facilities emergency
+      line immediately: +91-80-4500-7801 (24x7).
+
+--------------------------------------------------------------------------------
+
+Q116. Is there a parking facility and how do I register my vehicle?
+
+A.    NovaTech HQ has basement parking available on a first-registered,
+      first-served basis. To register:
+        1. Submit a Parking Registration form on facilities.novatech.in.
+        2. Provide your vehicle registration number, type (2-wheeler, 4-wheeler),
+           and employee ID.
+        3. A parking sticker/barcode is issued within 3 working days.
+      Parking is subject to capacity; there may be a waitlist for 4-wheeler
+      slots at peak times. NovaTech is not liable for damage to or theft from
+      parked vehicles. CCTV is operational in all parking areas.
+
+--------------------------------------------------------------------------------
+
+Q117. What should I do in case of a fire or emergency evacuation?
+
+A.    In a fire alarm or emergency:
+        1. Stop what you are doing; do not try to save files or take belongings.
+        2. Walk (do not run) to the nearest emergency exit. Exit maps are posted
+           on every floor near lift lobbies.
+        3. Do not use lifts during a fire evacuation.
+        4. Proceed to the designated Assembly Point (marked on the ground floor
+           with a green assembly sign).
+        5. Your floor Fire Warden will take a headcount; report to them.
+        6. Do not re-enter the building until the All Clear signal is given.
+      Fire drills are conducted twice a year. Participation is mandatory.
+      If you discover a fire, pull the nearest fire alarm immediately and call
+      the Facilities emergency line: +91-80-4500-7801.
+
+--------------------------------------------------------------------------------
+
+Q118. Can I bring guests or visitors to the office?
+
+A.    Visitors are welcome subject to the following:
+        1. Register your visitor in advance on facilities.novatech.in >
+           Visitor Management > Pre-Register Guest at least 4 hours before arrival.
+        2. The visitor must carry a valid government photo ID (Aadhaar, Passport,
+           or Driving License) for check-in at reception.
+        3. You (the host employee) must be present to receive your visitor at
+           reception; visitors cannot move unescorted beyond the lobby.
+        4. Visitors are issued a time-limited visitor pass valid for the
+           duration of the visit only.
+      Access to server rooms, R&D labs, and restricted floors requires prior
+      written approval from the VP - IT Ops. Never tailgate or allow a visitor
+      to tailgate through a secured door.
+
+================================================================================
+N. PERFORMANCE, GROWTH & EXIT
+================================================================================
+
+Q119. How does the performance review process work?
+
+A.    NovaTech runs a continuous performance management model:
+        - Annual Performance Review (APR): January-February each year. Determines
+          your annual rating, increment, and promotion eligibility.
+        - Mid-Year Review (MYR): July-August. Focuses on goal recalibration and
+          developmental feedback. Does not affect rating.
+        - Quarterly OKR Check-ins: April, July, October, January. Track progress
+          against Objectives and Key Results.
+        - Probation Review: End of month 6 for new joiners.
+      Ratings are on a 5-point scale: 1 (Does Not Meet), 2 (Partially Meets),
+      3 (Meets), 4 (Exceeds), 5 (Exceptional). Most employees receive a 3.
+
+--------------------------------------------------------------------------------
+
+Q120. How is the annual increment determined?
+
+A.    Increments are effective April 1 each year and are communicated in
+      March following the APR. The increment percentage depends on:
+        - Your performance rating.
+        - Market benchmarking data for your level and role.
+        - Company overall performance and budget.
+      A rating of 3 typically corresponds to a market-aligned increment.
+      Ratings of 4 and 5 attract above-market increments. Ratings of 1 and 2
+      may attract zero or minimal increments. Increment percentages are
+      applied to your current CTC. Details are shared in your increment letter
+      available on the HR Portal in March each year.
+
+--------------------------------------------------------------------------------
+
+Q121. How do I get promoted?
+
+A.    Promotions at NovaTech follow the annual Promotion Review cycle (February):
+        1. Your manager nominates you by submitting a Promotion Recommendation
+           on the HR Portal, citing evidence against the criteria for the next
+           level.
+        2. A calibration committee (comprising BU heads and HR) reviews all
+           nominations.
+        3. Approved promotions are effective April 1, along with increments.
+      Exceptional promotions outside the cycle are possible but rare and require
+      CPO and BU Head approval. Typically, a minimum of 18-24 months at the
+      current level and an APR rating of 4 or 5 are prerequisites.
+
+--------------------------------------------------------------------------------
+
+Q122. What is a Performance Improvement Plan (PIP) and what are my rights?
+
+A.    A PIP is a structured 60-90 day plan activated when an employee receives
+      a rating of 1 or 2, or when persistent performance concerns are documented.
+      It outlines specific, measurable goals to be met within the plan period.
+        - Week 1: Goals set and signed by you, your manager, and your HRBP.
+        - Week 4-6: Mid-review and coaching sessions.
+        - Week 8-12: Final assessment and decision.
+      You have the right to:
+        - Understand and agree on the goals.
+        - Receive coaching and support during the PIP.
+        - Appeal the PIP initiation to the CPO if you believe it is unfair.
+      Successful PIP completion removes the performance flag. Failure may result
+      in role change, reassignment, or separation.
+
+--------------------------------------------------------------------------------
+
+Q123. What are the L&D programmes available to me?
+
+A.    NovaTech invests meaningfully in employee development:
+        - NovaTech Academy: Internal LMS with courses on tech, soft skills, and
+          leadership. Accessible at academy.novatech.in.
+        - Udemy for Business: Unlimited access to 20,000+ courses.
+        - Coursera / edX Sponsorship: Up to Rs. 25,000/year for approved
+          certifications (AWS, GCP, PMP, CFA, etc.).
+        - Conference & External Training: Up to Rs. 40,000/year for Senior
+          Engineers and above (manager approval required).
+        - NovaTalks: Bi-weekly 45-minute internal tech talks by NovaTech experts.
+        - Mentorship Programme: 6-month formal mentoring, matched every April
+          and October.
+        - Books Budget: Rs. 3,000/year; reimbursed via expense claim.
+
+--------------------------------------------------------------------------------
+
+Q124. If I use a company-sponsored certification and then resign, do I have to repay?
+
+A.    Yes. If the company-sponsored certification costs more than Rs. 15,000 and
+      you resign within 12 months of completing it, you may be required to repay
+      the pro-rated cost. The repayment amount is calculated as:
+        (Cost of certification x (12 - months since completion)) / 12.
+      This is documented in a Learning Bond Agreement signed before enrolment.
+      Repayment is deducted from your Full & Final Settlement or recovered
+      separately. The obligation does not apply if you are retrenched or if the
+      company initiates the exit.
+
+--------------------------------------------------------------------------------
+
+Q125. How do I resign and what is the notice period?
+
+A.    To resign:
+        1. Submit your resignation via the HRMS Portal (Workday) under
+           My Profile > Resign. This triggers the automated exit workflow.
+        2. Your manager receives a notification and confirms your Last Working
+           Day (LWD) based on the notice period.
+      Notice periods by level:
+        - Probation: 15 calendar days (either party)
+        - IC1 - IC2: 30 calendar days
+        - IC3 - IC4: 60 calendar days
+        - IC5, M1 - M3: 90 calendar days
+        - Director and above: As per individual contract
+      Notice buyout (paying in lieu of notice) is possible with manager and
+      HR approval. Do not stop working before completing your notice period
+      or your F&F may be affected.
+
+--------------------------------------------------------------------------------
+
+Q126. When will I receive my relieving letter and experience certificate?
+
+A.    Your relieving letter and experience certificate are issued within 7
+      working days of your Last Working Day, subject to full exit clearance:
+        - IT asset return confirmed.
+        - All pending expense claims settled.
+        - Knowledge transfer completed (manager sign-off).
+        - Access to all systems revoked.
+      These documents are available for download on the HR Portal under
+      My Documents. NovaTech provides only dates of employment and designation
+      in any external reference checks; qualitative references are not provided
+      without your written consent.
+
+--------------------------------------------------------------------------------
+
+Q127. Does NovaTech conduct background verification and when?
+
+A.    Yes. NovaTech conducts background verification through a third-party agency
+      for all new employees. Verification covers:
+        - Identity (PAN, Aadhaar)
+        - Educational qualifications (degree and mark sheets)
+        - Previous employment (dates, designation, and reason for leaving)
+        - Address verification
+        - Criminal record check
+      Verification is typically completed within 30 days of joining. Any
+      material discrepancy (false degree, undisclosed termination for cause,
+      false dates of employment) discovered during or after verification is
+      grounds for immediate termination without notice or settlement.
+
+================================================================================
+O. MISCELLANEOUS & QUICK REFERENCE
+================================================================================
+
+Q128. What is the policy on personal relationships between colleagues?
+
+A.    NovaTech does not prohibit romantic relationships between colleagues but
+      requires disclosure to HR when a relationship exists between a manager and
+      a direct report, or between employees in positions with significant power
+      differentials. In such cases, HR will take steps to avoid a reporting
+      conflict of interest (typically a reporting line change). Relationships
+      must not affect professional conduct, decisions, or create a perception
+      of favouritism. Any relationship involving harassment or coercion will be
+      treated under the POSH policy.
+
+--------------------------------------------------------------------------------
+
+Q129. What is the policy on media and press interactions?
+
+A.    Only authorised spokespersons (CEO, VP - Marketing, or designated PR leads)
+      may make statements to the media on NovaTech's behalf. If a journalist
+      contacts you for a quote or interview, politely decline and direct them to
+      pr@novatech.in. Sharing information with the media without authorisation,
+      including on social media, may constitute gross misconduct. Personal social
+      media posts are permitted but must not reveal confidential company,
+      client, or product information.
+
+--------------------------------------------------------------------------------
+
+Q130. Can I use AI tools like ChatGPT for my work?
+
+A.    AI tools can significantly boost productivity. However, the following rules
+      apply:
+        - Do NOT paste confidential client data, source code, or personal data
+          into public AI tools (ChatGPT, Gemini, Claude via personal account, etc.).
+          These may store inputs for model training.
+        - NovaTech-approved AI tools (listed on the IT Portal) are permissible
+          for work tasks, as they have enterprise data protection agreements.
+        - All AI-generated work must be reviewed, validated, and owned by you
+          before submission. You are responsible for the accuracy of AI output.
+        - Do not use AI to create content that violates copyright, is misleading,
+          or could constitute fraud.
+      The AI usage policy is under active review; updates will be communicated
+      via the HR Portal.
+
+--------------------------------------------------------------------------------
+
+Q131. Is there a policy on alcohol at office or company events?
+
+A.    Alcohol consumption in the office during working hours is prohibited.
+      At company-sponsored events where alcohol is available:
+        - Consumption is entirely voluntary.
+        - Employees are responsible for their own behaviour and safety.
+        - Driving under the influence after a company event is illegal and will
+          not be treated as a company liability.
+        - Disruptive or offensive behaviour at company events due to alcohol
+          consumption may result in disciplinary action.
+        - Employees with alcohol dependency are encouraged to use the EAP
+          counselling service (see Q084) confidentially.
+
+--------------------------------------------------------------------------------
+
+Q132. What is the policy on secondary employment or starting my own business?
+
+A.    Secondary employment (a second paid job) is not permitted without prior
+      written HR approval. Conditions for approval:
+        - The secondary employer is not a competitor, client, or vendor.
+        - The role does not involve NovaTech intellectual property or clients.
+        - It does not affect your performance or availability during NovaTech
+          work hours.
+      Starting your own company is permitted only if it does not compete with
+      NovaTech, involves no conflict of interest, and you are not a director
+      or significant shareholder in a client or vendor company. Disclose fully
+      via the Conflict of Interest Disclosure Form.
+
+--------------------------------------------------------------------------------
+
+Q133. What are the key contact numbers and emails I should save?
+
+A.    Quick reference contact directory:
+
+        HR Helpdesk (General)      hr@novatech.in
+                                   +91-80-4500-7800 (Mon-Fri, 9 AM - 6 PM IST)
+
+        Payroll Queries            payroll@novatech.in
+
+        IT Helpdesk                helpdesk@novatech.in
+                                   helpdesk.novatech.in
+                                   +91-80-4500-7890 (24x7 for critical issues)
+
+        Security Incidents         security@novatech.in
+
+        POSH / ICC (Confidential)  posh-icc@novatech.in
+
+        Ethics / Whistleblower     ethics@novatech.in
+                                   novatech.ethicspoint.com (anonymous)
+
+        Facilities                 facilities@novatech.in
+                                   facilities.novatech.in
+                                   Emergency: +91-80-4500-7801 (24x7)
+
+        PR / Media Queries         pr@novatech.in
+
+        Legal                      legal@novatech.in
+
+        EAP (Counselling)          1800-XXX-XXXX (24x7, free, confidential)
+
+        HR Portal                  hr.novatech.in
+        IT Portal                  it.novatech.in
+        Travel Portal              travel.novatech.in
+        IT Knowledge Base          it.novatech.in/kb
+        Ethics Portal              novatech.ethicspoint.com
+
+--------------------------------------------------------------------------------
+
+Q134. Where can I find the current NovaTech holiday list?
+
+A.    The annual holiday calendar is published on the HR Portal by December 31
+      of each preceding year. To access it:
+        1. Log in to hr.novatech.in.
+        2. Go to Leave Management > Holiday Calendar > Select Year.
+      You can filter by your office location (Bengaluru, Hyderabad, Pune,
+      Chennai, or Remote) as some holidays are location-specific. The calendar
+      includes all National Public Holidays and location-specific state holidays.
+      It is also available as an ICS file to import into your Google Calendar
+      for convenience.
+
+--------------------------------------------------------------------------------
+
+Q135. How can I provide feedback about this FAQ or suggest a question to add?
+
+A.    We welcome your feedback. To suggest a new question, correction, or
+      update to this FAQ:
+        - Email hr@novatech.in with the subject line: FAQ Feedback
+        - Include the question you would like answered and any relevant context.
+        - Or use the Feedback button on the HR Portal homepage.
+      This FAQ is reviewed and updated every 6 months (January and July).
+      All suggested questions are reviewed by the People & Culture team; those
+      of broad relevance are added in the next revision. If your query is
+      urgent, contact your HRBP directly rather than waiting for the next FAQ
+      update.
+
+================================================================================
+END OF DOCUMENT
+================================================================================
+
+Document Details:
+  Title         : NovaTech Solutions Employee FAQ
+  Version       : 4.0
+  Effective Date: January 1, 2025
+  Next Review   : July 1, 2025
+  Owner         : People & Culture Team
+  Approved by   : Ananya Krishnamurthy, Chief People Officer
+  Contact       : hr@novatech.in | hr.novatech.in
+
+CONFIDENTIAL - For NovaTech Employees Only
+This document contains internal company policy information. Do not distribute
+outside NovaTech Solutions Pvt. Ltd. without written authorisation from HR.
+
+================================================================================

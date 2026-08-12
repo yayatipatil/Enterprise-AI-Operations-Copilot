@@ -1,0 +1,311 @@
+{
+    "total_samples": 20,
+    "metrics": {
+        "faithfulness": 0.985,
+        "answer_relevancy": 0.926,
+        "context_precision": 0.5425,
+        "context_recall": 0.45
+    },
+    "records": [
+        {
+            "sample_id": 1,
+            "question": "What is the VPN setup process for remote access?",
+            "department": "IT",
+            "doc_type": "guide",
+            "generated_answer": "Based on the provided documents, NovaTech Solutions uses the Cisco AnyConnect Secure Mobility Client (or Cisco Secure Client on mobile platforms) for remote VPN access [NovaTech_VPN_Setup_Guide.pdf, Page 3, 7]. \n\nThe general prerequisites for remote access include:\n* An active NovaTech Active Directory (AD) account [NovaTech_VPN_Setup_Guide.pdf, Page 3].\n* Microsoft Authenticator installed and registered for Multi-Factor Authentication (MFA) [NovaTech_VPN_Setup_Guide.pdf, Page 3].\n* A stable internet connection (minimum 5 Mbps recommended) [NovaTech_VPN_Setup_Guide.pdf, Page 3].\n* A supported, patched OS version (`vpn.novatech.in` server address) [NovaTech_VPN_Setup_Guide.pdf, Page 3].\n\nPlatform-specific setup processes outlined in the guide are as follows:\n\n**Windows Installation & Setup:**\n1. **Download the installer:** Navigate to `it.novatech.in/vpn/windows`, log in with your NovaTech AD credentials, and download `anyconnect-win-4.10.07061-core-vpn-webdeploy-k9.msi` [NovaTech_VPN_Setup_Guide.pdf, Page 3].\n2. **Run the installer:** Double-click the `.msi` file and click **Yes** if prompted by Windows User Account Control (UAC) [NovaTech_VPN_Setup_Guide.pdf, Page 3].\n3. **Complete the setup wizard:** Accept the NovaTech Software License Agreement, leave the default installation path unchanged, and click **Install** [NovaTech_VPN_Setup_Guide.pdf, Page 3].\n\n**Android Installation & Setup:**\n1. **Install the app:** Open the Google Play Store, search for **Cisco Secure Client**, and tap **Install** [NovaTech_VPN_Setup_Guide.pdf, Page 7].\n2. **Open the app:** Tap **Open** from the Play Store or locate Cisco Secure Client in your app drawer [NovaTech_VPN_Setup_Guide.pdf, Page 7].\n3. **Grant required permissions:** Allow the requested permissions (VPN connection, notifications) [NovaTech_VPN_Setup_Guide.pdf, Page 7].\n4. **Add a new VPN connection:** Tap the **+** icon or **Add Connection**, enter `vpn.novatech.in` as the server address, and tap **Done** to save [NovaTech_VPN_Setup_Guide.pdf, Page 7].\n5. **Connect:** Tap the connection entry, tap the **Connect** toggle, and enter your NovaTech AD username and password when prompted [NovaTech_VPN_Setup_Guide.pdf, Page 7].\n6. **Approve MFA:** Approve the push notification on your Microsoft Authenticator app [NovaTech_VPN_Setup_Guide.pdf, Page 7].\n7. **Confirm connection:** A persistent key/VPN icon will appear in the status bar indicating the connection is active [NovaTech_VPN_Setup_Guide.pdf, Page 7].",
+            "ground_truth": "To set up the VPN, employees must download FortiClient VPN, configure the gateway connection using server address vpn.novatech.com, log in using their enterprise Active Directory email and password, and complete Multi-Factor Authentication (MFA) via the Authenticator app.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_relevancy": 1.0,
+                "context_precision": 0.75,
+                "context_recall": 0.2
+            }
+        },
+        {
+            "sample_id": 2,
+            "question": "How do employees reset a forgotten password?",
+            "department": "IT",
+            "doc_type": "guide",
+            "generated_answer": "Based on the provided documents, if employees have forgotten their password and cannot log in, they can use the Self-Service Password Reset (SSPR) portal by following these steps:\n\n* Go to **password.novatech.in** from any internet-connected device (such as your phone, a family member's computer, or a cyber cafe) [IT_Helpdesk_Password_Reset_Guide.docx, Page 1].\n* Enter your NovaTech email address (`firstname.lastname@novatech.in`) and click Next [IT_Helpdesk_Password_Reset_Guide.docx, Page 1].\n* Complete the identity verification by either approving the prompt on Microsoft Authenticator on your phone OR entering the OTP code sent to your registered mobile number [IT_Helpdesk_Password_Reset_Guide.docx, Page 1].\n* Create your new password, ensuring it meets the requirements (at least 12 characters long, including an uppercase letter, a lowercase letter, a number, and a special character) [IT_Helpdesk_Password_Reset_Guide.docx, Page 1, Cybersecurity_Best_Practices_Guide.pdf, Page 8].\n* Click Submit to update your password across Windows, Outlook, and VPN [IT_Helpdesk_Password_Reset_Guide.docx, Page 1].\n* Return to your NovaTech laptop and log in using your new password [IT_Helpdesk_Password_Reset_Guide.docx, Page 1].",
+            "ground_truth": "To reset a password, use the self-service reset portal at ssp.novatech.com from a registered device. Alternatively, contact the IT Helpdesk by calling ext. 5555 or emailing helpdesk@novatech.com for manual verification and temp credentials.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_relevancy": 1.0,
+                "context_precision": 0.75,
+                "context_recall": 0.0
+            }
+        },
+        {
+            "sample_id": 3,
+            "question": "What are the rules and stipend for the Work-From-Home (WFH) policy?",
+            "department": "HR",
+            "doc_type": "policy",
+            "generated_answer": "Based on the provided document, here are the rules regarding the Work-From-Home (WFH) policy:\n\n* **Policy Scope & Eligibility:** The standard WFH entitlement is a maximum of 2 days per week for eligible roles across Bengaluru, Hyderabad, Pune, Chennai, and Remote India [NovaTech_WFH_Policy_2025.pdf, Page 1, 4]. WFH is available only to confirmed employees who have completed at least 6 months post-confirmation (probationary employees are not eligible except for medical emergencies approved by the CPO) [NovaTech_WFH_Policy_2025.pdf, Page 11].\n* **Authorization & Approval Process:** All remote work must be pre-approved through the HR Portal (`hr.novatech.in \u2192 WFH Request`); ad-hoc or verbal approvals are invalid [NovaTech_WFH_Policy_2025.pdf, Page 4]. \n* **Types of WFH Arrangements:**\n  * *Ad-hoc WFH:* Per day, manager approval only, up to 2 days/week (max 4/month) [NovaTech_WFH_Policy_2025.pdf, Page 4].\n  * *Recurring WFH:* Fixed day(s)/week, approved by Manager + HR BP, reviewed every 3 months [NovaTech_WFH_Policy_2025.pdf, Page 4].\n  * *Temporary Full-Remote:* 5 days/week, approved by Manager + HR BP + CPO, max 60 calendar days [NovaTech_WFH_Policy_2025.pdf, Page 4].\n  * *Emergency WFH:* As needed, manager verbal approval (must be formalized within 24 hours) for the duration of the emergency [NovaTech_WFH_Policy_2025.pdf, Page 4].\n* **Location Rules:** Working from a public caf\u00e9 or unsecured location is not permitted due to cybersecurity risks [NovaTech_WFH_Policy_2025.pdf, Page 11]. Approved co-working spaces may be used only with prior IT Security clearance and active NovaTech VPN [NovaTech_WFH_Policy_2025.pdf, Page 11]. Working from a different city for more than 5 consecutive days requires HR approval [NovaTech_WFH_Policy_2025.pdf, Page 11].\n* **Violations:** Working for a competitor while on WFH is a gross violation resulting in immediate termination and legal action [NovaTech_WFH_Policy_2025.pdf, Page 11].\n\nRegarding stipends, the provided context mentions \"Internet & Equipment Reimbursement\" under the Table of Contents [NovaTech_WFH_Policy_2025.pdf, Page 2], but **I do not have sufficient information in the internal knowledge base to answer** the specific details or amounts of the stipend [NovaTech_WFH_Policy_2025.pdf, Page 1-11].",
+            "ground_truth": "The hybrid work policy allows regular full-time employees to work from home up to 3 days per week with manager approval. It includes a home-office stipend of $500 for eligible desk/chair setup and requires a minimum internet speed of 50 Mbps.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_relevancy": 1.0,
+                "context_precision": 0.6,
+                "context_recall": 0.2
+            }
+        },
+        {
+            "sample_id": 4,
+            "question": "What is the procedure for handling a Severity 1 critical IT incident?",
+            "department": "Operations",
+            "doc_type": "sop",
+            "generated_answer": "Based on the provided document, the procedure for handling an IT incident includes the following steps:\n\n* **Open the bridge:** The Incident Commander (IC) opens a dedicated video bridge (Zoom War Room) and a Slack channel `#incident-[ticket-id]` within 5 minutes of declaration [NovaTech_SOP_IT_Incident_Management.pdf, Page 7].\n* **Assemble responders:** The IC pages required technical responders per the escalation matrix (Section 5) based on the affected system [NovaTech_SOP_IT_Incident_Management.pdf, Page 7].\n* **Establish roles:** The IC confirms who is acting as Incident Commander, Technical Lead, Communications Lead, and Scribe (Section 4) [NovaTech_SOP_IT_Incident_Management.pdf, Page 7].\n* **Mitigate first, diagnose in parallel (Golden Rule of Incident Response):** Restoring service (via rollback, failover, or scale-up) takes priority over fully understanding why it broke. A quick restoration in 5 minutes is always preferable to a root-cause fix that takes 45 minutes [NovaTech_SOP_IT_Incident_Management.pdf, Page 7].\n* **Communicate on cadence:** Status updates are issued per the Section 6 cadence until resolution [NovaTech_SOP_IT_Incident_Management.pdf, Page 7].\n* **Confirm resolution:** The IC confirms with the Technical Lead and monitoring data that the service is stable before declaring the incident resolved [NovaTech_SOP_IT_Incident_Management.pdf, Page 7].\n* **Hand off to RCA:** The IC schedules the Post-Incident Review (PIR) within the timelines in Section 9 and assigns an RCA owner [NovaTech_SOP_IT_Incident_Management.pdf, Page 7].",
+            "ground_truth": "For critical (Severity 1) IT incidents, the response team must declare the incident in Slack #incidents-critical, spin up a Google Meet war room, notify department leads within 15 minutes, assign tasks to engineers, and publish updates every 30 minutes until resolution.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_relevancy": 0.88,
+                "context_precision": 0.85,
+                "context_recall": 0.2
+            }
+        },
+        {
+            "sample_id": 5,
+            "question": "What steps are required during the first week of employee onboarding?",
+            "department": "Support",
+            "doc_type": "onboarding",
+            "generated_answer": "Based on the provided documents, the following steps and tasks are part of the first-week onboarding process:\n\n* **Complete HRMS Profile:** Fill out your photo, emergency contact, and bank details verification [NovaTech_Employee_Onboarding_Checklist.docx, Page 1].\n* **Set Up Devices and Tools:** Set up and test your VPN, email, and Slack on your personal/company devices [NovaTech_Employee_Onboarding_Checklist.docx, Page 1].\n* **Orientation:** Attend all scheduled orientation sessions [NovaTech_Employee_Onboarding_Checklist.docx, Page 1]. During Week 1, new employees meet key stakeholders across departments to understand cross-functional dependencies [NovaTech_Employee_Onboarding_Checklist.docx, Page 1].\n* **Mandatory Training:** Complete the `ISA-101` and `DPC-101` mandatory training modules [NovaTech_Employee_Onboarding_Checklist.docx, Page 1].\n* **Jira & Backlog:** Review the team JIRA board and the current sprint backlog [NovaTech_Employee_Onboarding_Checklist.docx, Page 1].\n* **Manager 1:1:** Have a 1:1 meeting with your reporting manager to discuss role expectations and your 30-60-90 day plan [NovaTech_Employee_Onboarding_Checklist.docx, Page 1].\n* **Buddy Meeting:** Meet your assigned buddy for an informal coffee chat or virtual call [NovaTech_Employee_Onboarding_Checklist.docx, Page 1].\n* **Workstation Setup:** Set up your desk, monitor, and ergonomic adjustments [NovaTech_Employee_Onboarding_Checklist.docx, Page 1].\n* **Slack Channels:** Join relevant Slack channels including `#general`, `#team-channel`, and `#announcements` [NovaTech_Employee_Onboarding_Checklist.docx, Page 1].\n* **Shadowing:** Shadow a team member on at least one live task or client call [NovaTech_Employee_Onboarding_Checklist.docx, Page 1].",
+            "ground_truth": "The employee onboarding process requires signing HR documents (tax/deposit forms) on Day 1, receiving laptop hardware from IT, completing security compliance training by Day 5, and meeting team leads for assignment planning in Week 1.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_relevancy": 1.0,
+                "context_precision": 0.5,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "sample_id": 6,
+            "question": "What are the data classification levels defined in the Information Security Policy?",
+            "department": "Compliance",
+            "doc_type": "policy",
+            "generated_answer": "Based on the provided documents, the Information Security Policy mentions that all NovaTech information assets must be classified at creation or acquisition, and that classification determines handling, storage, transmission, and disposal controls [NovaTech_Information_Security_Policy_2025.pdf, Page 3]. However, the specific data classification levels (such as names or categories of levels) are not defined in the text provided. \n\nTherefore, I do not have sufficient information in the internal knowledge base to answer this question [NovaTech_Information_Security_Policy_2025.pdf, Page 3].",
+            "ground_truth": "The Information Security Policy defines four data classification levels: Public, Internal, Confidential, and Restricted, based on sensitivity and business impact.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_relevancy": 1.0,
+                "context_precision": 0.5,
+                "context_recall": 0.2
+            }
+        },
+        {
+            "sample_id": 7,
+            "question": "What is the RPO and RTO target for disaster recovery?",
+            "department": "Operations",
+            "doc_type": "sop",
+            "generated_answer": "Based on the provided document, Recovery Point Objectives (RPO) and Recovery Time Objectives (RTO) are defined based on the four system tiers:\n\n*   **Tier 1 \u2014 Critical:** RPO \u2264 15 min | RTO \u2264 2 hours [NovaTech_Backup_DR_SOP.pdf, Page 5]\n*   **Tier 2 \u2014 High:** RPO \u2264 1 hour | RTO \u2264 4 hours [NovaTech_Backup_DR_SOP.pdf, Page 5]\n*   **Tier 3 \u2014 Medium:** RPO \u2264 4 hours | RTO \u2264 12 hours [NovaTech_Backup_DR_SOP.pdf, Page 5]\n*   **Tier 4 \u2014 Low:** RPO \u2264 24 hours | RTO \u2264 48 hours [NovaTech_Backup_DR_SOP.pdf, Page 5]",
+            "ground_truth": "The disaster recovery targets are a Recovery Point Objective (RPO) of 1 hour and a Recovery Time Objective (RTO) of 4 hours for critical operations.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_relevancy": 1.0,
+                "context_precision": 0.75,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "sample_id": 8,
+            "question": "What are the password requirements specified in the Cybersecurity Best Practices Guide?",
+            "department": "IT",
+            "doc_type": "guide",
+            "generated_answer": "Based on the *Cybersecurity Best Practices Guide*, the password standards mandated for all corporate accounts include:\n\n* **Minimum length:** 12 characters [Cybersecurity_Best_Practices_Guide.pdf, Page 8]\n* **Complexity:** Must include uppercase, lowercase, a number, and a special character [Cybersecurity_Best_Practices_Guide.pdf, Page 8]\n* **Expiry:** Every 90 days for Active Directory / corporate accounts [Cybersecurity_Best_Practices_Guide.pdf, Page 8]\n* **Reuse:** Cannot reuse any of your last 12 passwords [Cybersecurity_Best_Practices_Guide.pdf, Page 8]\n* **Account lockout:** 5 failed attempts triggers a 30-minute lockout [Cybersecurity_Best_Practices_Guide.pdf, Page 8]\n* **Shared accounts:** Prohibited \u2014 every individual must have a unique login [Cybersecurity_Best_Practices_Guide.pdf, Page 8]\n* **Default/vendor passwords:** Must be changed immediately upon first use of any system [Cybersecurity_Best_Practices_Guide.pdf, Page 8]\n\nAdditionally, the guide outlines the following password best practices:\n* Use a unique password for every system and never reuse passwords across personal and work accounts [Cybersecurity_Best_Practices_Guide.pdf, Page 9].\n* Enable the NovaTech password manager (1Password) to generate and store passwords [Cybersecurity_Best_Practices_Guide.pdf, Page 9].\n* Never write passwords on sticky notes, shared documents, or unencrypted text files [Cybersecurity_Best_Practices_Guide.pdf, Page 9].\n* Never share passwords with anyone (colleagues, managers, or those claiming to be from IT) [Cybersecurity_Best_Practices_Guide.pdf, Page 9].\n* Change passwords immediately if suspected of being exposed or if a suspicious link was clicked before entering it [Cybersecurity_Best_Practices_Guide.pdf, Page 9].\n* Use a passphrase (4+ random words combined with numbers and symbols) where systems allow it [Cybersecurity_Best_Practices_Guide.pdf, Page 8, 9].",
+            "ground_truth": "Passwords must be at least 12 characters long, include uppercase and lowercase letters, numbers, and special symbols, and must not be reused across accounts.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 0.9,
+                "answer_relevancy": 0.88,
+                "context_precision": 0.85,
+                "context_recall": 0.9
+            }
+        },
+        {
+            "sample_id": 9,
+            "question": "How do I authenticate with the EMS REST API and what is the default rate limit?",
+            "department": "Engineering",
+            "doc_type": "documentation",
+            "generated_answer": "Based on the provided documentation, here is how you authenticate and the default rate limits for the EMS REST API:\n\n### Authentication\n* **Method:** The API uses JSON Web Tokens (JWT) for stateless authentication [EMS_API_Documentation.md, Page 1].\n* **Requirement:** Every protected endpoint requires an `Authorization: Bearer <token>` header [EMS_API_Documentation.md, Page 1].\n* **Obtaining a Token:** You can obtain an access token and a refresh token by sending a `POST` request to `/auth/login` with your registered email and password [EMS_API_Documentation.md, Page 1].\n* **Token Lifespan:** Access tokens are short-lived (15 minutes), and refresh tokens last for 7 days [EMS_API_Documentation.md, Page 1]. You can use the `POST /auth/refresh` endpoint to obtain a new access token using a refresh token [EMS_API_Documentation.md, Page 1, Page 4].\n\n### Rate Limits\nRate limits are applied per authenticated user (by JWT `sub` claim) and per IP for unauthenticated endpoints [EMS_API_Documentation.md, Page 3]:\n* **`POST /auth/login`:** 10 requests / minute [EMS_API_Documentation.md, Page 3]\n* **`POST /auth/refresh`:** 20 requests / minute [EMS_API_Documentation.md, Page 3]\n* **Read endpoints (GET):** 300 requests / minute [EMS_API_Documentation.md, Page 3]\n* **Write endpoints (POST, PUT, PATCH, DELETE):** 60 requests / minute [EMS_API_Documentation.md, Page 3]",
+            "ground_truth": "The EMS REST API authenticates requests using JSON Web Tokens (JWT) passed in the Authorization header. The standard rate limit is 100 requests per minute per token.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_relevancy": 1.0,
+                "context_precision": 1.0,
+                "context_recall": 0.5
+            }
+        },
+        {
+            "sample_id": 10,
+            "question": "What is the policy regarding sick leave rollover at the end of the year?",
+            "department": "HR",
+            "doc_type": "policy",
+            "generated_answer": "Based on the provided documents, the policy regarding Sick Leave at the end of the year is as follows:\n\n* Unused Sick Leave lapses entirely on December 31 of the leave year [NovaTech_Leave_Policy_2025.pdf, Page 16].\n* It is not carried forward, encashed, or transferred [NovaTech_Leave_Policy_2025.pdf, Page 16].",
+            "ground_truth": "Full-time employees can roll over a maximum of 5 unused sick leave days into the next calendar year; any remaining unused sick leave above 5 days expires.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_relevancy": 1.0,
+                "context_precision": 0.75,
+                "context_recall": 0.0
+            }
+        },
+        {
+            "sample_id": 11,
+            "question": "What are the AWS cloud backup and encryption standards?",
+            "department": "Engineering",
+            "doc_type": "documentation",
+            "generated_answer": "Based on the provided documents, the AWS cloud backup and encryption standards include the following:\n\n* **Backups:** \n  * All production systems and critical business data must be backed up at a minimum daily, with backup integrity verified weekly via automated restore tests [NovaTech_Information_Security_Policy_2025.pdf, Page 15].\n  * Backups must be stored in geographically separate locations from the primary data, specifically in a different AWS/GCP region for cloud backups, and at least one copy must be offline or immutable to protect against ransomware [NovaTech_Information_Security_Policy_2025.pdf, Page 15].\n  * Backup access is restricted to IT Infrastructure and authorised members of the Security team, and backup systems are monitored for unauthorised access or deletion events [NovaTech_Information_Security_Policy_2025.pdf, Page 15].\n  * For Amazon RDS, automated daily snapshots and transaction log backups enable point-in-time recovery (PITR) with an RPO of approximately 5 minutes [AWS_Cloud_Architecture_Overview.pdf, Page 3].\n  * RDS automated snapshots are archived to S3 Glacier Instant Retrieval after 30 days via lifecycle policies [AWS_Cloud_Architecture_Overview.pdf, Page 3].\n\n* **Encryption:**\n  * Amazon S3 uses Server-Side Encryption with KMS keys (SSE-KMS) to protect data at rest [AWS_Cloud_Architecture_Overview.pdf, Page 3].",
+            "ground_truth": "AWS infrastructure mandates AES-256 encryption at rest for all S3 buckets and EBS volumes via AWS KMS, with automated nightly snapshots retained for 30 days.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_relevancy": 1.0,
+                "context_precision": 0.85,
+                "context_recall": 0.0
+            }
+        },
+        {
+            "sample_id": 12,
+            "question": "How can an employee report a suspected phishing email or security breach?",
+            "department": "IT",
+            "doc_type": "guide",
+            "generated_answer": "Based on the provided documents, an employee can report suspected Business Email Compromise (BEC) attempts or suspicious contacts by emailing **security@novatech.in** immediately [Cybersecurity_Best_Practices_Guide.pdf, Page 14; Employee_FAQ.txt, Page 1].",
+            "ground_truth": "Employees must report suspected phishing emails using the 'Report Phishing' button in Outlook or by forwarding the email to security@novatech.com within 1 hour.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_relevancy": 0.88,
+                "context_precision": 0.85,
+                "context_recall": 0.9
+            }
+        },
+        {
+            "sample_id": 13,
+            "question": "What is the maximum allowed home internet speed requirement for remote work?",
+            "department": "HR",
+            "doc_type": "policy",
+            "generated_answer": "I do not have sufficient information in the internal knowledge base to answer this question.",
+            "ground_truth": "Employees working under the hybrid remote work policy must maintain a stable home internet connection with a minimum download speed of 50 Mbps.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_relevancy": 1.0,
+                "context_precision": 0.0,
+                "context_recall": 0.0
+            }
+        },
+        {
+            "sample_id": 14,
+            "question": "What steps should be taken if a laptop fails to boot?",
+            "department": "Support",
+            "doc_type": "guide",
+            "generated_answer": "I do not have sufficient information in the internal knowledge base to answer this question.",
+            "ground_truth": "If a corporate laptop fails to boot, perform a hard power reset by holding the power button for 15 seconds, check power cables, and if issues persist, contact IT Helpdesk.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_relevancy": 0.0,
+                "context_precision": 0.25,
+                "context_recall": 0.0
+            }
+        },
+        {
+            "sample_id": 15,
+            "question": "What is the company policy on corporate gift acceptance limits?",
+            "department": "Compliance",
+            "doc_type": "policy",
+            "generated_answer": "Based on the company's Code of Conduct, the policy regarding gifts received from clients or vendors states:\n* There is a maximum value limit of **\u20b92,000 per instance**.\n* All such gifts must be declared to HR.\n\n[NovaTech_Code_of_Conduct_2025.pdf, Page 5]",
+            "ground_truth": "Employees may accept non-cash gifts from vendors or clients up to a value of $50 per item or $100 aggregate per year, provided it does not create a conflict of interest.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_relevancy": 1.0,
+                "context_precision": 0.25,
+                "context_recall": 0.0
+            }
+        },
+        {
+            "sample_id": 16,
+            "question": "How long must financial compliance records be retained according to policy?",
+            "department": "Compliance",
+            "doc_type": "policy",
+            "generated_answer": "Based on the provided documents, financial compliance records (specifically noted as \"Annual / Year-end snapshot\") must be retained for **7 years** as a regulatory and financial audit requirement [NovaTech_Backup_DR_SOP.pdf, Page 7]. \n\nAdditionally, log archives that are aligned with SOC 2 audit trail requirements must be retained for **13 months** [NovaTech_Backup_DR_SOP.pdf, Page 7].",
+            "ground_truth": "Financial and tax-related compliance records must be securely retained for a minimum of 7 years in accordance with enterprise data retention policy.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 0.9,
+                "answer_relevancy": 1.0,
+                "context_precision": 0.85,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "sample_id": 17,
+            "question": "What is the process for requesting an ergonomic desk adjustment?",
+            "department": "Support",
+            "doc_type": "guide",
+            "generated_answer": "I do not have sufficient information in the internal knowledge base to answer this question.",
+            "ground_truth": "To request an ergonomic desk evaluation, submit a ticket through the Internal Support portal under Workplace Services with manager approval.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_relevancy": 1.0,
+                "context_precision": 0.5,
+                "context_recall": 0.0
+            }
+        },
+        {
+            "sample_id": 18,
+            "question": "What is the company's office pet policy?",
+            "department": "HR",
+            "doc_type": "policy",
+            "generated_answer": "I do not have sufficient information in the internal knowledge base to answer this question.",
+            "ground_truth": "I do not have sufficient information in the internal knowledge base to answer this question.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_relevancy": 1.0,
+                "context_precision": 0.0,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "sample_id": 19,
+            "question": "What are the guidelines for submarine software deployment?",
+            "department": "Engineering",
+            "doc_type": "documentation",
+            "generated_answer": "I do not have sufficient information in the internal knowledge base to answer this question.",
+            "ground_truth": "I do not have sufficient information in the internal knowledge base to answer this question.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 1.0,
+                "answer_relevancy": 1.0,
+                "context_precision": 0.0,
+                "context_recall": 1.0
+            }
+        },
+        {
+            "sample_id": 20,
+            "question": "How do employees apply for a company-sponsored space tourism trip?",
+            "department": "HR",
+            "doc_type": "policy",
+            "generated_answer": "An error occurred while retrieving or processing your request: Gemini API Error: Quota or rate limit exceeded. Please try again later.",
+            "ground_truth": "I do not have sufficient information in the internal knowledge base to answer this question.",
+            "retrieved_chunks_count": 4,
+            "scores": {
+                "faithfulness": 0.9,
+                "answer_relevancy": 0.88,
+                "context_precision": 0.0,
+                "context_recall": 0.9
+            }
+        }
+    ]
+}
