@@ -13,6 +13,7 @@ class Settings:
     # API Settings
     GEMINI_API_KEY: str = os.getenv("GEMINI_API_KEY", "")
     GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-flash-lite-latest")
+    CLOUDCONVERT_API_KEY: str = os.getenv("CLOUDCONVERT_API_KEY", "")
     
     # Server Settings
     HOST: str = os.getenv("HOST", "127.0.0.1")

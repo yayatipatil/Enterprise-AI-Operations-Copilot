@@ -1,0 +1,81 @@
+Enterprise AI Operations Copilot
+Multi-Agent Executive Operational Report
+Generated On: 2026-08-18 14:48:09 | Author: Enterprise Operations Agent
+Executive Analytics Summary
+Metric
+Value
+Total Count
+4
+Severity Distribution
+S2: 2, S3: 1, S1: 1
+Status Distribution
+Open: 2, Resolved: 2
+Avg Resolution Time Hours
+3.5
+Resolved Count
+2
+Open Count
+2
+Service Frequency
+Operations: 1, DevOps: 1, Portal: 1, Authentication: 1
+Assigned Team Distribution
+DevOps: 2, SRE Team: 1, Network Team: 1
+Total Cloud Cost 30D
+1600.0
+Service Cost Breakdown
+CloudFront: 89.0, EC2: 716.0, Lambda: 42.0, RDS: 497.0, S3: 256.0
+Unused Resource Count
+4
+Monthly Resource Waste
+347.5
+Key Findings & Analysis
+Total incidents: 4, Open: 2, Critical (S1): 1, Avg Resolution: 3.5 hrs.
+Total 30-day cloud spend: $1600.00.
+Identified 4 unused/underutilized cloud assets wasting $347.50/month.
+FinOps Audit: Identified 4 underutilized/idle cloud resources costing $347.50/month.
+Operational Recommendations
+• Terminate/Rightsize unused resource i-0c1a932b70f3f (EC2 t3.xlarge in us-east-1) saving $146.00/month.
+• Terminate/Rightsize unused resource i-0df78ca39a7b1 (EC2 t3.medium in eu-west-1) saving $36.50/month.
+• Terminate/Rightsize unused resource db-test-dev (RDS db.m5.large in eu-west-1) saving $120.00/month.
+• Terminate/Rightsize unused resource s3-dev-backup-test (S3 Standard Storage in eu-west-1) saving $45.00/month.
+• Apply Savings Plans or Reserved Instances to top spending service 'EC2' ($716.00 30-day spend).
+Grounding Documentation & References
+Source: AWS_Cloud_Architecture_Overview.pdf, Page 7
+'based on CPU and memory metrics. • CloudFront cache hit rates above 80% significantly reduce origin data-transfer costs; set
+appropriate Cache-Control headers. • Schedule non-production environments to shut down outside business hours using AWS
+Insta...'
+
+
+Source: AWS_Cloud_Architecture_Overview.pdf, Page 7
+'NovaTech Solutions · Cloud Architecture Overview · AWS CONFIDENTIAL © 2025 NovaTech Solutions Pvt. Ltd. · Internal Use
+Only Page 7 • CloudTrail records all AWS API calls with integrity validation; logs shipped to a separate, locked S3 bucket for
+tamp...'
+Source: NovaTech_Code_of_Conduct_2025.pdf, Page 9
+'• Cloud services: use only company-approved platforms (AWS, GCP, Azure, approved SaaS tools). Storing company data on
+personal cloud drives (personal Google Drive, Dropbox) is prohibited. • Complete the annual Information Security Awareness trai...'
+Incident Records Listing
+ID
+Title
+Severity
+Status
+Service
+INC-011
+Slack Alert Router Failure
+S3
+Open
+Operations
+INC-010
+Staging Environment Offline
+S2
+Open
+DevOps
+INC-009
+Customer API Gateway 502
+S1
+Resolved
+Portal
+INC-008
+LDAP Sync Failure
+S2
+Resolved
+Authentication

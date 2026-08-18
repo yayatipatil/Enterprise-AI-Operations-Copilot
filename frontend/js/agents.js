@@ -225,40 +225,6 @@ function renderMultiAgentReport(response) {
     const sources = response.sources || [];
     const generatedFiles = response.generated_files || [];
 
-    // Specialist Agent Progress Checkmarks
-    const allKnownAgents = ["RetrievalAgent", "DataAnalysisAgent", "FinOpsAgent", "ReportAgent"];
-    const agentBadges = allKnownAgents.map(agName => {
-        const isUsed = agentsUsed.includes(agName);
-        const displayName = agName.replace("Agent", " Agent");
-        const badgeBg = isUsed ? '#dcfce7' : '#f1f5f9';
-        const badgeColor = isUsed ? '#15803d' : '#94a3b8';
-        const icon = isUsed ? '✓' : '○';
-        return `
-            <div style="background: ${badgeBg}; color: ${badgeColor}; font-size: 0.85rem; font-weight: 600; padding: 6px 12px; border-radius: 20px; display: inline-flex; align-items: center; gap: 6px; border: 1px solid ${isUsed ? '#bbf7d0' : '#e2e8f0'};">
-                <span>${icon}</span> ${escapeHtml(displayName)}
-            </div>
-        `;
-    }).join(' ');
-
-    // Format Supervisor Plan
-    let planHtml = '';
-    if (supervisorPlan.length > 0) {
-        const steps = supervisorPlan.map((s, idx) => `
-            <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--text-primary); margin-bottom: 0.25rem;">
-                <span style="font-weight: bold; color: #4f46e5;">Step ${idx + 1}:</span> ${escapeHtml(s.description || s.agent || 'Execute specialist task')}
-            </div>
-        `).join('');
-
-        planHtml = `
-            <div style="background: rgba(79, 70, 229, 0.04); border: 1px solid rgba(79, 70, 229, 0.2); border-radius: 8px; padding: 1rem; margin-bottom: 1.25rem;">
-                <div style="font-weight: 600; font-size: 0.9rem; color: #4338ca; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
-                    <span>🧠</span> Supervisor Dynamic Execution Plan
-                </div>
-                ${steps}
-            </div>
-        `;
-    }
-
     // Format Metrics Grid
     let metricsHtml = '';
     const metricKeys = Object.keys(metrics);
@@ -337,12 +303,6 @@ function renderMultiAgentReport(response) {
             </div>
         </div>
 
-        <div style="margin-bottom: 1.25rem;">
-            <div style="font-size: 0.8rem; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; margin-bottom: 0.5rem; letter-spacing: 0.5px;">Active Specialist Collaboration Team</div>
-            <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">${agentBadges}</div>
-        </div>
-
-        ${planHtml}
         ${metricsHtml}
         ${recsHtml}
         ${filesHtml}
