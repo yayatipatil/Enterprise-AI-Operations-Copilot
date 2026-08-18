@@ -2,14 +2,9 @@
 
 # 🤖 Enterprise AI Operations Copilot
 
-**A local-first, production-grade AI operations platform built with RAG, LangGraph Agentic Workflows, Multi-Agent Audit Systems, and Model Context Protocol (MCP) — powered by Google Gemini.**
+**A local-first, production-grade AI operations platform built with RAG, LangGraph Agentic Workflows, Multi-Agent Audit Systems, Model Context Protocol (MCP), and CloudConvert-powered Report Conversion — powered by Google Gemini.**
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.100%2B-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![LangGraph](https://img.shields.io/badge/LangGraph-Agentic_Workflows-6f42c1?style=for-the-badge&logo=langchain&logoColor=white)](https://langchain-ai.github.io/langgraph/)
-[![Google Gemini](https://img.shields.io/badge/Google_Gemini-LLM_Backend-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
-[![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector_Store-ff6b35?style=for-the-badge)](https://www.trychroma.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
+
 
 </div>
 
@@ -24,10 +19,10 @@ It progressively combines **five core AI milestones** into a single, unified Sin
 1. 📚 **Phase 1 — RAG Knowledge Assistant**: Grounded Q&A over enterprise policies with strict document citations.
 2. 🤖 **Phase 2 — Agentic Operations Assistant**: Autonomous multi-step tool-use state machines powered by LangGraph.
 3. 🕸️ **Phase 3 — Multi-Agent Audit System**: Supervisor-orchestrated specialist team with Human-in-the-Loop (HITL) approval gates.
-4. 🔌 **Phase 4 — Model Context Protocol (MCP) Ecosystem**: Live connectors for Document Repositories, Client Websites, and GitHub Developer Ecosystems.
+4. 🔌 **Phase 4 — Model Context Protocol (MCP) Ecosystem**: Live connectors for Document Repositories, Client Websites, GitHub Developer Ecosystems, and CloudConvert-powered Report Conversion.
 5. ⚖️ **Phase 5 — RAGAS-Inspired System Evaluation**: Automated benchmarking framework measuring Faithfulness, Relevance, Context Precision, and Context Recall.
 
-> **Local-First & Data Privacy Assurance:** All vector indexing (ChromaDB), document parsing, database operations (SQLite), and statistical calculations (Pandas) run 100% locally on-device. External requests are limited exclusively to Google Gemini for LLM generation.
+> **Local-First & Data Privacy Assurance:** All vector indexing (ChromaDB), document parsing, database operations (SQLite), and statistical calculations (Pandas) run 100% locally on-device. External requests are limited exclusively to Google Gemini for LLM generation and optionally CloudConvert for high-fidelity report format conversions.
 
 ---
 
@@ -35,20 +30,21 @@ It progressively combines **five core AI milestones** into a single, unified Sin
 
 | Category | Feature | Implementation Details |
 |---|---|---|
-| 📚 **RAG & Docs** | **Multi-Format Ingestion** | Parses PDF (`pypdf`), Word (`python-docx`), Text (`.txt`), and Markdown (`.md`) files |
+| 📚 **RAG & Docs** | **Multi-Format Ingestion** | Parses PDF (`pymupdf`), Word (`python-docx`), Text (`.txt`), and Markdown (`.md`) files |
 | 🏷️ **Metadata** | **Auto Department Tagging** | Infers `HR`, `IT`, `Compliance`, `Operations` departments and document types (`SOP`, `Policy`, `Guide`, `Onboarding`, `FAQ`) |
 | 🧠 **Embeddings** | **Local CPU Vector Store** | Computes embeddings via `sentence-transformers/all-MiniLM-L6-v2` and persists to ChromaDB |
-| 💬 **Grounded QA** | **Citation Engine** | Generates answers strictly grounded in retrieved context with brackets citations `[filename, Page X]` |
-| 🤖 **LangGraph** | **StateGraph Single-Agent** | Looping execution graph: `Planner` $\rightarrow$ `SelectTool` $\rightarrow$ `ExecuteTool` $\rightarrow$ `Evaluate` $\rightarrow$ `Synthesize` |
+| 💬 **Grounded QA** | **Citation Engine** | Generates answers strictly grounded in retrieved context with bracket citations `[filename, Page X]` |
+| 🤖 **LangGraph** | **StateGraph Single-Agent** | Looping execution graph: `Planner` → `SelectTool` → `ExecuteTool` → `Evaluate` → `Synthesize` |
 | 🛠️ **Tool Registry** | **Safe Tool Dispatcher** | Centralized tool registry with input filtering, exception catching, and dynamic argument resolution |
 | 📊 **Analytics** | **Deterministic Pandas** | Zero-hallucination statistical metrics on incidents, tickets, cloud costs, and resource utilization |
 | 🕸️ **Multi-Agent** | **Supervisor Orchestrator** | Chief AI Operations Supervisor dynamically selecting and routing to specialist nodes |
 | ☁️ **FinOps** | **Cloud Cost Audit** | Identifies idle EC2/RDS/S3/Lambda resources, calculates monthly cost waste, and recommends savings |
 | 🔌 **MCP Server** | **Document Repository Browser** | Document listing, full-text reading, and version comparison engine (added/removed/modified sections) |
 | 🌐 **MCP Client** | **Website Scraper & Exporter** | Scrapes enterprise client offerings, summarizes company overviews, and exports to Excel (`openpyxl`) |
-| 🐙 **MCP GitHub** | **Developer Ecosystem Auditor**| Audits public repos, tech stacks, open-source maturity ratings, and side-by-side company comparisons |
+| 🐙 **MCP GitHub** | **Developer Ecosystem Auditor** | Audits public repos, tech stacks, open-source maturity ratings, and side-by-side company comparisons |
+| 🔄 **MCP Conversion** | **CloudConvert Report Converter** | Converts generated PDF reports to DOCX, TXT, XLSX, CSV, or HTML via MCP stdio protocol with automatic local fallback |
 | 📄 **Reports** | **Multi-Format Export** | One-click PDF (`ReportLab`), Word (`python-docx`), and Excel (`openpyxl`) report file creation |
-| 🛡️ **Governance** | **Human-in-the-Loop (HITL)**| Interactive approval cards for high-risk actions with persistent SQLite `agent_runs` & `audit_logs` |
+| 🛡️ **Governance** | **Human-in-the-Loop (HITL)** | Interactive approval cards for high-risk actions with persistent SQLite `agent_runs` & `audit_logs` |
 | ⚖️ **Evaluation** | **RAGAS Quality Matrix** | Benchmark suite evaluating Faithfulness, Answer Relevance, Context Precision, and Context Recall |
 
 ---
@@ -57,43 +53,52 @@ It progressively combines **five core AI milestones** into a single, unified Sin
 
 ```mermaid
 graph TD
-    UI["Frontend SPA (Vanilla JS / CSS Layout)"] -->|REST API HTTP| FastAPI["FastAPI Gateway (backend/main.py)"]
+    UI["Frontend SPA"] -->|REST API HTTP| FastAPI["FastAPI Gateway"]
 
-    subgraph Core Processing Engines
-        FastAPI -->|/api/chat| RAG["RAG Pipeline (backend/rag/pipeline.py)"]
-        FastAPI -->|/api/agents| OpsAgent["LangGraph Ops Agent (backend/agents/ops_agent.py)"]
-        FastAPI -->|/api/multi-agent| Supervisor["Multi-Agent Supervisor (backend/agents/supervisor.py)"]
-        FastAPI -->|/api/mcp| MCPAgent["MCP Coordinator (backend/agents/mcp_agent.py)"]
-        FastAPI -->|/api/evaluation| Evaluation["RAGAS Benchmarking (backend/evaluation/)"]
+    subgraph CoreEngines["Core Processing Engines"]
+        FastAPI -->|/api/chat| RAG["RAG Pipeline"]
+        FastAPI -->|/api/agents| OpsAgent["LangGraph Ops Agent"]
+        FastAPI -->|/api/multi-agent| Supervisor["Multi-Agent Supervisor"]
+        FastAPI -->|/api/mcp| MCPAgent["MCP Coordinator"]
+        FastAPI -->|/api/reports| Reports["Reports & Conversion"]
+        FastAPI -->|/api/evaluation| Evaluation["RAGAS Benchmarking"]
     end
 
-    subgraph Specialist Agents
-        Supervisor --> RetrievalAgent["Retrieval Agent (ChromaDB Search)"]
-        Supervisor --> DataAnalysisAgent["Data Analysis Agent (SQL + Pandas)"]
-        Supervisor --> FinOpsAgent["FinOps Agent (Cloud Cost Audit)"]
-        Supervisor --> ReportAgent["Report Agent (PDF/Word/Excel Export)"]
+    subgraph SpecialistAgents["Specialist Agents"]
+        Supervisor --> RetrievalAgent["Retrieval Agent"]
+        Supervisor --> DataAnalysisAgent["Data Analysis Agent"]
+        Supervisor --> FinOpsAgent["FinOps Agent"]
+        Supervisor --> ReportAgent["Report Agent"]
         Supervisor --> MCPAgent
     end
 
-    subgraph Execution & Data Layer
-        OpsAgent --> ToolRegistry["Tool Registry (backend/tools/registry.py)"]
-        Specialist Agents --> ToolRegistry
-        
-        ToolRegistry --> SQLite[("SQLite Database (enterprise.db)")]
-        ToolRegistry --> ChromaDB[("ChromaDB Vector Store (data/chroma)")]
+    subgraph DataLayer["Execution and Data Layer"]
+        OpsAgent --> ToolRegistry["Tool Registry"]
+        RetrievalAgent --> ToolRegistry
+        DataAnalysisAgent --> ToolRegistry
+        FinOpsAgent --> ToolRegistry
+        ReportAgent --> ToolRegistry
+
+        ToolRegistry --> SQLite[("SQLite Database")]
+        ToolRegistry --> ChromaDB[("ChromaDB Vector Store")]
         ToolRegistry --> Pandas["Pandas Analytics Engine"]
         ToolRegistry --> ReportGenerators["ReportLab / openpyxl / docx"]
-        
+
         MCPAgent --> DocServer["Document MCP Server"]
         MCPAgent --> WebConnector["Website MCP Connector"]
         MCPAgent --> GitHubConnector["GitHub MCP Connector"]
+
+        Reports -->|MCP stdio| ReportMCPClient["Report MCP Client"]
+        ReportMCPClient -->|stdio transport| ReportMCPServer["Report Conversion MCP Server"]
+        ReportMCPServer --> CloudConvert["CloudConvert API (+ Local Fallback)"]
     end
 
-    subgraph Intelligence Backend
-        RAG --> Gemini["Google Gemini API (gemini-flash-lite-latest)"]
+    subgraph LLMLayer["Intelligence Backend"]
+        RAG --> Gemini["Google Gemini API"]
         OpsAgent --> Gemini
         Supervisor --> Gemini
         MCPAgent --> Gemini
+        DocServer --> Gemini
     end
 ```
 
@@ -101,7 +106,7 @@ graph TD
 
 ## 🛠️ Complete Tool Registry Inventory
 
-The system includes a centralized **Tool Registry** ([`backend/tools/registry.py`](file:///d:/Enterprise%20Ops%20Copilot/backend/tools/registry.py)) that exposes registered tools for single-agent and multi-agent workflows:
+The system includes a centralized **Tool Registry** that exposes registered tools for single-agent and multi-agent workflows:
 
 | Category | Tool Name | Description | Key Inputs |
 |---|---|---|---|
@@ -135,20 +140,45 @@ The system includes a centralized **Tool Registry** ([`backend/tools/registry.py
 
 ## 🔌 Model Context Protocol (MCP) Ecosystem
 
-The platform implements three robust Model Context Protocol (MCP) connectors in `backend/mcp/`:
+The platform implements **four** Model Context Protocol (MCP) connectors spanning `backend/mcp/`:
 
-### 1. Document MCP Server ([`document_server.py`](file:///d:/Enterprise%20Ops%20Copilot/backend/mcp/document_server.py))
-- **`list_documents(query)`**: Discovers matching enterprise files in the local repository.
-- **`read_document(query_or_filename)`**: Extracts full document text and metadata.
-- **`compare_documents(doc1_identifier, doc2_identifier)`**: Performs line-by-line and section-level comparison between policy versions (e.g. Leave Policy 2024 vs 2025), returning executive summary, added sections, removed provisions, and modified guidelines.
+### 1. Document MCP Server (`document_server.py`)
+- **`list_documents(query)`**: Discovers matching enterprise files in the local knowledge base repository.
+- **`read_document(query_or_filename)`**: Extracts full document text and metadata (department, type, modification date, page count).
+- **`compare_documents(doc1_identifier, doc2_identifier)`**: Performs clause-by-clause AI-powered comparison between policy versions (e.g. Leave Policy 2024 vs 2025), returning an executive summary, added sections, removed provisions, and modified guidelines. Falls back to line-level text diff if Gemini is unavailable.
 
-### 2. Website MCP Connector ([`website_connector.py`](file:///d:/Enterprise%20Ops%20Copilot/backend/mcp/website_connector.py))
+### 2. Website MCP Connector (`website_connector.py`)
 - **`fetch_client_website(client_name)`**: Fetches company overview, core services, key offerings, and industry classification for registered clients (Microsoft, IBM, TCS, Infosys, Wipro, Accenture, Capgemini, Cognizant).
 - **`export_client_data_to_excel(client_name)`**: Generates a stylized `.xlsx` report file using `openpyxl`, saving it to `backend/reports/` for direct UI download.
 
-### 3. GitHub MCP Connector ([`github_connector.py`](file:///d:/Enterprise%20Ops%20Copilot/backend/mcp/github_connector.py))
-- **`analyze_client_github(client_name)`**: Audits a client's GitHub organization (public repos, stars, followers, top languages, open-source maturity score, active innovation areas).
+### 3. GitHub MCP Connector (`github_connector.py`)
+- **`analyze_client_github(client_name)`**: Audits a client's GitHub organization — public repos, stars, followers, top languages, open-source maturity score, and active innovation areas.
 - **`compare_clients_github(client_names)`**: Performs side-by-side comparative analysis across multiple enterprise GitHub organizations, highlighting cloud leaders, AI/ML leaders, open-source champions, and key differentiators.
+
+### 4. Report Conversion MCP Server + CloudConvert (`servers/report_conversion/`)
+
+This is a **dedicated MCP subprocess server** communicating over the **stdio transport** using the official Python MCP SDK. It exposes a single tool:
+
+- **`convert_report_format(report_path, target_format)`**: Converts any generated PDF report into `DOCX`, `TXT`, `XLSX`, `CSV`, or `HTML`.
+
+**Conversion Strategy (two-tier):**
+
+| Mode | Trigger | Engine |
+|---|---|---|
+| **CloudConvert API** | `CLOUDCONVERT_API_KEY` set & valid | Official CloudConvert SDK: creates a Job → uploads PDF → waits → downloads output |
+| **Local Fallback** | No key / placeholder / SDK failure | PyMuPDF + python-docx + openpyxl + pandas for full local conversion |
+
+**Security:** The server enforces path containment — all `report_path` values must resolve within `backend/reports/` to prevent directory traversal attacks.
+
+**MCP Client → Server flow:**
+```
+FastAPI /api/reports/{filename}/convert
+    └─► ReportMCPClient (stdio_client)
+            └─► ReportConversionMCPServer (subprocess)
+                    └─► CloudConvertService
+                            ├── CloudConvert API (if key configured)
+                            └── Local fallback (PyMuPDF / docx / openpyxl)
+```
 
 ---
 
@@ -196,7 +226,7 @@ Outputs comparative JSON results (`baseline_results.json` vs `optimized_results.
 Enterprise Ops Copilot/
 ├── run.py                      # One-command server startup & database initialization script
 ├── requirements.txt            # Python dependencies (FastAPI, LangGraph, ChromaDB, Gemini, openpyxl, etc.)
-├── .env.example                # Configuration template
+├── .env.example                # Configuration template (includes CLOUDCONVERT_API_KEY)
 ├── .env                        # Local environment credentials (gitignored)
 │
 ├── frontend/                   # Single Page Application (SPA)
@@ -216,14 +246,14 @@ Enterprise Ops Copilot/
 │
 ├── backend/                    # FastAPI Backend Codebase
 │   ├── main.py                 # FastAPI application, CORS, lifespan hook, middleware, static mounts
-│   ├── config.py               # Settings manager (paths, API keys, chunk parameters)
+│   ├── config.py               # Settings manager (paths, API keys, chunk params, CLOUDCONVERT_API_KEY)
 │   │
 │   ├── api/                    # REST API Endpoint Routers
 │   │   ├── chat.py             # POST /api/chat — RAG Q&A handler
 │   │   ├── documents.py        # GET /api/documents, POST /api/documents/ingest
 │   │   ├── agents.py           # POST /api/agents/execute, /api/multi-agent/execute, /api/agents/approve
 │   │   ├── mcp.py              # POST /api/mcp/execute, /client-website, /export-client-excel, /github/*
-│   │   ├── reports.py          # GET /api/reports — List & download generated reports
+│   │   ├── reports.py          # GET /api/reports, POST /api/reports/{filename}/convert (MCP-powered)
 │   │   └── evaluation.py       # POST /api/evaluation/run — Benchmarking execution
 │   │
 │   ├── rag/                    # Retrieval-Augmented Generation Engine
@@ -238,7 +268,7 @@ Enterprise Ops Copilot/
 │   │
 │   ├── llm/                    # Language Model Provider Abstraction
 │   │   ├── base.py             # Abstract LLM provider base class
-│   │   └── gemini.py           # Google Gemini API provider (`google-genai` / `google.generativeai`)
+│   │   └── gemini.py           # Google Gemini API provider (google-genai)
 │   │
 │   ├── agents/                 # LangGraph Agentic Workflows
 │   │   ├── state.py            # AgentState TypedDict dictionary
@@ -264,10 +294,25 @@ Enterprise Ops Copilot/
 │   │   └── output_tools.py     # Markdown, Table, JSON, CSV output formatters
 │   │
 │   ├── mcp/                    # Model Context Protocol Implementation
-│   │   ├── document_server.py  # Document server & policy diff comparator
+│   │   ├── __init__.py         # MCP package initializer
+│   │   ├── document_server.py  # Document server & policy diff comparator (AI + text fallback)
 │   │   ├── website_connector.py # Client website scraper & Excel exporter
 │   │   ├── github_connector.py  # GitHub developer ecosystem analyzer & comparator
-│   │   └── client/             # Async HTTP client adapters for Website, GitHub & Report MCPs
+│   │   │
+│   │   ├── client/             # MCP Client Adapters
+│   │   │   ├── website_mcp_client.py   # Website connector MCP client
+│   │   │   ├── github_mcp_client.py    # GitHub analyzer MCP client
+│   │   │   └── report_mcp_client.py    # Report conversion MCP client (stdio transport)
+│   │   │
+│   │   └── servers/            # Standalone MCP Subprocess Servers
+│   │       ├── website_connector/      # Website scraper MCP server
+│   │       ├── github_analyzer/        # GitHub analysis MCP server
+│   │       └── report_conversion/      # Report format conversion MCP server
+│   │           ├── server.py           # MCP server entry point (stdio)
+│   │           ├── tools/
+│   │           │   └── conversion_tools.py  # convert_report_format tool handler
+│   │           └── services/
+│   │               └── cloudconvert_service.py  # CloudConvert API + local fallback engine
 │   │
 │   ├── database/               # Relational Database Layer
 │   │   ├── database.py         # SQLAlchemy engine & session factory
@@ -276,27 +321,19 @@ Enterprise Ops Copilot/
 │   │
 │   ├── evaluation/             # Quality Benchmarking
 │   │   ├── dataset.json        # Evaluation test questions & ground truth
-│   │   ├── baseline_results.json # Initial RAG evaluation results
-│   │   ├── optimized_results.json # Post-optimization RAG evaluation results
-│   │   └── ragas_evaluation.py # Faithfulness/Relevance/Precision/Recall runner
+│   │   ├── baseline_results.json    # Initial RAG evaluation results
+│   │   ├── optimized_results.json   # Post-optimization RAG evaluation results
+│   │   └── ragas_evaluation.py      # Faithfulness/Relevance/Precision/Recall runner
 │   │
-│   └── reports/                # Storage folder for generated PDF, Word, and Excel files
+│   └── reports/                # Storage for generated PDF, Word, Excel, and converted files
+│                               # (gitignored — populated at runtime)
 │
-├── data/                       # Local Data Storage (Created on boot)
+├── data/                       # Local Data Storage (created on boot)
 │   ├── chroma/                 # Persistent ChromaDB vector index files
 │   └── enterprise.db           # SQLite database file
 │
 ├── knowledge_base/             # Drop enterprise files here (HR/, IT/, Compliance/)
-├── datasets/                   # Generated operational CSV files
-└── tests/                      # Pytest Test Suite
-    ├── test_agents.py          # Phase 2 Ops Agent tests
-    ├── test_chunking.py        # Text splitter tests
-    ├── test_db.py              # Database seeding & model tests
-    ├── test_e2e_integration.py # Full API end-to-end integration tests
-    ├── test_loaders.py         # Document parser tests
-    ├── test_multi_agent.py     # Phase 3 Supervisor multi-agent tests
-    ├── test_ops_agent.py       # LangGraph state machine tests
-    └── test_phase2_hardening.py# Tool registry & error boundary hardening tests
+└── datasets/                   # Generated operational CSV files (incidents, tickets, costs, resources)
 ```
 
 ---
@@ -356,9 +393,18 @@ Enterprise Ops Copilot/
   - **Payload**: `{"client_name": "Microsoft", "analysis_data": {...}, "format_type": "pdf|docx|xlsx"}`
   - **Returns**: Exports GitHub analysis report file.
 
-### Reports & Evaluation Endpoints
+### Reports & CloudConvert Conversion Endpoints
 - `GET /api/reports`
-  - **Returns**: List of generated PDF, Word, and Excel report files available for download.
+  - **Returns**: List of all generated PDF, Word, and Excel report files available for download, sorted newest first.
+- `GET /api/reports/mcp/tools`
+  - **Returns**: Introspects and returns tool schemas exposed by the Report Conversion MCP Server.
+- `POST /api/reports/{filename}/convert`
+  - **Payload**: `{"target_format": "docx|txt|xlsx|csv|html"}`
+  - **Flow**: FastAPI → `ReportMCPClient` (stdio) → `ReportConversionMCPServer` (subprocess) → `CloudConvertService` (API or local fallback)
+  - **Returns**: `status`, `original_file`, `converted_file`, `target_format`, `file_path`, `download_url`, `message`
+  - **Security**: Path traversal protection — only files inside `backend/reports/` can be converted.
+
+### Phase 5: System Evaluation Endpoints
 - `POST /api/evaluation/run`
   - **Returns**: Benchmarks current system performance against `dataset.json`, generating scores for Faithfulness, Relevance, Precision, and Recall.
 
@@ -368,7 +414,8 @@ Enterprise Ops Copilot/
 
 ### 1. Prerequisites
 - **Python 3.10+** installed
-- A **Google Gemini API Key** (Free tier available at [ai.google.dev](https://ai.google.dev/))
+- A **Google Gemini API Key** (free tier available at [ai.google.dev](https://ai.google.dev/))
+- *(Optional)* A **CloudConvert API Key** for high-fidelity report format conversions ([cloudconvert.com](https://cloudconvert.com/) — free sandbox available)
 
 ### 2. Repository Setup
 
@@ -397,24 +444,34 @@ Create `.env` from `.env.example`:
 cp .env.example .env
 ```
 
-Edit `.env` to configure your API key:
+Edit `.env` to configure your API keys and settings:
+
 ```env
+# ── Required ─────────────────────────────────────
 GEMINI_API_KEY=your_actual_gemini_api_key_here
 GEMINI_MODEL=gemini-flash-lite-latest
 
+# ── Server ───────────────────────────────────────
 HOST=127.0.0.1
 PORT=8000
 LOG_LEVEL=info
 
-# RAG Settings
+# ── RAG Settings ─────────────────────────────────
 CHUNK_SIZE=600
 CHUNK_OVERLAP=120
 RETRIEVAL_TOP_K=5
 
-# Persistent Database Paths
+# ── Database Paths ────────────────────────────────
 DATABASE_URL=sqlite:///./data/enterprise.db
 CHROMA_DB_PATH=./data/chroma
+
+# ── CloudConvert (Optional) ───────────────────────
+# Get a free API key at https://cloudconvert.com/
+# If left blank or set to placeholder, local conversion fallback is used automatically.
+CLOUDCONVERT_API_KEY=your_cloudconvert_api_key_here
 ```
+
+> **Note on CloudConvert:** If `CLOUDCONVERT_API_KEY` is not set or is set to a placeholder value, the system automatically falls back to a fully local conversion engine (PyMuPDF + python-docx + openpyxl + pandas). No functionality is lost — all five output formats (DOCX, TXT, XLSX, CSV, HTML) remain available.
 
 ### 4. Launch System
 
@@ -437,6 +494,7 @@ Open your browser and navigate to **[http://127.0.0.1:8000](http://127.0.0.1:800
 ## 📋 Comprehensive Usage Guide
 
 ### 1. Knowledge Base Document Ingestion
+
 Drop any PDF, Word, Markdown, or Text files into `knowledge_base/`:
 ```
 knowledge_base/
@@ -469,23 +527,14 @@ Navigate to **Developer Ecosystem** or **MCP Document Server** tabs:
 - *"Compare Microsoft and Google GitHub developer ecosystems side by side."*
 - *"Compare Leave Policy 2024 and Leave Policy 2025 to find added and removed provisions."*
 
----
-
-## 🧪 Testing Suite Execution
-
-Run the complete pytest test suite:
-
-```bash
-python -m pytest tests/ -v
-```
-
-Run specific test modules:
-```bash
-python -m pytest tests/test_agents.py -v             # Phase 2 Ops Agent tests
-python -m pytest tests/test_multi_agent.py -v        # Phase 3 Supervisor Multi-Agent tests
-python -m pytest tests/test_phase2_hardening.py -v   # Tool registry safety limit tests
-python -m pytest tests/test_e2e_integration.py -v    # End-to-end system integration tests
-```
+### 5. Report Conversion via CloudConvert MCP
+After any agent generates a PDF report (visible in the **Reports Archive**):
+1. Select the PDF report in the UI.
+2. Choose your target format: **DOCX**, **TXT**, **XLSX**, **CSV**, or **HTML**.
+3. Click **Convert** — the system invokes the Report Conversion MCP Server via stdio transport.
+4. If `CLOUDCONVERT_API_KEY` is configured, conversion uses the CloudConvert API for high-fidelity output.
+5. If no key is set, the local PyMuPDF/python-docx/openpyxl engine runs automatically.
+6. The converted file is saved to `backend/reports/` and immediately available for download.
 
 ---
 
