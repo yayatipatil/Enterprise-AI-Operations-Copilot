@@ -1,10 +1,8 @@
 <div align="center">
 
-![Enterprise AI Operations Copilot Banner](https://raw.githubusercontent.com/yayatipatil/Enterprise-AI-Operations-Copilot/main/docs/banner.png)
-
 # 🤖 Enterprise AI Operations Copilot
 
-**A local-first, production-grade AI operations platform built with RAG, LangGraph Agents, Multi-Agent Audit Systems, and RAGAS Evaluation — all powered by Google Gemini.**
+**A local-first, production-grade AI operations platform built with RAG, LangGraph Agentic Workflows, Multi-Agent Audit Systems, and Model Context Protocol (MCP) — powered by Google Gemini.**
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.100%2B-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
@@ -17,429 +15,465 @@
 
 ---
 
-## 📖 Overview
+## 📖 Executive Summary & Vision
 
-The **Enterprise AI Operations Copilot** is a complete, local-first AI platform that transforms how operations teams interact with their data, documents, and infrastructure. It progressively introduces AI milestones — from intelligent document Q&A, to autonomous operational analysis, to a fully coordinated multi-agent audit system — all through a single, beautiful single-page dashboard.
+The **Enterprise AI Operations Copilot** is a local-first, enterprise-grade AI platform designed to transform how IT operations, DevOps, compliance, FinOps, and leadership teams interact with operational metrics, organizational policy documents, and developer ecosystems.
 
-> **Everything runs locally.** Embeddings are computed on-device via `sentence-transformers`. The only external API call is to Google Gemini for language generation.
+It progressively combines **five core AI milestones** into a single, unified Single Page Application (SPA) dashboard:
+
+1. 📚 **Phase 1 — RAG Knowledge Assistant**: Grounded Q&A over enterprise policies with strict document citations.
+2. 🤖 **Phase 2 — Agentic Operations Assistant**: Autonomous multi-step tool-use state machines powered by LangGraph.
+3. 🕸️ **Phase 3 — Multi-Agent Audit System**: Supervisor-orchestrated specialist team with Human-in-the-Loop (HITL) approval gates.
+4. 🔌 **Phase 4 — Model Context Protocol (MCP) Ecosystem**: Live connectors for Document Repositories, Client Websites, and GitHub Developer Ecosystems.
+5. ⚖️ **Phase 5 — RAGAS-Inspired System Evaluation**: Automated benchmarking framework measuring Faithfulness, Relevance, Context Precision, and Context Recall.
+
+> **Local-First & Data Privacy Assurance:** All vector indexing (ChromaDB), document parsing, database operations (SQLite), and statistical calculations (Pandas) run 100% locally on-device. External requests are limited exclusively to Google Gemini for LLM generation.
 
 ---
 
-## ✨ Features at a Glance
+## ✨ Features & Capabilities Inventory
 
-| | Feature | Description |
+| Category | Feature | Implementation Details |
 |---|---|---|
-| 📚 | **RAG Knowledge Assistant** | Upload enterprise docs (PDF, DOCX, TXT, MD) and ask grounded questions with source citations |
-| 🤖 | **Agentic Ops Assistant** | LangGraph planner decomposes complex operational tasks and executes a full tool-use loop |
-| 🔍 | **Multi-Agent Audit System** | Supervisor-routed specialist team (Retrieval + DataAnalysis + FinOps + Report + MCP) |
-| ☁️ | **Cloud FinOps Analysis** | Identifies idle/unused cloud resources and generates cost-optimization recommendations |
-| 📊 | **Report Generation** | One-click PDF, Word (.docx), and Excel report exports from any agent workflow |
-| 🌐 | **MCP Integration** | Live client website scraping, GitHub ecosystem audits, and document repository browsing |
-| 🧪 | **RAGAS Evaluation** | Automated quality measurement: Faithfulness, Answer Relevance, Context Precision & Recall |
-| 🛡️ | **Human-in-the-Loop** | Interactive approval gates for high-risk actions (e.g. terminating cloud resources) |
+| 📚 **RAG & Docs** | **Multi-Format Ingestion** | Parses PDF (`pypdf`), Word (`python-docx`), Text (`.txt`), and Markdown (`.md`) files |
+| 🏷️ **Metadata** | **Auto Department Tagging** | Infers `HR`, `IT`, `Compliance`, `Operations` departments and document types (`SOP`, `Policy`, `Guide`, `Onboarding`, `FAQ`) |
+| 🧠 **Embeddings** | **Local CPU Vector Store** | Computes embeddings via `sentence-transformers/all-MiniLM-L6-v2` and persists to ChromaDB |
+| 💬 **Grounded QA** | **Citation Engine** | Generates answers strictly grounded in retrieved context with brackets citations `[filename, Page X]` |
+| 🤖 **LangGraph** | **StateGraph Single-Agent** | Looping execution graph: `Planner` $\rightarrow$ `SelectTool` $\rightarrow$ `ExecuteTool` $\rightarrow$ `Evaluate` $\rightarrow$ `Synthesize` |
+| 🛠️ **Tool Registry** | **Safe Tool Dispatcher** | Centralized tool registry with input filtering, exception catching, and dynamic argument resolution |
+| 📊 **Analytics** | **Deterministic Pandas** | Zero-hallucination statistical metrics on incidents, tickets, cloud costs, and resource utilization |
+| 🕸️ **Multi-Agent** | **Supervisor Orchestrator** | Chief AI Operations Supervisor dynamically selecting and routing to specialist nodes |
+| ☁️ **FinOps** | **Cloud Cost Audit** | Identifies idle EC2/RDS/S3/Lambda resources, calculates monthly cost waste, and recommends savings |
+| 🔌 **MCP Server** | **Document Repository Browser** | Document listing, full-text reading, and version comparison engine (added/removed/modified sections) |
+| 🌐 **MCP Client** | **Website Scraper & Exporter** | Scrapes enterprise client offerings, summarizes company overviews, and exports to Excel (`openpyxl`) |
+| 🐙 **MCP GitHub** | **Developer Ecosystem Auditor**| Audits public repos, tech stacks, open-source maturity ratings, and side-by-side company comparisons |
+| 📄 **Reports** | **Multi-Format Export** | One-click PDF (`ReportLab`), Word (`python-docx`), and Excel (`openpyxl`) report file creation |
+| 🛡️ **Governance** | **Human-in-the-Loop (HITL)**| Interactive approval cards for high-risk actions with persistent SQLite `agent_runs` & `audit_logs` |
+| ⚖️ **Evaluation** | **RAGAS Quality Matrix** | Benchmark suite evaluating Faithfulness, Answer Relevance, Context Precision, and Context Recall |
 
 ---
 
-## 🏗️ System Architecture
+## 🏗️ System Architecture & Data Flow
+
+```mermaid
+graph TD
+    UI["Frontend SPA (Vanilla JS / CSS Layout)"] -->|REST API HTTP| FastAPI["FastAPI Gateway (backend/main.py)"]
+
+    subgraph Core Processing Engines
+        FastAPI -->|/api/chat| RAG["RAG Pipeline (backend/rag/pipeline.py)"]
+        FastAPI -->|/api/agents| OpsAgent["LangGraph Ops Agent (backend/agents/ops_agent.py)"]
+        FastAPI -->|/api/multi-agent| Supervisor["Multi-Agent Supervisor (backend/agents/supervisor.py)"]
+        FastAPI -->|/api/mcp| MCPAgent["MCP Coordinator (backend/agents/mcp_agent.py)"]
+        FastAPI -->|/api/evaluation| Evaluation["RAGAS Benchmarking (backend/evaluation/)"]
+    end
+
+    subgraph Specialist Agents
+        Supervisor --> RetrievalAgent["Retrieval Agent (ChromaDB Search)"]
+        Supervisor --> DataAnalysisAgent["Data Analysis Agent (SQL + Pandas)"]
+        Supervisor --> FinOpsAgent["FinOps Agent (Cloud Cost Audit)"]
+        Supervisor --> ReportAgent["Report Agent (PDF/Word/Excel Export)"]
+        Supervisor --> MCPAgent
+    end
+
+    subgraph Execution & Data Layer
+        OpsAgent --> ToolRegistry["Tool Registry (backend/tools/registry.py)"]
+        Specialist Agents --> ToolRegistry
+        
+        ToolRegistry --> SQLite[("SQLite Database (enterprise.db)")]
+        ToolRegistry --> ChromaDB[("ChromaDB Vector Store (data/chroma)")]
+        ToolRegistry --> Pandas["Pandas Analytics Engine"]
+        ToolRegistry --> ReportGenerators["ReportLab / openpyxl / docx"]
+        
+        MCPAgent --> DocServer["Document MCP Server"]
+        MCPAgent --> WebConnector["Website MCP Connector"]
+        MCPAgent --> GitHubConnector["GitHub MCP Connector"]
+    end
+
+    subgraph Intelligence Backend
+        RAG --> Gemini["Google Gemini API (gemini-flash-lite-latest)"]
+        OpsAgent --> Gemini
+        Supervisor --> Gemini
+        MCPAgent --> Gemini
+    end
+```
+
+---
+
+## 🛠️ Complete Tool Registry Inventory
+
+The system includes a centralized **Tool Registry** ([`backend/tools/registry.py`](file:///d:/Enterprise%20Ops%20Copilot/backend/tools/registry.py)) that exposes registered tools for single-agent and multi-agent workflows:
+
+| Category | Tool Name | Description | Key Inputs |
+|---|---|---|---|
+| **Data** | `get_incidents` | Retrieves incident records from SQLite database | `days`, `severity`, `status` |
+| **Data** | `get_tickets` | Retrieves support ticket records from SQLite database | `days`, `priority`, `category` |
+| **Data** | `get_cloud_costs` | Retrieves cloud service spending records | `service`, `region`, `days` |
+| **Data** | `get_cloud_resources` | Retrieves cloud infrastructure resource inventory | `service`, `status`, `resource_type` |
+| **Data** | `query_database` | Generic SQL execution for custom operational queries | `query_string` |
+| **Analysis** | `analyze_incidents` | Computes statistical metrics on incident records | `incidents` list |
+| **Analysis** | `analyze_tickets` | Computes resolution times & priority distributions | `tickets` list |
+| **Analysis** | `calculate_metrics` | Calculates total count, averages, & severity breakdown | `records` list |
+| **Analysis** | `compare_periods` | Compares current vs previous timeframe operational metrics | `current_data`, `previous_data` |
+| **Analysis** | `identify_recurring_issues` | Clusters recurring failure patterns & root causes | `records` list |
+| **Analysis** | `analyze_trends` | Detects volume spikes and metric progression over time | `records` list |
+| **Knowledge** | `search_knowledge_base` | Queries ChromaDB vector store for policy context | `query`, `department`, `doc_type` |
+| **Knowledge** | `search_documents` | Full semantic search over all document passages | `query` |
+| **Knowledge** | `search_by_department` | Department-scoped policy retrieval | `query`, `department` |
+| **Knowledge** | `search_by_document_type` | Document-type-scoped retrieval (SOP, Policy, Guide) | `query`, `document_type` |
+| **Knowledge** | `get_document_context` | Retrieves text chunks for specific file | `file_name` |
+| **Output** | `generate_pdf_report` | Compiles operational report into PDF document | `stats`, `incidents`, `policies` |
+| **Output** | `generate_docx_report` | Compiles operational report into Word document | `stats`, `incidents`, `policies` |
+| **Output** | `generate_excel_report` | Exports operational metrics to structured Excel workbook | `stats`, `incidents`, `tickets` |
+| **Output** | `save_report` | Writes report file to persistent storage directory | `content`, `format_type` |
+| **Output** | `format_table_output` | Converts dict/list records to formatted Markdown table | `data` |
+| **Output** | `format_json_output` | Formats data as clean JSON block | `data` |
+| **Output** | `format_markdown_output` | Wraps text content into styled Markdown | `content` |
+| **Output** | `format_csv_output` | Generates CSV string from tabular records | `data` |
+| **Output** | `format_summary_card` | Formats executive metrics summary block | `title`, `metrics` |
+
+---
+
+## 🔌 Model Context Protocol (MCP) Ecosystem
+
+The platform implements three robust Model Context Protocol (MCP) connectors in `backend/mcp/`:
+
+### 1. Document MCP Server ([`document_server.py`](file:///d:/Enterprise%20Ops%20Copilot/backend/mcp/document_server.py))
+- **`list_documents(query)`**: Discovers matching enterprise files in the local repository.
+- **`read_document(query_or_filename)`**: Extracts full document text and metadata.
+- **`compare_documents(doc1_identifier, doc2_identifier)`**: Performs line-by-line and section-level comparison between policy versions (e.g. Leave Policy 2024 vs 2025), returning executive summary, added sections, removed provisions, and modified guidelines.
+
+### 2. Website MCP Connector ([`website_connector.py`](file:///d:/Enterprise%20Ops%20Copilot/backend/mcp/website_connector.py))
+- **`fetch_client_website(client_name)`**: Fetches company overview, core services, key offerings, and industry classification for registered clients (Microsoft, IBM, TCS, Infosys, Wipro, Accenture, Capgemini, Cognizant).
+- **`export_client_data_to_excel(client_name)`**: Generates a stylized `.xlsx` report file using `openpyxl`, saving it to `backend/reports/` for direct UI download.
+
+### 3. GitHub MCP Connector ([`github_connector.py`](file:///d:/Enterprise%20Ops%20Copilot/backend/mcp/github_connector.py))
+- **`analyze_client_github(client_name)`**: Audits a client's GitHub organization (public repos, stars, followers, top languages, open-source maturity score, active innovation areas).
+- **`compare_clients_github(client_names)`**: Performs side-by-side comparative analysis across multiple enterprise GitHub organizations, highlighting cloud leaders, AI/ML leaders, open-source champions, and key differentiators.
+
+---
+
+## 🗄️ Database Architecture & Entities
+
+The relational database layer (`backend/database/`) uses SQLite via SQLAlchemy ORM models:
+
+| Entity Model | Table Name | Key Schema Attributes |
+|---|---|---|
+| `Incident` | `incidents` | `id`, `incident_id`, `title`, `severity` (S1/S2/S3), `status`, `service`, `assigned_team`, `created_at`, `resolved_at` |
+| `SupportTicket` | `tickets` | `id`, `ticket_id`, `subject`, `category`, `priority`, `status`, `assigned_team`, `resolution_time_hours` |
+| `CloudCost` | `cloud_costs` | `id`, `date`, `service` (EC2/RDS/S3/Lambda), `region`, `cost`, `environment` (Prod/Dev/Staging) |
+| `CloudResource` | `cloud_resources` | `id`, `resource_id`, `service`, `resource_type`, `utilization_percent`, `monthly_cost`, `status` (Active/Idle/Unused) |
+| `AgentRun` | `agent_runs` | `id`, `run_id`, `user_request`, `agent_type`, `status`, `plan` (JSON), `logs` (JSON), `results` (JSON), `report_path`, `final_answer`, `created_at`, `completed_at` |
+| `AuditLog` | `audit_logs` | `id`, `timestamp`, `action`, `actor`, `details` (JSON) |
+| `Client` | `clients` | `id`, `client_name`, `website_url`, `industry`, `status` |
+| `ClientGithub` | `client_github` | `id`, `client_name`, `github_organization`, `company_website`, `industry`, `status` |
+
+---
+
+## ⚖️ RAGAS Evaluation Framework
+
+Located in `backend/evaluation/`, the system benchmarks retrieval and response quality against a curated dataset (`dataset.json`):
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│                   Frontend (SPA)                        │
-│        HTML5 · Vanilla CSS · Vanilla JavaScript         │
-└───────────────────────┬─────────────────────────────────┘
-                        │ HTTP / REST
-┌───────────────────────▼─────────────────────────────────┐
-│              FastAPI Backend (Python 3.10+)             │
-│                                                         │
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐  │
-│  │  Phase 1     │  │  Phase 2     │  │  Phase 3     │  │
-│  │  RAG QA      │  │  OpsAgent    │  │  Multi-Agent │  │
-│  │  Pipeline    │  │  (LangGraph) │  │  Supervisor  │  │
-│  └──────┬───────┘  └──────┬───────┘  └──────┬───────┘  │
-│         │                 │                  │           │
-│  ┌──────▼─────────────────▼──────────────────▼───────┐  │
-│  │              Shared Tool Registry                  │  │
-│  │   incident_tool · ticket_tool · analytics_tool    │  │
-│  │   knowledge_tool · report_tool · output_tools     │  │
-│  └──────────────────────────────────────────────────┘  │
-│                                                         │
-│  ┌─────────────────┐    ┌──────────────────────────┐   │
-│  │  ChromaDB        │    │  SQLite (SQLAlchemy)      │   │
-│  │  (Vector Store)  │    │  Incidents · Tickets      │   │
-│  │  sentence-trans. │    │  CloudCosts · Resources   │   │
-│  └─────────────────┘    └──────────────────────────┘   │
-└─────────────────────────────────────────────────────────┘
-                        │
-┌───────────────────────▼─────────────────────────────────┐
-│              Google Gemini API (LLM Layer)               │
-│         gemini-flash-lite-latest · gemini-2.0-flash      │
-└─────────────────────────────────────────────────────────┘
+│              RAGAS Benchmarking Matrix                  │
+├───────────────────┬─────────────────────────────────────┤
+│ Metric            │ Calculation Objective               │
+├───────────────────┼─────────────────────────────────────┤
+│ Faithfulness      │ Detects hallucinations vs context   │
+│ Answer Relevance  │ Measures query intent alignment     │
+│ Context Precision │ Evaluates noise ratio in top-k      │
+│ Context Recall    │ Verifies ground truth coverage      │
+└───────────────────┴─────────────────────────────────────┘
 ```
 
----
-
-## 🚀 The Four AI Milestones
-
-### Phase 1 — RAG Knowledge Assistant
-
-Upload enterprise documents (PDF, DOCX, TXT, Markdown) to the system. The pipeline:
-
-1. **Loads** documents using PyMuPDF (PDF) and python-docx (Word)
-2. **Chunks** text with a recursive text splitter (configurable `CHUNK_SIZE` / `CHUNK_OVERLAP`)
-3. **Embeds** chunks locally using `sentence-transformers/all-MiniLM-L6-v2` (CPU-only)
-4. **Indexes** chunks in a persistent **ChromaDB** vector store
-5. **Queries** using cosine similarity retrieval, then sends grounded context to **Google Gemini** for answer generation with source citations
-
-> Supports department-aware and document-type-aware metadata tagging (policy, guide, SOP, onboarding, FAQ, architecture, etc.)
+Outputs comparative JSON results (`baseline_results.json` vs `optimized_results.json`) displayed visually in the **System Evaluation** panel.
 
 ---
 
-### Phase 2 — Agentic Operations Assistant (LangGraph)
-
-A fully autonomous, looping agent workflow built as a **LangGraph state machine**:
-
-```
-User Request
-     │
-     ▼
- ┌─────────┐    ┌────────────┐    ┌─────────────┐    ┌───────────┐
- │ Planner │───▶│ SelectTool │───▶│ ExecuteTool │───▶│Synthesize │
- └─────────┘    └────────────┘    └──────┬──────┘    └───────────┘
-                      ▲                  │
-                      └──────────────────┘
-                       (loop until done or max_iterations=6)
-```
-
-**Available Tools:**
-- `get_incidents` / `get_tickets` / `get_cloud_costs` / `get_cloud_resources` — SQLite data retrieval
-- `analyze_incidents` / `analyze_tickets` — Deterministic Pandas aggregations (severity, priority, resolution times)
-- `calculate_metrics` / `compare_periods` / `identify_recurring_issues` / `analyze_trends` — Statistical analysis
-- `search_knowledge_base` — ChromaDB vector retrieval for policy grounding
-- `generate_pdf_report` / `generate_docx_report` / `generate_excel_report` — Report file generation
-
----
-
-### Phase 3 — Multi-Agent Audit System (Supervisor Pattern)
-
-A **Supervisor-routed** multi-agent architecture where a Chief AI Operations Supervisor dynamically assembles the right specialist team for each audit task:
-
-```
-User Audit Request
-        │
-        ▼
- ┌──────────────────┐
- │  Supervisor      │  ← Analyzes request, selects specialist agents
- │  Planner         │
- └────────┬─────────┘
-          │  Dynamic Routing
-    ┌─────┼──────┬──────────┬──────────┐
-    ▼     ▼      ▼          ▼          ▼
-┌───────┐ ┌────┐ ┌────────┐ ┌────────┐ ┌─────┐
-│Retriev│ │Data│ │FinOps  │ │Report  │ │MCP  │
-│Agent  │ │Anal│ │Agent   │ │Agent   │ │Agent│
-└───┬───┘ └──┬─┘ └───┬────┘ └───┬────┘ └──┬──┘
-    └────────┴────────┴──────────┴──────────┘
-                       │
-                       ▼
-            ┌──────────────────┐
-            │ Supervisor       │
-            │ Synthesizer      │  ← Consolidates all outputs
-            └──────────────────┘
-```
-
-**Specialist Agents:**
-| Agent | Role |
-|---|---|
-| `RetrievalAgent` | Searches ChromaDB for enterprise policies, SOPs, architecture docs |
-| `DataAnalysisAgent` | Queries SQLite, runs Pandas analytics on incidents/tickets/cloud data |
-| `FinOpsAgent` | Identifies idle/underutilized resources, calculates monthly waste, generates savings recommendations |
-| `ReportAgent` | Compiles all findings into PDF/Word/Excel reports |
-| `MCPAgent` | Live client website analysis, GitHub ecosystem audits, local document repository browsing |
-
-**Human-in-the-Loop (HITL):** High-risk actions (e.g. terminating non-compliant cloud resources) surface an interactive approval card in the dashboard — the user can Approve or Reject before execution continues.
-
----
-
-### Phase 4 — RAGAS-Inspired Evaluation Framework
-
-An automated quality evaluation pipeline that benchmarks RAG system performance across four metrics:
-
-| Metric | What It Measures |
-|---|---|
-| **Faithfulness** | Are answers grounded in retrieved context? (0 = hallucination, 1 = fully grounded) |
-| **Answer Relevance** | Does the answer directly address the question? |
-| **Context Precision** | Are the retrieved chunks actually useful? |
-| **Context Recall** | Does retrieval surface all relevant information? |
-
-Evaluates against a curated test dataset (`backend/evaluation/dataset.json`) and produces baseline vs. optimized comparison reports.
-
----
-
-## 🛠️ Technology Stack
-
-| Layer | Technology |
-|---|---|
-| **Frontend** | HTML5, Vanilla CSS, Vanilla JavaScript (SPA) |
-| **Backend** | Python 3.10+, FastAPI, Uvicorn |
-| **LLM** | Google Gemini API (`google-genai`) — `gemini-flash-lite-latest` |
-| **Embeddings** | `sentence-transformers/all-MiniLM-L6-v2` (100% local, CPU) |
-| **Vector Store** | ChromaDB (persistent, local — `data/chroma/`) |
-| **Relational DB** | SQLite via SQLAlchemy (`data/enterprise.db`) |
-| **Agentic Workflows** | LangGraph compiled state machines |
-| **Data Analytics** | Pandas (deterministic, no LLM-dependent calculations) |
-| **Report Generation** | ReportLab (PDF), python-docx (DOCX), openpyxl (Excel) |
-| **Evaluation** | Gemini-assisted RAGAS-inspired quality matrix |
-| **MCP Tools** | Custom Model Context Protocol connectors (websites, GitHub, documents) |
-| **Testing** | pytest — unit, integration, E2E |
-
----
-
-## 📂 Project Structure
+## 📂 Exhaustive File & Directory Map
 
 ```
 Enterprise Ops Copilot/
-├── frontend/
-│   ├── index.html              # Single-page application shell
-│   ├── css/
-│   │   ├── style.css           # Core design system & tokens
-│   │   ├── chat.css            # RAG chat interface styles
-│   │   └── dashboard.css       # Dashboard & agent panel styles
-│   └── js/
-│       ├── app.js              # SPA routing & lifecycle
-│       ├── api.js              # Backend API client
-│       ├── chat.js             # Phase 1 RAG chat UI logic
-│       ├── agents.js           # Phase 2/3 agent workflow UI
-│       └── dashboard.js        # Metrics & overview dashboard
+├── run.py                      # One-command server startup & database initialization script
+├── requirements.txt            # Python dependencies (FastAPI, LangGraph, ChromaDB, Gemini, openpyxl, etc.)
+├── .env.example                # Configuration template
+├── .env                        # Local environment credentials (gitignored)
 │
-├── backend/
-│   ├── main.py                 # FastAPI app setup, middleware, routing
-│   ├── config.py               # Settings & environment configuration
+├── frontend/                   # Single Page Application (SPA)
+│   ├── index.html              # Main HTML5 shell & component structures
+│   ├── css/
+│   │   ├── style.css           # Global design system, colors, tokens, glassmorphism
+│   │   ├── chat.css            # RAG chat bubbles & source drawer styles
+│   │   └── dashboard.css       # Agent execution timeline & metrics layout
+│   └── js/
+│       ├── app.js              # View switcher, toasts & health checker polling
+│       ├── api.js              # Centralized fetch client for backend endpoints
+│       ├── chat.js             # RAG Knowledge Assistant UI logic & suggested queries
+│       ├── agents.js           # Ops Agent & Supervisor Multi-Agent UI execution controllers
+│       ├── dashboard.js        # Overview dashboard metrics renderer
+│       ├── github.js           # GitHub Developer Ecosystem UI controller
+│       └── mcp.js              # MCP document browser & website connector UI controller
+│
+├── backend/                    # FastAPI Backend Codebase
+│   ├── main.py                 # FastAPI application, CORS, lifespan hook, middleware, static mounts
+│   ├── config.py               # Settings manager (paths, API keys, chunk parameters)
 │   │
-│   ├── api/                    # REST API route handlers
-│   │   ├── chat.py             # POST /api/chat/ — RAG Q&A endpoint
-│   │   ├── documents.py        # GET/POST /api/documents/ — ingestion
-│   │   ├── agents.py           # POST /api/agents/run — Phase 2 ops agent
-│   │   ├── reports.py          # GET /api/reports/ — report download listing
-│   │   ├── evaluation.py       # POST /api/evaluation/run — RAGAS eval
-│   │   └── mcp.py              # MCP workflow endpoints
+│   ├── api/                    # REST API Endpoint Routers
+│   │   ├── chat.py             # POST /api/chat — RAG Q&A handler
+│   │   ├── documents.py        # GET /api/documents, POST /api/documents/ingest
+│   │   ├── agents.py           # POST /api/agents/execute, /api/multi-agent/execute, /api/agents/approve
+│   │   ├── mcp.py              # POST /api/mcp/execute, /client-website, /export-client-excel, /github/*
+│   │   ├── reports.py          # GET /api/reports — List & download generated reports
+│   │   └── evaluation.py       # POST /api/evaluation/run — Benchmarking execution
 │   │
-│   ├── rag/                    # Phase 1 RAG pipeline
-│   │   ├── loaders.py          # PDF, DOCX, TXT, MD document loaders
-│   │   ├── ingestion.py        # File → chunks → ChromaDB orchestrator
-│   │   ├── chunking.py         # Recursive text splitter
-│   │   ├── embeddings.py       # Local sentence-transformers wrapper
-│   │   ├── vector_store.py     # ChromaDB client & CRUD operations
-│   │   ├── retriever.py        # Cosine similarity search interface
-│   │   ├── prompts.py          # Grounded QA prompt templates
-│   │   └── pipeline.py         # End-to-end RAG query pipeline
+│   ├── rag/                    # Retrieval-Augmented Generation Engine
+│   │   ├── loaders.py          # Document loader implementations (PDF, DOCX, TXT, MD)
+│   │   ├── ingestion.py        # Knowledge base document ingestion orchestrator
+│   │   ├── chunking.py         # Recursive character text splitter algorithm
+│   │   ├── embeddings.py       # Sentence-transformers embedding wrapper
+│   │   ├── vector_store.py     # ChromaDB vector store client & CRUD operations
+│   │   ├── retriever.py        # Cosine similarity vector search retriever
+│   │   ├── prompts.py          # Grounded Q&A prompt templates
+│   │   └── pipeline.py         # End-to-end RAG pipeline coordinator
 │   │
-│   ├── llm/
-│   │   ├── base.py             # LLM provider abstract interface
-│   │   └── gemini.py           # Google Gemini SDK wrapper
+│   ├── llm/                    # Language Model Provider Abstraction
+│   │   ├── base.py             # Abstract LLM provider base class
+│   │   └── gemini.py           # Google Gemini API provider (`google-genai` / `google.generativeai`)
 │   │
-│   ├── agents/                 # Phase 2 & 3 agent implementations
-│   │   ├── state.py            # Shared LangGraph AgentState TypedDict
-│   │   ├── planner.py          # Phase 2 task decomposition planner node
-│   │   ├── ops_agent.py        # Phase 2 LangGraph workflow (Plan→Tool→Synthesize)
-│   │   ├── supervisor.py       # Phase 3 Supervisor planner, router & synthesizer
-│   │   ├── retrieval_agent.py  # Specialist: ChromaDB knowledge retrieval
-│   │   ├── data_analysis_agent.py # Specialist: SQL + Pandas analytics
-│   │   ├── finops_agent.py     # Specialist: Cloud cost audit & optimization
-│   │   ├── report_agent.py     # Specialist: Multi-format report generation
-│   │   ├── mcp_agent.py        # Specialist: MCP live data connectors
-│   │   └── graphs.py           # Phase 3 LangGraph multi-agent graph builder
+│   ├── agents/                 # LangGraph Agentic Workflows
+│   │   ├── state.py            # AgentState TypedDict dictionary
+│   │   ├── planner.py          # Operations task decomposition planner node
+│   │   ├── ops_agent.py        # LangGraph Ops Agent StateGraph implementation
+│   │   ├── supervisor.py       # Multi-Agent Supervisor planner, router & synthesizer
+│   │   ├── retrieval_agent.py  # Specialist agent: Knowledge base search
+│   │   ├── data_analysis_agent.py # Specialist agent: SQL & Pandas metrics
+│   │   ├── finops_agent.py     # Specialist agent: Cloud cost audit & optimization
+│   │   ├── report_agent.py     # Specialist agent: Multi-format report compiler
+│   │   ├── mcp_agent.py        # Specialist agent: MCP workflow controller
+│   │   └── graphs.py           # LangGraph graph compilation & builder
 │   │
-│   ├── tools/                  # Registered tool implementations
-│   │   ├── registry.py         # Tool registration & execution dispatcher
-│   │   ├── knowledge_tool.py   # ChromaDB search tool
-│   │   ├── incident_tool.py    # Incident data retrieval tool
+│   ├── tools/                  # Centralized Operations Tool Registry
+│   │   ├── registry.py         # Central tool registry, parameter inspector & exception catcher
+│   │   ├── incident_tool.py    # SQLite incident retrieval tool
 │   │   ├── ticket_tool.py      # Support ticket retrieval tool
-│   │   ├── analytics_tool.py   # Cloud costs/resources retrieval tool
-│   │   ├── analysis_tools.py   # Pandas analytics (incidents, tickets, trends)
-│   │   ├── data_tools.py       # General SQLite data query tools
-│   │   ├── report_tool.py      # PDF/DOCX/Excel report generation tools
-│   │   └── output_tools.py     # Structured output formatting tools
+│   │   ├── analytics_tool.py   # Cloud cost & resource data tools
+│   │   ├── analysis_tools.py   # Deterministic Pandas statistical tools
+│   │   ├── data_tools.py       # Generic database query tool
+│   │   ├── knowledge_tool.py   # Vector store policy retrieval tool
+│   │   ├── report_tool.py      # PDF, DOCX, Excel report generators
+│   │   └── output_tools.py     # Markdown, Table, JSON, CSV output formatters
 │   │
-│   ├── database/
-│   │   ├── database.py         # SQLAlchemy engine & session setup
-│   │   ├── models.py           # ORM models: Incidents, Tickets, CloudCosts, etc.
-│   │   └── seed.py             # Synthetic dataset generator & DB seeder
+│   ├── mcp/                    # Model Context Protocol Implementation
+│   │   ├── document_server.py  # Document server & policy diff comparator
+│   │   ├── website_connector.py # Client website scraper & Excel exporter
+│   │   ├── github_connector.py  # GitHub developer ecosystem analyzer & comparator
+│   │   └── client/             # Async HTTP client adapters for Website, GitHub & Report MCPs
 │   │
-│   ├── evaluation/
-│   │   ├── dataset.json        # Benchmark Q&A test dataset
-│   │   ├── baseline_results.json
-│   │   ├── optimized_results.json
+│   ├── database/               # Relational Database Layer
+│   │   ├── database.py         # SQLAlchemy engine & session factory
+│   │   ├── models.py           # ORM models (Incidents, Tickets, Costs, Resources, AgentRuns, AuditLogs)
+│   │   └── seed.py             # Synthetic dataset CSV generator & DB seeder
+│   │
+│   ├── evaluation/             # Quality Benchmarking
+│   │   ├── dataset.json        # Evaluation test questions & ground truth
+│   │   ├── baseline_results.json # Initial RAG evaluation results
+│   │   ├── optimized_results.json # Post-optimization RAG evaluation results
 │   │   └── ragas_evaluation.py # Faithfulness/Relevance/Precision/Recall runner
 │   │
-│   ├── mcp/                    # Model Context Protocol connectors
-│   │   ├── document_server.py  # Local document repository browser
-│   │   ├── website_connector.py # Client website scraper & Excel exporter
-│   │   └── github_connector.py  # GitHub org analyzer & multi-client comparator
-│   │
-│   └── reports/                # Generated report files (PDF/DOCX/XLSX)
+│   └── reports/                # Storage folder for generated PDF, Word, and Excel files
 │
-├── data/
-│   ├── chroma/                 # Persistent ChromaDB vector index
-│   ├── enterprise.db           # SQLite operational database
-│   └── raw/                    # Raw uploaded document storage
+├── data/                       # Local Data Storage (Created on boot)
+│   ├── chroma/                 # Persistent ChromaDB vector index files
+│   └── enterprise.db           # SQLite database file
 │
-├── knowledge_base/             # Drop documents here for ingestion
-│   └── (HR/, IT/, Compliance/ subdirectories → auto-tagged by department)
-│
-├── datasets/                   # Synthetic operational datasets (auto-generated)
-│   ├── incidents.csv
-│   ├── tickets.csv
-│   ├── cloud_costs.csv
-│   └── cloud_resources.csv
-│
-├── tests/                      # Test suite
-│   ├── test_agents.py
-│   ├── test_chunking.py
-│   ├── test_db.py
-│   ├── test_e2e_integration.py
-│   ├── test_loaders.py
-│   ├── test_multi_agent.py
-│   ├── test_ops_agent.py
-│   └── test_phase2_hardening.py
-│
-├── run.py                      # One-command startup script
-├── requirements.txt
-├── .env.example                # Environment variable template
-└── .env                        # Your local configuration (gitignored)
+├── knowledge_base/             # Drop enterprise files here (HR/, IT/, Compliance/)
+├── datasets/                   # Generated operational CSV files
+└── tests/                      # Pytest Test Suite
+    ├── test_agents.py          # Phase 2 Ops Agent tests
+    ├── test_chunking.py        # Text splitter tests
+    ├── test_db.py              # Database seeding & model tests
+    ├── test_e2e_integration.py # Full API end-to-end integration tests
+    ├── test_loaders.py         # Document parser tests
+    ├── test_multi_agent.py     # Phase 3 Supervisor multi-agent tests
+    ├── test_ops_agent.py       # LangGraph state machine tests
+    └── test_phase2_hardening.py# Tool registry & error boundary hardening tests
 ```
 
 ---
 
-## 📡 API Reference
+## 📡 REST API Endpoint Reference
 
-| Category | Endpoint | Method | Description |
-|---|---|---|---|
-| **System** | `/api/health` | `GET` | Health check — ChromaDB status, Gemini config, indexed chunk count |
-| **RAG QA** | `/api/chat/` | `POST` | Grounded knowledge base Q&A with source citations |
-| **Documents** | `/api/documents/` | `GET` | List all ingested knowledge base documents |
-| **Documents** | `/api/documents/upload` | `POST` | Upload & ingest a new document (PDF, DOCX, TXT, MD) |
-| **Agents** | `/api/agents/run` | `POST` | Run Phase 2 OpsAgent workflow (incident/ticket/metric analysis) |
-| **Multi-Agent** | `/api/multi-agent/run` | `POST` | Dispatch Phase 3 multi-agent audit under Supervisor |
-| **Multi-Agent** | `/api/multi-agent/approve` | `POST` | Submit Human-in-the-Loop approval for a pending high-risk action |
-| **Reports** | `/api/reports/` | `GET` | List all generated PDF, DOCX, and Excel reports |
-| **Evaluation** | `/api/evaluation/run` | `POST` | Execute automated RAGAS evaluation pipeline |
-| **MCP** | `/api/mcp/run` | `POST` | Invoke MCP tools (website analysis, GitHub audit, document browsing) |
+### System & Health Endpoints
+- `GET /api/health`
+  - **Returns**: Status (`healthy`), Gemini API configuration check (`active`/`missing`), ChromaDB connectivity status, and total indexed vector chunk count.
 
-Interactive API docs are available at **`http://127.0.0.1:8000/docs`** (Swagger UI) after startup.
+### Phase 1: RAG Knowledge Assistant Endpoints
+- `POST /api/chat`
+  - **Payload**: `{"message": "string", "department": "All|IT|HR|Compliance", "doc_type": "All|policy|guide|SOP"}`
+  - **Returns**: Answer string, list of citations (`file_name`, `page`), and expandable retrieved text chunks.
+- `GET /api/documents`
+  - **Returns**: List of physical files in `knowledge_base/`, relative paths, file sizes, department tags, document types, and vector indexing status (`chunks_count`).
+- `POST /api/documents/ingest`
+  - **Returns**: Triggers parsing and vector store indexing for all documents in `knowledge_base/`.
+
+### Phase 2 & 3: Agentic Operations Endpoints
+- `POST /api/agents/execute`
+  - **Payload**: `{"message": "string", "agent_type": "ops_agent"}`
+  - **Returns**: `run_id`, status, generated plan steps, executed tool calls, observations, final synthesized answer, and step execution logs.
+- `POST /api/multi-agent/execute`
+  - **Payload**: `{"message": "string"}`
+  - **Returns**: Supervisor execution result including `supervisor_plan`, `agents_used`, outputs per specialist agent, aggregated metrics, findings, recommendations, generated report files, and grounded executive answer.
+- `POST /api/agents/run`
+  - **Payload**: `{"agent_type": "ops_agent|incident|multi-agent", "user_request": "string"}`
+  - **Returns**: Generic agent execution dispatcher.
+- `POST /api/agents/approve`
+  - **Payload**: `{"run_id": "string", "approve": true|false}`
+  - **Returns**: Resumes a paused agent execution awaiting Human-in-the-Loop decision.
+
+### Phase 4: Model Context Protocol (MCP) Endpoints
+- `POST /api/mcp/execute`
+  - **Payload**: `{"message": "string"}`
+  - **Returns**: MCP routing result (`selected_tool`, matching documents, extracted answer, and sources).
+- `POST /api/mcp/client-website`
+  - **Payload**: `{"client_name": "Microsoft|IBM|TCS|Infosys|Wipro|Accenture"}`
+  - **Returns**: Parsed client website overview, key business offerings, core services, and AI summary.
+- `POST /api/mcp/export-client-excel`
+  - **Payload**: `{"client_name": "Microsoft|IBM|TCS|Infosys|Wipro|Accenture"}`
+  - **Returns**: Generates styled `.xlsx` file and returns file name, download path, and rows exported.
+- `GET /api/mcp/clients`
+  - **Returns**: List of registered enterprise clients.
+- `GET /api/mcp/tools`
+  - **Returns**: Combined tool definitions discovered across MCP servers.
+- `GET /api/mcp/github/clients`
+  - **Returns**: List of registered GitHub client organizations.
+- `POST /api/mcp/github/analyze`
+  - **Payload**: `{"client_name": "Microsoft|Google|IBM|Netflix|HashiCorp", "top_n": 10}`
+  - **Returns**: GitHub organization audit, public repos, language distribution, open-source maturity rating, and active innovation areas.
+- `POST /api/mcp/github/compare`
+  - **Payload**: `{"client_names": ["Microsoft", "Google"], "top_n": 10}`
+  - **Returns**: Side-by-side developer ecosystem comparison matrix.
+- `POST /api/mcp/github/export`
+  - **Payload**: `{"client_name": "Microsoft", "analysis_data": {...}, "format_type": "pdf|docx|xlsx"}`
+  - **Returns**: Exports GitHub analysis report file.
+
+### Reports & Evaluation Endpoints
+- `GET /api/reports`
+  - **Returns**: List of generated PDF, Word, and Excel report files available for download.
+- `POST /api/evaluation/run`
+  - **Returns**: Benchmarks current system performance against `dataset.json`, generating scores for Faithfulness, Relevance, Precision, and Recall.
 
 ---
 
-## ⚡ Quick Start
+## ⚡ Quick Start & Installation
 
-### Prerequisites
+### 1. Prerequisites
+- **Python 3.10+** installed
+- A **Google Gemini API Key** (Free tier available at [ai.google.dev](https://ai.google.dev/))
 
-- Python **3.10+**
-- A **Google Gemini API key** — get one free at [ai.google.dev](https://ai.google.dev/)
-
-### 1. Clone the Repository
+### 2. Repository Setup
 
 ```bash
 git clone https://github.com/yayatipatil/Enterprise-AI-Operations-Copilot.git
 cd Enterprise-AI-Operations-Copilot
+
+# Create virtual environment
+python -m venv venv
+
+# Activate virtual environment
+# Windows:
+venv\Scripts\activate
+# Linux/macOS:
+source venv/bin/activate
+
+# Install dependencies
+pip install -r requirements.txt
 ```
 
-### 2. Configure Environment
+### 3. Environment Setup
 
-Copy the example env file and add your Gemini API key:
+Create `.env` from `.env.example`:
 
 ```bash
 cp .env.example .env
 ```
 
-Edit `.env`:
+Edit `.env` to configure your API key:
 ```env
-GEMINI_API_KEY=your_real_gemini_api_key_here
+GEMINI_API_KEY=your_actual_gemini_api_key_here
 GEMINI_MODEL=gemini-flash-lite-latest
 
 HOST=127.0.0.1
 PORT=8000
 LOG_LEVEL=info
 
-# RAG Configuration
-CHUNK_SIZE=1000
-CHUNK_OVERLAP=200
-RETRIEVAL_TOP_K=4
+# RAG Settings
+CHUNK_SIZE=600
+CHUNK_OVERLAP=120
+RETRIEVAL_TOP_K=5
 
-# Database Paths
+# Persistent Database Paths
 DATABASE_URL=sqlite:///./data/enterprise.db
 CHROMA_DB_PATH=./data/chroma
 ```
 
-### 3. Install Dependencies
+### 4. Launch System
 
-```bash
-pip install -r requirements.txt
-```
-
-> **Note for Python 3.14+:** The system automatically uses a custom pure-Python recursive text splitter to bypass LangChain compatibility issues.
-
-### 4. Launch the Platform
+Execute the one-line setup and startup launcher:
 
 ```bash
 python run.py
 ```
 
-This single command will:
-1. ✅ Initialize the SQLite database (`data/enterprise.db`)
-2. ✅ Generate synthetic operational datasets (incidents, tickets, cloud costs, cloud resources)
-3. ✅ Seed the database with realistic operational records
-4. ✅ Start the FastAPI server at `http://127.0.0.1:8000`
+This single command automatically:
+1. Creates local data folders (`data/`, `data/chroma/`, `backend/reports/`).
+2. Generates synthetic datasets (`datasets/incidents.csv`, `tickets.csv`, `cloud_costs.csv`, `cloud_resources.csv`).
+3. Seeds SQLite tables (`enterprise.db`).
+4. Boots the FastAPI backend server with Uvicorn at **`http://127.0.0.1:8000`**.
 
 Open your browser and navigate to **[http://127.0.0.1:8000](http://127.0.0.1:8000)**.
 
 ---
 
-## 📋 Usage Guide
+## 📋 Comprehensive Usage Guide
 
-### Adding Knowledge Base Documents
-
-Place documents in the `knowledge_base/` directory (organize in subdirectories for automatic department tagging):
-
+### 1. Knowledge Base Document Ingestion
+Drop any PDF, Word, Markdown, or Text files into `knowledge_base/`:
 ```
 knowledge_base/
-├── HR/                     # Tagged as department="HR"
-│   ├── employee_handbook.pdf
-│   └── onboarding_checklist.docx
-├── IT/                     # Tagged as department="IT"
-│   ├── sop_incident_management.pdf
-│   └── runbook_network_troubleshooting.md
-└── Compliance/             # Tagged as department="Compliance"
-    └── data_governance_policy.pdf
+├── HR/
+│   └── employee_onboarding_guide.pdf
+├── IT/
+│   └── sop_incident_escalation.pdf
+└── Compliance/
+    └── data_privacy_policy.docx
 ```
-
-Then trigger ingestion via the dashboard's **Documents** tab or the API:
+Then navigate to **RAG Knowledge Assistant** in the UI and click **Sync Knowledge Base**, or call:
 ```bash
-curl -X POST http://127.0.0.1:8000/api/documents/upload \
-  -F "file=@knowledge_base/IT/sop_incident_management.pdf"
+curl -X POST http://127.0.0.1:8000/api/documents/ingest
 ```
 
-### Example Agent Queries
+### 2. Operational Agent Queries
+Navigate to **Agent Operations** tab and submit queries such as:
+- *"What is the P1 incident escalation procedure, and how many P1 incidents occurred last month?"*
+- *"Analyze support ticket resolution times across all categories and identify top recurring issues."*
+- *"Generate a PDF operational summary report of open S1 incidents."*
 
-**Phase 2 — OpsAgent:**
-```
-"Analyze our open S1 incidents from the last 30 days and identify recurring service failures"
-"Compare this month's support ticket volume vs last month and highlight priority escalations"
-"Generate a PDF operations summary report for this week"
-```
+### 3. Multi-Agent Audit Queries
+Navigate to **Multi-Agent Analysis** tab and execute collaborative audits:
+- *"Perform a comprehensive cloud FinOps cost audit, identify idle resources, calculate monthly waste, and recommend cost optimizations."*
+- *"Cross-reference open incident SLAs against IT compliance policies and compile a formal Word report."*
 
-**Phase 3 — Multi-Agent Supervisor:**
-```
-"Run a full cloud cost audit and identify resources we can terminate to save money"
-"Cross-reference our incident SLAs against the IT policy documents and flag violations"
-"Audit our GitHub developer ecosystem and compare it with our top competitors"
-"Analyze Microsoft's website and export a summary to Excel"
-```
+### 4. MCP Connectors & Developer Ecosystem Audits
+Navigate to **Developer Ecosystem** or **MCP Document Server** tabs:
+- *"Analyze Microsoft's website and export business offerings to Excel."*
+- *"Compare Microsoft and Google GitHub developer ecosystems side by side."*
+- *"Compare Leave Policy 2024 and Leave Policy 2025 to find added and removed provisions."*
 
 ---
 
-## 🧪 Testing
+## 🧪 Testing Suite Execution
 
-Run the full test suite (unit + integration + end-to-end):
+Run the complete pytest test suite:
 
 ```bash
 python -m pytest tests/ -v
@@ -447,78 +481,17 @@ python -m pytest tests/ -v
 
 Run specific test modules:
 ```bash
-python -m pytest tests/test_chunking.py -v          # RAG chunking tests
-python -m pytest tests/test_agents.py -v             # Phase 2 agent tests
-python -m pytest tests/test_multi_agent.py -v        # Phase 3 supervisor tests
-python -m pytest tests/test_e2e_integration.py -v    # Full E2E integration
+python -m pytest tests/test_agents.py -v             # Phase 2 Ops Agent tests
+python -m pytest tests/test_multi_agent.py -v        # Phase 3 Supervisor Multi-Agent tests
+python -m pytest tests/test_phase2_hardening.py -v   # Tool registry safety limit tests
+python -m pytest tests/test_e2e_integration.py -v    # End-to-end system integration tests
 ```
-
----
-
-## 🗄️ Data Models
-
-The SQLite database contains the following core entities:
-
-| Model | Table | Key Fields |
-|---|---|---|
-| `Incident` | `incidents` | `incident_id`, `severity` (S1/S2/S3), `status`, `service`, `assigned_team` |
-| `Ticket` | `tickets` | `ticket_id`, `category`, `priority`, `status`, `assigned_team` |
-| `CloudCost` | `cloud_costs` | `date`, `service` (EC2/RDS/S3/Lambda), `region`, `cost` |
-| `CloudResource` | `cloud_resources` | `resource_id`, `service`, `resource_type`, `utilization`, `monthly_cost`, `status` |
-| `AgentRun` | `agent_runs` | `run_id`, `agent_type`, `status`, `plan`, `logs`, `final_answer` |
-| `AuditLog` | `audit_logs` | `action`, `actor`, `details` |
-| `Client` | `clients` | `client_name`, `website_url`, `industry`, `status` |
-| `ClientGithub` | `client_github` | `client_name`, `github_organization`, `industry` |
-
----
-
-## 🔧 Configuration Reference
-
-All settings are configurable via `.env`:
-
-| Variable | Default | Description |
-|---|---|---|
-| `GEMINI_API_KEY` | *(required)* | Your Google Gemini API key |
-| `GEMINI_MODEL` | `gemini-flash-lite-latest` | Gemini model version |
-| `HOST` | `127.0.0.1` | Server bind address |
-| `PORT` | `8000` | Server port |
-| `LOG_LEVEL` | `info` | Logging verbosity (`debug`/`info`/`warning`/`error`) |
-| `CHUNK_SIZE` | `1000` | RAG text chunk size in characters |
-| `CHUNK_OVERLAP` | `200` | Overlap between consecutive chunks |
-| `RETRIEVAL_TOP_K` | `4` | Number of top-k chunks retrieved per query |
-| `DATABASE_URL` | `sqlite:///./data/enterprise.db` | SQLAlchemy database connection string |
-| `CHROMA_DB_PATH` | `./data/chroma` | Persistent ChromaDB storage path |
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Please follow these steps:
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/your-feature-name`
-3. Commit your changes: `git commit -m "feat: add your feature description"`
-4. Push to the branch: `git push origin feature/your-feature-name`
-5. Open a Pull Request
-
-Please ensure all existing tests pass and add new tests for new functionality.
 
 ---
 
 ## 📄 License
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
----
-
-## 🙏 Acknowledgements
-
-- [LangGraph](https://langchain-ai.github.io/langgraph/) — For the robust agentic state machine framework
-- [Google Gemini](https://ai.google.dev/) — For the powerful language model backbone
-- [ChromaDB](https://www.trychroma.com/) — For the lightweight, persistent vector store
-- [sentence-transformers](https://www.sbert.net/) — For local, CPU-efficient embeddings
-- [RAGAS](https://docs.ragas.io/) — For inspiring the RAG evaluation methodology
-- [FastAPI](https://fastapi.tiangolo.com/) — For the elegant, high-performance API framework
 
 ---
 
